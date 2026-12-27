@@ -4,8 +4,9 @@
 // Each list is fetched independently. If one fails, its previous data and
 // fetchedAt are kept. The script exits with an error only if every list fails.
 //
-// The file also keeps a short history of Google Trends titles (last 6 hours)
-// so the page can show what has been trending over several updates.
+// The file also keeps a short history (last 6 hours) of the titles in each
+// list, so the page can show what has been trending over several updates and
+// which items just appeared. Wikipedia is left out because it changes daily.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { XMLParser } from "fast-xml-parser";
@@ -410,18 +411,20 @@ async function main() {
     mastodon: previous.mastodon ?? null,
     coingecko: previous.coingecko ?? null,
     appleApps: previous.appleApps ?? null,
-    history: Array.isArray(previous.history) ? previous.history : [],
+    // Snapshots in an older format (without "titles") are dropped.
+    history: Array.isArray(previous.history) ? previous.history.filter((entry) => entry.titles) : [],
   };
 
-  // Google Trends titles fetched in this run, for the history snapshot.
-  const snapshot = { time: new Date().toISOString(), googleTrends: {} };
+  // Titles fetched in this run, for the history snapshot. Keys look like
+  // "googleTrends:US", "googleNews:WORLD" or "hackerNews". Failed lists are left out.
+  const snapshot = { time: new Date().toISOString(), titles: {} };
 
   for (const country of GOOGLE_TRENDS_COUNTRIES) {
     result.googleTrends[country] = previous.googleTrends?.[country] ?? null;
     const items = await tryFetch(`Google Trends ${country}`, () => fetchGoogleTrends(country));
     if (items) {
       result.googleTrends[country] = list(items);
-      snapshot.googleTrends[country] = items.map((item) => item.title);
+      snapshot.titles[`googleTrends:${country}`] = items.map((item) => item.title);
       successCount++;
     } else {
       failureCount++;
@@ -433,6 +436,7 @@ async function main() {
     const items = await tryFetch(`Google News ${feedName}`, () => fetchGoogleNews(feedName));
     if (items) {
       result.googleNews[feedName] = list(items);
+      snapshot.titles[`googleNews:${feedName}`] = items.map((item) => item.title);
       successCount++;
     } else {
       failureCount++;
@@ -462,6 +466,7 @@ async function main() {
     const items = await tryFetch(sourceName, fetcher);
     if (items) {
       result[key] = list(items);
+      snapshot.titles[key] = items.map((item) => item.title);
       successCount++;
     } else {
       failureCount++;
@@ -474,7 +479,7 @@ async function main() {
   }
 
   // Add this run to the history and drop snapshots older than HISTORY_HOURS.
-  if (Object.keys(snapshot.googleTrends).length > 0) {
+  if (Object.keys(snapshot.titles).length > 0) {
     result.history.push(snapshot);
   }
   const oldestAllowed = Date.now() - HISTORY_HOURS * 60 * 60 * 1000;

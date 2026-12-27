@@ -9,7 +9,8 @@ Sources (no API keys):
 | Section | Source |
 | --- | --- |
 | Google Trends | `trends.google.com/trending/rss?geo=US` (10 items per country) |
-| Google Trends, last 6 hours | Snapshots of the Google Trends titles from each run, kept for 6 hours |
+| Just appeared | Items in the latest run that were not in any run from the last 6 hours (all lists except Wikipedia) |
+| Google Trends, last 6 hours | Google Trends titles ranked by how many runs in the last 6 hours included them |
 | Google News | Top stories RSS for the US edition and the World section |
 | Wikipedia | Wikimedia top articles for en.wikipedia, yesterday (UTC) |
 | Hacker News | `hn.algolia.com` front page |
@@ -19,7 +20,8 @@ Sources (no API keys):
 | CoinGecko | Trending coins |
 | App Store | Apple top free apps, US |
 
-If a source fails, its previous data is kept and the page shows its age.
+The titles from each run are kept for 6 hours in the `history` field of
+`data/trends.json`. If a source fails, its previous data is kept and the page shows its age.
 A list is marked "Outdated" after 6 hours (48 hours for Wikipedia).
 
 ## Run locally

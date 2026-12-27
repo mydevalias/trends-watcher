@@ -162,7 +162,7 @@ function renderMultiCountry() {
   for (const country of countries) {
     const items = googleTrends[country]?.items || [];
     for (const item of items) {
-      const key = String(item.title).trim().toLowerCase();
+      const key = normalizeTitle(item.title);
       if (!byTitle.has(key)) {
         byTitle.set(key, { title: item.title, countries: [] });
       }
@@ -203,9 +203,13 @@ function renderHistory() {
   const byTitle = new Map();
   for (const snapshot of history) {
     const seenInThisSnapshot = new Set();
-    for (const country of Object.keys(snapshot.googleTrends || {})) {
-      for (const title of snapshot.googleTrends[country]) {
-        const key = String(title).trim().toLowerCase();
+    for (const key of Object.keys(snapshot.titles)) {
+      if (!key.startsWith("googleTrends:")) {
+        continue;
+      }
+      const country = key.slice("googleTrends:".length);
+      for (const title of snapshot.titles[key]) {
+        const key = normalizeTitle(title);
         if (!byTitle.has(key)) {
           byTitle.set(key, { title: title, updatesSeen: 0, countries: [] });
         }
@@ -235,6 +239,95 @@ function renderHistory() {
       details: [{ text: `in ${entry.updatesSeen} of ${history.length} updates · ${entry.countries.join(", ")}` }],
     }))
   );
+}
+
+function normalizeTitle(title) {
+  return String(title).trim().toLowerCase();
+}
+
+// The lists checked for new items. Each has the key used in the history
+// snapshots, a label, and the current list from data/trends.json.
+function getListsForNewItems() {
+  const lists = [];
+  for (const country of Object.keys(trends.googleTrends || {})) {
+    lists.push({
+      key: `googleTrends:${country}`,
+      label: `Google Trends ${country}`,
+      data: trends.googleTrends[country],
+      getUrl: (item) => item.newsUrl,
+    });
+  }
+  for (const edition of Object.keys(trends.googleNews || {})) {
+    lists.push({
+      key: `googleNews:${edition}`,
+      label: `Google News ${NEWS_EDITION_NAMES[edition] || edition}`,
+      data: trends.googleNews[edition],
+      getUrl: (item) => item.url,
+    });
+  }
+  lists.push({ key: "hackerNews", label: "Hacker News", data: trends.hackerNews, getUrl: (item) => item.url });
+  lists.push({ key: "github", label: "GitHub", data: trends.github, getUrl: (item) => item.url });
+  lists.push({ key: "bluesky", label: "Bluesky", data: trends.bluesky, getUrl: (item) => item.url });
+  lists.push({ key: "mastodon", label: "Mastodon", data: trends.mastodon, getUrl: (item) => item.url });
+  lists.push({ key: "coingecko", label: "CoinGecko", data: trends.coingecko, getUrl: (item) => item.url });
+  lists.push({ key: "appleApps", label: "App Store", data: trends.appleApps, getUrl: (item) => item.url });
+  return lists;
+}
+
+// Shows items from the latest update that were not in any earlier update
+// in the history (last 6 hours).
+function renderJustAppeared() {
+  const history = Array.isArray(trends.history) ? trends.history : [];
+  const summary = document.getElementById("just-appeared-summary");
+
+  if (history.length < 2) {
+    summary.textContent = "Needs at least two updates to compare.";
+    renderRows("just-appeared-list", []);
+    return;
+  }
+
+  const latest = history[history.length - 1];
+  const earlier = history.slice(0, -1);
+  const rows = [];
+
+  for (const list of getListsForNewItems()) {
+    // Skip lists that failed in the latest update: their data is not new.
+    if (!latest.titles[list.key] || !list.data || !Array.isArray(list.data.items)) {
+      continue;
+    }
+
+    const earlierTitles = new Set();
+    let listWasSeenBefore = false;
+    for (const snapshot of earlier) {
+      const titles = snapshot.titles[list.key];
+      if (!titles) {
+        continue;
+      }
+      listWasSeenBefore = true;
+      for (const title of titles) {
+        earlierTitles.add(normalizeTitle(title));
+      }
+    }
+    // Without an earlier update of this list, everything would look new.
+    if (!listWasSeenBefore) {
+      continue;
+    }
+
+    for (const item of list.data.items) {
+      if (!earlierTitles.has(normalizeTitle(item.title))) {
+        rows.push({ title: item.title, url: list.getUrl(item), details: [{ text: list.label }] });
+      }
+    }
+  }
+
+  const latestTime = new Date(latest.time).toLocaleString();
+  const firstTime = new Date(earlier[0].time).toLocaleString();
+  if (rows.length === 0) {
+    summary.textContent = `Nothing new in the update at ${latestTime}.`;
+  } else {
+    summary.textContent = `${rows.length} items in the update at ${latestTime} that were not seen since ${firstTime}.`;
+  }
+  renderRows("just-appeared-list", rows);
 }
 
 function renderGoogle() {
@@ -361,6 +454,7 @@ async function start() {
   fillSelect("language-select", "language-label", Object.keys(trends.wikipedia || {}), LANGUAGE_NAMES);
 
   renderMultiCountry();
+  renderJustAppeared();
   renderHistory();
   renderGoogle();
   renderNews();
