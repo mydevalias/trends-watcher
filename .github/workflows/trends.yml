@@ -2,6 +2,7 @@ name: Update trends
 
 on:
   schedule:
+    # Every 30 minutes, at minutes 17 and 47 (UTC). GitHub may delay or skip scheduled runs.
     - cron: "17,47 * * * *"
   workflow_dispatch:
 
