@@ -1,0 +1,14 @@
+{
+  "name": "trends-watcher",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-trends.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2"
+  }
+}

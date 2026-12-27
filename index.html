@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Trends Watcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Trends Watcher</h1>
+    <p class="subtitle">What the world is searching, reading and discussing right now.</p>
+  </header>
+
+  <main>
+    <p id="load-error" class="error" hidden></p>
+
+    <section id="multi-country">
+      <h2>Trending in several countries</h2>
+      <p class="hint">Google Trends searches that appear in 2 or more countries.</p>
+      <ol id="multi-country-list" class="list"></ol>
+      <p id="multi-country-empty" class="empty" hidden>No search is trending in more than one country right now.</p>
+    </section>
+
+    <section id="google">
+      <div class="section-header">
+        <h2>Google Trends</h2>
+        <label>
+          Country
+          <select id="country-select">
+            <option value="US">United States</option>
+            <option value="GB">United Kingdom</option>
+            <option value="DE">Germany</option>
+            <option value="FR">France</option>
+            <option value="IN">India</option>
+            <option value="BR">Brazil</option>
+            <option value="JP">Japan</option>
+            <option value="RO">Romania</option>
+          </select>
+        </label>
+      </div>
+      <p id="google-updated" class="updated"></p>
+      <ol id="google-list" class="list"></ol>
+    </section>
+
+    <section id="wikipedia">
+      <div class="section-header">
+        <h2>Wikipedia</h2>
+        <label>
+          Language
+          <select id="language-select">
+            <option value="en">English</option>
+            <option value="ro">Romanian</option>
+          </select>
+        </label>
+      </div>
+      <p id="wikipedia-updated" class="updated"></p>
+      <ol id="wikipedia-list" class="list"></ol>
+    </section>
+
+    <section id="hacker-news">
+      <h2>Hacker News</h2>
+      <p id="hacker-news-updated" class="updated"></p>
+      <ol id="hacker-news-list" class="list"></ol>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
