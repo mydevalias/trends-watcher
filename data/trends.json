@@ -1,8 +1,20 @@
 {
   "googleTrends": {
     "US": {
-      "fetchedAt": "2026-12-27T13:11:48.063Z",
+      "fetchedAt": "2026-12-27T13:14:12.116Z",
       "items": [
+        {
+          "title": "chelsea f.c",
+          "traffic": "100+",
+          "newsTitle": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
+          "newsUrl": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+        },
+        {
+          "title": "india vs sri lanka t20",
+          "traffic": "100+",
+          "newsTitle": "Live Blog - India eye clean sweep, SL search for consolation",
+          "newsUrl": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog"
+        },
         {
           "title": "musician",
           "traffic": "2000+",
@@ -11,7 +23,7 @@
         },
         {
           "title": "the new york times",
-          "traffic": "100+",
+          "traffic": "200+",
           "newsTitle": "Opinion | Trump Doesn’t Talk About Future Generations. It’s Weird.",
           "newsUrl": "https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html"
         },
@@ -34,20 +46,14 @@
           "newsUrl": "https://www.starnewskorea.com/en/music/2026/12/27/2026122715373222533"
         },
         {
-          "title": "wral",
-          "traffic": "100+",
-          "newsTitle": "First responders rescue 2 people from car wedged 8 feet up a tree after crash",
-          "newsUrl": "https://www.wral.com/news/local/first-responders-rescue-2-from-car-wedged-in-tree-december-2026/"
-        },
-        {
           "title": "weather atlanta",
           "traffic": "100+",
-          "newsTitle": "Timeline: North Georgia winter weather; Snow, ice expected Sunday",
-          "newsUrl": "https://www.fox5atlanta.com/news/winter-weather-advisory-issued-north-georgia-mountains-sunday"
+          "newsTitle": "City of Atlanta to Open Warming Centers Ahead of Cold Weather",
+          "newsUrl": "https://www.atlantaga.gov/Home/Components/News/News/16872/1338"
         },
         {
           "title": "page six",
-          "traffic": "200+",
+          "traffic": "100+",
           "newsTitle": "What did Kate say to Georgina? Moment royal pulls away on walkabout",
           "newsUrl": "https://www.dailymail.com/news/royals/article-16394649/Kate-Georgina-Sperling-Lena-Tindall-pull-away-Sandringham.html"
         },
@@ -56,19 +62,13 @@
           "traffic": "200+",
           "newsTitle": "Hocevar Hints at Chili’s Sponsorship for 2027 Daytona 500",
           "newsUrl": "https://cwibc.co.id/en/hocevar-chilis-daytona-sponsorship-hint"
-        },
-        {
-          "title": "general hospital",
-          "traffic": "100+",
-          "newsTitle": "Weekly General Hospital Spoilers: The Scheme to Gaslight Heather Starts to Crumble",
-          "newsUrl": "https://www.yahoo.com/entertainment/tv/articles/weekly-general-hospital-spoilers-scheme-190000146.html"
         }
       ]
     }
   },
   "googleNews": {
     "US": {
-      "fetchedAt": "2026-12-27T13:11:48.292Z",
+      "fetchedAt": "2026-12-27T13:14:12.170Z",
       "items": [
         {
           "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
@@ -81,14 +81,14 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
         },
         {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5"
-        },
-        {
           "title": "How Ukraine Is Fighting Russia Around the World",
           "source": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5"
+        },
+        {
+          "title": "DOJ intensifies criminal probe into Rep Ilhan Omar’s citizenship as relative fights subpoena: report",
+          "source": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzNUX1Z5dktxVTBLMFk2bDNDYnRUOWdhYnF5bE40UkRVWDhORTZjVDF6WmU5VjRaZ1llR0FDQU1PeVNaOThNek1FS1c1dFRkZF9fakR5UGxpa1VudG9RQzZXUi1KdlRYM0tST0xranVLdGQ2MEFRVVJfcDZQWTY1MWtVNDlyVEhHMTBWcEJ0OTZFSWZfbmtYbkg3T0o1eWdzVGU3WlozcDZ0TjZtT2ZlaU1EQkNId9IBuwFBVV95cUxOQVVQSmRoNFByTXd5ZklmYnlkUUowY0VZTmVHbkhQQ0lZZGNzWjloTllncXBFVnZ4dHJLb29WYzlud2puSEVfaEpPVWlBZGwtMGRpNXpUbGFEVTA1czhJQWgySVlZODdDbzRUMk13Zmh1Z3R0T2ZXTVd3VnJuOU9KREo3LWc3T2RaZ25vcm5CNGNaZTI1ZE1YdFlfVno2TVdtM0NGUE5TNzAxbVltc0VLRW80YmE0MkxvMUNj?oc=5"
         },
         {
           "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
@@ -106,19 +106,24 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5"
         },
         {
-          "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
-          "source": "KCRA",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5"
-        },
-        {
           "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
           "source": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVZhQjF2Nlc5ZWcwT01jN05TT2NlQzNVQXNxZGdVYTlKYkc0WVN3ekZDOHJPWWNZVmJPZ0hsT0YtVndsMjJTRTNzTTRFTUQ2X0pvMTJpYnVNRmEyNHk4aDNWVS0xNzVmM0dZaWdsbGR3UWhQcjA3UTlfaDFvQjJwQnZ1V2dERERPVUV1UXJVTVRCUQ?oc=5"
         },
         {
+          "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
+          "source": "KCRA",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5"
+        },
+        {
           "title": "Heavy rain, strong winds and flooding concerns return to Maine Monday",
           "source": "WMTW",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNldvVTBkUThxdk9GN01lZ3MyOWpQRUVuZV83SjNFWFltc1M5ME9NbXViMU5ZcGFtbmlHeUpDRWhza1JiZW1Id2liYmF5aE9SMlZNNkRnNi1PTWNHZmVsSXNrY01OSXkwRkdZSkhTb3dmZFppb3NLUFJZUEs3OXJsSnkybFNnTHJ2cHVJbFRqRTdNenhoYnM1RkRwejBwckpPN0xKNlEySXhRQQ?oc=5"
+        },
+        {
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5"
         },
         {
           "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
@@ -136,14 +141,9 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDJaTW12YzFGZ1pYNTNKcG85bEE4bGxucVpuTlhEZFFWV1d0Q3pXZWhYT1JkdllaYjViUXAxQ2FXSHZ5Z2d5bU5PUlBiZHZFWUN1eVltNHg2RGszYWY1UW00QjNDczRWOGpYZ0ZyRUktaWViTFU3QTd2ZWZNbUVaNGU4R0MxbFk3YW40QXhOaEt0Q0NybjVUYmpGVDJ1MkhPTjFvUGVfSi1UT1BQVHlXQTRR?oc=5"
         },
         {
-          "title": "Four killed in Nepal helicopter crash",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5"
-        },
-        {
-          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5"
+          "title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5"
         },
         {
           "title": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
@@ -173,7 +173,7 @@
       ]
     },
     "WORLD": {
-      "fetchedAt": "2026-12-27T13:11:48.514Z",
+      "fetchedAt": "2026-12-27T13:14:12.217Z",
       "items": [
         {
           "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
@@ -280,7 +280,7 @@
   },
   "wikipedia": {
     "en": {
-      "fetchedAt": "2026-12-27T13:11:48.711Z",
+      "fetchedAt": "2026-12-27T13:14:12.374Z",
       "items": [
         {
           "title": "King (2026 film)",
@@ -387,7 +387,7 @@
     }
   },
   "hackerNews": {
-    "fetchedAt": "2026-12-27T13:11:49.133Z",
+    "fetchedAt": "2026-12-27T13:14:12.660Z",
     "items": [
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -532,12 +532,12 @@
     ]
   },
   "github": {
-    "fetchedAt": "2026-12-27T13:11:49.292Z",
+    "fetchedAt": "2026-12-27T13:14:13.332Z",
     "items": [
       {
         "title": "fursonek/smooth",
         "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-        "stars": 7579,
+        "stars": 7592,
         "language": "Rust",
         "url": "https://github.com/fursonek/smooth"
       },
@@ -551,42 +551,42 @@
       {
         "title": "21ar/open-ui",
         "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-        "stars": 5194,
+        "stars": 5195,
         "language": "Python",
         "url": "https://github.com/21ar/open-ui"
       },
       {
         "title": "anomalyco/bloodshot",
         "description": "A code-first film studio written in Blood",
-        "stars": 3764,
+        "stars": 3771,
         "language": "C",
         "url": "https://github.com/anomalyco/bloodshot"
       },
       {
         "title": "context-dot-dev/blood-browser",
         "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "stars": 2747,
+        "stars": 2749,
         "language": "JavaScript",
         "url": "https://github.com/context-dot-dev/blood-browser"
       },
       {
         "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
         "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-        "stars": 2608,
+        "stars": 2609,
         "language": "",
         "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
       },
       {
         "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
         "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-        "stars": 2169,
+        "stars": 2170,
         "language": "",
         "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
       },
       {
         "title": "jualatikah/rob",
         "description": "",
-        "stars": 1944,
+        "stars": 1949,
         "language": "CSS",
         "url": "https://github.com/jualatikah/rob"
       },
@@ -607,7 +607,7 @@
       {
         "title": "pingdotgg/t3os",
         "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-        "stars": 1520,
+        "stars": 1522,
         "language": "Python",
         "url": "https://github.com/pingdotgg/t3os"
       },
@@ -656,14 +656,14 @@
       {
         "title": "brocketdesign/cat-cursor",
         "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-        "stars": 1009,
+        "stars": 1010,
         "language": "Swift",
         "url": "https://github.com/brocketdesign/cat-cursor"
       },
       {
         "title": "everettjf/PocketNT",
         "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
-        "stars": 999,
+        "stars": 1000,
         "language": "C++",
         "url": "https://github.com/everettjf/PocketNT"
       },
@@ -677,7 +677,7 @@
     ]
   },
   "bluesky": {
-    "fetchedAt": "2026-12-27T13:11:50.061Z",
+    "fetchedAt": "2026-12-27T13:14:13.573Z",
     "items": [
       {
         "title": "Netanyahu calls antigovernment rally",
@@ -732,12 +732,12 @@
     ]
   },
   "mastodon": {
-    "fetchedAt": "2026-12-27T13:11:50.180Z",
+    "fetchedAt": "2026-12-27T13:14:14.040Z",
     "items": [
       {
         "title": "#SilentSunday",
-        "uses": 359,
-        "accounts": 294,
+        "uses": 360,
+        "accounts": 295,
         "url": "https://mastodon.social/tags/silentsunday"
       },
       {
@@ -754,8 +754,8 @@
       },
       {
         "title": "#Caturday",
-        "uses": 67,
-        "accounts": 64,
+        "uses": 68,
+        "accounts": 65,
         "url": "https://mastodon.social/tags/caturday"
       },
       {
@@ -797,7 +797,7 @@
     ]
   },
   "coingecko": {
-    "fetchedAt": "2026-12-27T13:11:50.293Z",
+    "fetchedAt": "2026-12-27T13:14:14.124Z",
     "items": [
       {
         "title": "Le Chonk (CHONK)",
@@ -907,7 +907,7 @@
     ]
   },
   "appleApps": {
-    "fetchedAt": "2026-12-27T13:11:51.145Z",
+    "fetchedAt": "2026-12-27T13:14:19.462Z",
     "items": [
       {
         "title": "frenzy - friends only",
@@ -1211,6 +1211,174 @@
           "Dominican Republic Says It Seized Diesel Fuel Headed for Cuba",
           "Four killed in Nepal helicopter crash",
           "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+          "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+          "China threatens retaliation over US AI chip export bill",
+          "The quantum threat is approaching: WhatsApp upgrades your message security",
+          "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?"
+        ],
+        "googleNews:WORLD": [
+          "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+          "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+          "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
+          "Several killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
+          "Dominican Republic Says It Seized Diesel Fuel Headed for Cuba",
+          "Four killed in Nepal helicopter crash",
+          "How Ukraine Is Fighting Russia Around the World",
+          "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+          "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "Pope Leo XIV warns of AI risks in Christmas Day message",
+          "Germany deports Syrian mother, child stuck at Munich Airport for weeks amid asylum dispute",
+          "Clashes erupt in Beirut as Hezbollah protests Lebanon weapons truck ruling",
+          "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+          "Japan defense minister admits communication failures as army death scandal widens",
+          "20 women killed in second Nigeria stampede during Christmas food distribution",
+          "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+          "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+          "\"Why would it be Russia?\" Trump asks about Serbia's deadly plant blasts. Preliminary US intelligence points to Moscow"
+        ],
+        "hackerNews": [
+          "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "The bitter lesson of biology: Compute doesn’t always win",
+          "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "Pill designed to remove radioactive metals well tolerated in first human trial",
+          "Roughly Here: Finds where you are from network delay alone",
+          "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "Proxmox VE flaw lets container console users run commands as root on the host",
+          "UK Pirate Radio – Archive of British pirate radio stations",
+          "State of Obsidian 2026",
+          "Is buffer overflow detection already clean in Qwen3-32B?",
+          "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "Dav1d 1.6.0 Concorde",
+          "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+          "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "Dither is a programming language for creative coding",
+          "Asahi Linux Progress Linux 7.4",
+          "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+          "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "Revisiting Windows NT circa April 1991",
+          "Intel GPU D270: Software Ready for Evolving AI Models"
+        ],
+        "github": [
+          "fursonek/smooth",
+          "yetone/alma",
+          "21ar/open-ui",
+          "anomalyco/bloodshot",
+          "context-dot-dev/blood-browser",
+          "arezoumarita2-spec/ai-image-video-generators-no-filter",
+          "User-fpj/-NSFW-AI-Image-Video-Generator",
+          "jualatikah/rob",
+          "ThornMinister31/Lossless-Scaling-Desktop",
+          "vunokfertoas/codex-jailbreak",
+          "pingdotgg/t3os",
+          "rysana-os/ftlc",
+          "whstudio123/ChipCell",
+          "adaptyteam/paywall-expert",
+          "khang99kl/ai-pentest",
+          "cihataykas/talktofit-3d-exercises",
+          "Symbolia-Assurance/hybrid-cls-v2",
+          "brocketdesign/cat-cursor",
+          "everettjf/PocketNT",
+          "taehnkim/webxtract"
+        ],
+        "bluesky": [
+          "Netanyahu calls antigovernment rally",
+          "Israeli strike targets Hezbollah commander",
+          "China warns US over Cuba threats",
+          "Russia strikes Kyiv after truce",
+          "Boxing Day activities",
+          "Year-end 2026 roundups",
+          "Boreen daily trivia game",
+          "Possible bomb cyclone threatens East Coast",
+          "HBO Harry Potter boycott calls",
+          "Robert Eggers' Werwulf"
+        ],
+        "mastodon": [
+          "#SilentSunday",
+          "#ProverbsOrPsalmsForWhiners",
+          "#入管法改悪反対アクション",
+          "#Caturday",
+          "#HolidayRegretsASong",
+          "#日本社会はあらゆるルーツの人とともに",
+          "#stillersonntag",
+          "#年末なので今年描いた絵を出して今年最後に繋がりたい",
+          "#好きなミスドのドーナツ書いてね",
+          "#入管法改悪反対"
+        ],
+        "coingecko": [
+          "Le Chonk (CHONK)",
+          "Official Trump (TRUMP)",
+          "Bitcoin (BTC)",
+          "Venice Token (VVV)",
+          "TAU FA (TAUFA)",
+          "Magma Finance (MAGMA)",
+          "Solana (SOL)",
+          "Sui (SUI)",
+          "Bittensor (TAO)",
+          "XRP (XRP)",
+          "Pearl (PEARL)",
+          "Pi Network (PI)",
+          "Ethereum (ETH)",
+          "Zcash (ZEC)",
+          "Hyperliquid (HYPE)"
+        ],
+        "appleApps": [
+          "frenzy - friends only",
+          "Muse from Meta",
+          "Netflix Game Controller",
+          "Trump Accounts: Official App",
+          "TikTok Pro - Events",
+          "Aura Frames",
+          "Vinted: Pre-loved marketplace",
+          "ChatGPT",
+          "PineDrama - Short Dramas",
+          "Frameo",
+          "Claude by Anthropic",
+          "BlinkDrama - HD Short Dramas",
+          "tonies",
+          "Meta AI",
+          "Skylight App",
+          "VIZIO Remote (Official)",
+          "HBO Max: Stream Movies & TV",
+          "Bambu Handy",
+          "Oura",
+          "CapCut: Video & Photo Editor"
+        ]
+      }
+    },
+    {
+      "time": "2026-12-27T13:14:11.846Z",
+      "titles": {
+        "googleTrends:US": [
+          "chelsea f.c",
+          "india vs sri lanka t20",
+          "musician",
+          "the new york times",
+          "hearts vs hibernian",
+          "jaylen carey",
+          "arirang",
+          "weather atlanta",
+          "page six",
+          "daytona 500"
+        ],
+        "googleNews:US": [
+          "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+          "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+          "How Ukraine Is Fighting Russia Around the World",
+          "DOJ intensifies criminal probe into Rep Ilhan Omar’s citizenship as relative fights subpoena: report",
+          "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
+          "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+          "Nor’easter could disrupt travel as millions head home after Christmas",
+          "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+          "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
+          "Heavy rain, strong winds and flooding concerns return to Maine Monday",
+          "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+          "Several killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
+          "Dominican Republic Says It Seized Diesel Fuel Headed for Cuba",
+          "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
           "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
           "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
           "China threatens retaliation over US AI chip export bill",
