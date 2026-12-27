@@ -5,7 +5,34 @@ const HOUR_MS = 60 * 60 * 1000;
 const STALE_AFTER_MS = 6 * HOUR_MS;
 const WIKIPEDIA_STALE_AFTER_MS = 48 * HOUR_MS;
 
+const COUNTRY_NAMES = {
+  US: "United States",
+  GB: "United Kingdom",
+  DE: "Germany",
+  FR: "France",
+  IN: "India",
+  BR: "Brazil",
+  JP: "Japan",
+  RO: "Romania",
+};
+
+const NEWS_EDITION_NAMES = {
+  US: "United States",
+  WORLD: "World",
+};
+
+const LANGUAGE_NAMES = {
+  en: "English",
+  de: "German",
+  fr: "French",
+  es: "Spanish",
+  ja: "Japanese",
+  ro: "Romanian",
+};
+
 let trends = null;
+
+// ---------- Helpers ----------
 
 function safeUrl(value) {
   try {
@@ -36,11 +63,22 @@ function createLinkOrText(text, url, className) {
   return element;
 }
 
-function createMeta(text) {
-  const meta = document.createElement("span");
-  meta.className = "meta";
-  meta.textContent = text;
-  return meta;
+// Fills an <ol> with rows. Each row is { title, url, details },
+// where details is a list of { text, url } shown under the title (url is optional).
+function renderRows(listId, rows) {
+  const list = document.getElementById(listId);
+  list.replaceChildren();
+
+  for (const row of rows) {
+    const listItem = document.createElement("li");
+    listItem.append(createLinkOrText(row.title, row.url, "item-title"));
+    for (const detail of row.details) {
+      if (detail.text) {
+        listItem.append(createLinkOrText(detail.text, detail.url, "meta"));
+      }
+    }
+    list.append(listItem);
+  }
 }
 
 function formatAge(milliseconds) {
@@ -80,17 +118,49 @@ function showUpdated(elementId, fetchedAt, staleAfterMs, extraText) {
   }
 }
 
+// Shows a list (or "No data yet") for a { fetchedAt, items } object.
+function renderList(listId, updatedId, data, staleAfterMs, toRow, extraText) {
+  if (!data || !Array.isArray(data.items)) {
+    showUpdated(updatedId, null);
+    renderRows(listId, []);
+    return;
+  }
+  showUpdated(updatedId, data.fetchedAt, staleAfterMs, extraText);
+  renderRows(listId, data.items.map(toRow));
+}
+
+// Fills a <select> with the keys that exist in the data.
+// The selector is hidden when there is only one choice.
+function fillSelect(selectId, labelId, keys, names) {
+  const select = document.getElementById(selectId);
+  select.replaceChildren();
+  for (const key of keys) {
+    const option = document.createElement("option");
+    option.value = key;
+    option.textContent = names[key] || key;
+    select.append(option);
+  }
+  document.getElementById(labelId).hidden = keys.length < 2;
+}
+
+function formatNumber(value) {
+  return Number(value).toLocaleString();
+}
+
+// ---------- Sections ----------
+
 function renderMultiCountry() {
-  const list = document.getElementById("multi-country-list");
-  const emptyMessage = document.getElementById("multi-country-empty");
-  list.replaceChildren();
+  const googleTrends = trends.googleTrends || {};
+  const countries = Object.keys(googleTrends);
+  document.getElementById("multi-country").hidden = countries.length < 2;
+  if (countries.length < 2) {
+    return;
+  }
 
   // Map of normalized title -> { title, countries }
   const byTitle = new Map();
-  const googleTrends = trends.googleTrends || {};
-
-  for (const country of Object.keys(googleTrends)) {
-    const items = googleTrends[country].items || [];
+  for (const country of countries) {
+    const items = googleTrends[country]?.items || [];
     for (const item of items) {
       const key = String(item.title).trim().toLowerCase();
       if (!byTitle.has(key)) {
@@ -111,92 +181,166 @@ function renderMultiCountry() {
   }
   shared.sort((a, b) => b.countries.length - a.countries.length);
 
-  for (const entry of shared) {
-    const listItem = document.createElement("li");
-    const title = document.createElement("span");
-    title.className = "item-title";
-    title.textContent = entry.title;
-    listItem.append(title, createMeta(entry.countries.join(", ")));
-    list.append(listItem);
+  renderRows(
+    "multi-country-list",
+    shared.map((entry) => ({ title: entry.title, details: [{ text: entry.countries.join(", ") }] }))
+  );
+  document.getElementById("multi-country-empty").hidden = shared.length > 0;
+}
+
+// Counts how often each Google Trends title appeared in the saved snapshots.
+function renderHistory() {
+  const history = Array.isArray(trends.history) ? trends.history : [];
+  const summary = document.getElementById("history-summary");
+
+  if (history.length === 0) {
+    summary.textContent = "No history yet.";
+    renderRows("history-list", []);
+    return;
   }
 
-  emptyMessage.hidden = shared.length > 0;
+  // Map of normalized title -> { title, updatesSeen, countries }
+  const byTitle = new Map();
+  for (const snapshot of history) {
+    const seenInThisSnapshot = new Set();
+    for (const country of Object.keys(snapshot.googleTrends || {})) {
+      for (const title of snapshot.googleTrends[country]) {
+        const key = String(title).trim().toLowerCase();
+        if (!byTitle.has(key)) {
+          byTitle.set(key, { title: title, updatesSeen: 0, countries: [] });
+        }
+        const entry = byTitle.get(key);
+        if (!seenInThisSnapshot.has(key)) {
+          entry.updatesSeen++;
+          seenInThisSnapshot.add(key);
+        }
+        if (!entry.countries.includes(country)) {
+          entry.countries.push(country);
+        }
+      }
+    }
+  }
+
+  const entries = Array.from(byTitle.values());
+  entries.sort((a, b) => b.updatesSeen - a.updatesSeen || b.countries.length - a.countries.length);
+
+  const firstTime = new Date(history[0].time).toLocaleString();
+  const lastTime = new Date(history[history.length - 1].time).toLocaleString();
+  summary.textContent = `${history.length} updates from ${firstTime} to ${lastTime}, most persistent first.`;
+
+  renderRows(
+    "history-list",
+    entries.slice(0, 20).map((entry) => ({
+      title: entry.title,
+      details: [{ text: `in ${entry.updatesSeen} of ${history.length} updates · ${entry.countries.join(", ")}` }],
+    }))
+  );
 }
 
 function renderGoogle() {
   const country = document.getElementById("country-select").value;
-  const list = document.getElementById("google-list");
-  list.replaceChildren();
-
   const data = (trends.googleTrends || {})[country];
-  if (!data) {
-    showUpdated("google-updated", null);
-    return;
-  }
-  showUpdated("google-updated", data.fetchedAt, STALE_AFTER_MS);
+  renderList("google-list", "google-updated", data, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    details: [
+      { text: item.traffic ? `${item.traffic} searches` : "" },
+      { text: item.newsTitle, url: item.newsUrl },
+    ],
+  }));
+}
 
-  for (const item of data.items) {
-    const listItem = document.createElement("li");
-    const title = document.createElement("span");
-    title.className = "item-title";
-    title.textContent = item.title;
-    listItem.append(title);
-
-    if (item.traffic) {
-      listItem.append(createMeta(`${item.traffic} searches`));
-    }
-    if (item.newsTitle) {
-      const news = createLinkOrText(item.newsTitle, item.newsUrl, "meta");
-      listItem.append(news);
-    }
-    list.append(listItem);
-  }
+function renderNews() {
+  const edition = document.getElementById("news-select").value;
+  const data = (trends.googleNews || {})[edition];
+  renderList("news-list", "news-updated", data, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    url: item.url,
+    details: [{ text: item.source }],
+  }));
 }
 
 function renderWikipedia() {
   const language = document.getElementById("language-select").value;
-  const list = document.getElementById("wikipedia-list");
-  list.replaceChildren();
-
   const data = (trends.wikipedia || {})[language];
-  if (!data) {
-    showUpdated("wikipedia-updated", null);
-    return;
-  }
-  showUpdated("wikipedia-updated", data.fetchedAt, WIKIPEDIA_STALE_AFTER_MS, `views on ${data.date}`);
-
-  for (const item of data.items) {
-    const listItem = document.createElement("li");
-    listItem.append(
-      createLinkOrText(item.title, item.url, "item-title"),
-      createMeta(`${Number(item.views).toLocaleString()} views`)
-    );
-    list.append(listItem);
-  }
+  const extraText = data ? `views on ${data.date}` : "";
+  renderList(
+    "wikipedia-list",
+    "wikipedia-updated",
+    data,
+    WIKIPEDIA_STALE_AFTER_MS,
+    (item) => ({
+      title: item.title,
+      url: item.url,
+      details: [{ text: `${formatNumber(item.views)} views` }],
+    }),
+    extraText
+  );
 }
 
 function renderHackerNews() {
-  const list = document.getElementById("hacker-news-list");
-  list.replaceChildren();
-
-  const data = trends.hackerNews;
-  if (!data) {
-    showUpdated("hacker-news-updated", null);
-    return;
-  }
-  showUpdated("hacker-news-updated", data.fetchedAt, STALE_AFTER_MS);
-
-  for (const item of data.items) {
-    const listItem = document.createElement("li");
-    const meta = createLinkOrText(
-      `${item.points} points · ${item.comments} comments`,
-      item.discussionUrl,
-      "meta"
-    );
-    listItem.append(createLinkOrText(item.title, item.url, "item-title"), meta);
-    list.append(listItem);
-  }
+  renderList("hacker-news-list", "hacker-news-updated", trends.hackerNews, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    url: item.url,
+    details: [{ text: `${item.points} points · ${item.comments} comments`, url: item.discussionUrl }],
+  }));
 }
+
+function renderGitHub() {
+  renderList("github-list", "github-updated", trends.github, STALE_AFTER_MS, (item) => {
+    let stats = `★ ${formatNumber(item.stars)}`;
+    if (item.language) {
+      stats += ` · ${item.language}`;
+    }
+    return {
+      title: item.title,
+      url: item.url,
+      details: [{ text: item.description }, { text: stats }],
+    };
+  });
+}
+
+function renderBluesky() {
+  renderList("bluesky-list", "bluesky-updated", trends.bluesky, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    url: item.url,
+    details: [{ text: item.description }],
+  }));
+}
+
+function renderMastodon() {
+  renderList("mastodon-list", "mastodon-updated", trends.mastodon, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    url: item.url,
+    details: [{ text: `${formatNumber(item.uses)} posts by ${formatNumber(item.accounts)} accounts today` }],
+  }));
+}
+
+function renderCoinGecko() {
+  renderList("coingecko-list", "coingecko-updated", trends.coingecko, STALE_AFTER_MS, (item) => {
+    const parts = [];
+    if (item.rank) {
+      parts.push(`market cap #${item.rank}`);
+    }
+    if (item.priceUsd !== null) {
+      parts.push(`$${Number(item.priceUsd).toPrecision(4)}`);
+    }
+    if (item.change24h !== null) {
+      const sign = item.change24h > 0 ? "+" : "";
+      parts.push(`${sign}${Number(item.change24h).toFixed(1)}% 24h`);
+    }
+    return { title: item.title, url: item.url, details: [{ text: parts.join(" · ") }] };
+  });
+}
+
+function renderApple() {
+  renderList("apple-list", "apple-updated", trends.appleApps, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    url: item.url,
+    details: [{ text: item.developer }],
+  }));
+}
+
+// ---------- Start ----------
 
 async function start() {
   try {
@@ -212,12 +356,24 @@ async function start() {
     return;
   }
 
+  fillSelect("country-select", "country-label", Object.keys(trends.googleTrends || {}), COUNTRY_NAMES);
+  fillSelect("news-select", "news-label", Object.keys(trends.googleNews || {}), NEWS_EDITION_NAMES);
+  fillSelect("language-select", "language-label", Object.keys(trends.wikipedia || {}), LANGUAGE_NAMES);
+
   renderMultiCountry();
+  renderHistory();
   renderGoogle();
+  renderNews();
   renderWikipedia();
   renderHackerNews();
+  renderGitHub();
+  renderBluesky();
+  renderMastodon();
+  renderCoinGecko();
+  renderApple();
 
   document.getElementById("country-select").addEventListener("change", renderGoogle);
+  document.getElementById("news-select").addEventListener("change", renderNews);
   document.getElementById("language-select").addEventListener("change", renderWikipedia);
 }
 

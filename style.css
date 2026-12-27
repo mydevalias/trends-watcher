@@ -63,7 +63,7 @@ main {
   padding-bottom: 32px;
 }
 
-#multi-country,
+.wide,
 #load-error {
   grid-column: 1 / -1;
 }
@@ -163,11 +163,11 @@ a.meta {
   color: var(--link);
 }
 
-#multi-country-list {
+.columns {
   columns: 2 300px;
   column-gap: 32px;
 }
 
-#multi-country-list li {
+.columns li {
   break-inside: avoid;
 }

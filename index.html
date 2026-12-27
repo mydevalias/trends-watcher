@@ -16,53 +16,90 @@
   <main>
     <p id="load-error" class="error" hidden></p>
 
-    <section id="multi-country">
+    <!-- Shown only when Google Trends has 2 or more countries. -->
+    <section id="multi-country" class="wide" hidden>
       <h2>Trending in several countries</h2>
       <p class="hint">Google Trends searches that appear in 2 or more countries.</p>
-      <ol id="multi-country-list" class="list"></ol>
+      <ol id="multi-country-list" class="list columns"></ol>
       <p id="multi-country-empty" class="empty" hidden>No search is trending in more than one country right now.</p>
     </section>
 
-    <section id="google">
+    <section id="history" class="wide">
+      <h2>Google Trends, last 6 hours</h2>
+      <p id="history-summary" class="hint"></p>
+      <ol id="history-list" class="list columns"></ol>
+    </section>
+
+    <section>
       <div class="section-header">
         <h2>Google Trends</h2>
-        <label>
+        <label id="country-label">
           Country
-          <select id="country-select">
-            <option value="US">United States</option>
-            <option value="GB">United Kingdom</option>
-            <option value="DE">Germany</option>
-            <option value="FR">France</option>
-            <option value="IN">India</option>
-            <option value="BR">Brazil</option>
-            <option value="JP">Japan</option>
-            <option value="RO">Romania</option>
-          </select>
+          <select id="country-select"></select>
         </label>
       </div>
       <p id="google-updated" class="updated"></p>
       <ol id="google-list" class="list"></ol>
     </section>
 
-    <section id="wikipedia">
+    <section>
+      <div class="section-header">
+        <h2>Google News</h2>
+        <label id="news-label">
+          Edition
+          <select id="news-select"></select>
+        </label>
+      </div>
+      <p id="news-updated" class="updated"></p>
+      <ol id="news-list" class="list"></ol>
+    </section>
+
+    <section>
       <div class="section-header">
         <h2>Wikipedia</h2>
-        <label>
+        <label id="language-label">
           Language
-          <select id="language-select">
-            <option value="en">English</option>
-            <option value="ro">Romanian</option>
-          </select>
+          <select id="language-select"></select>
         </label>
       </div>
       <p id="wikipedia-updated" class="updated"></p>
       <ol id="wikipedia-list" class="list"></ol>
     </section>
 
-    <section id="hacker-news">
+    <section>
       <h2>Hacker News</h2>
       <p id="hacker-news-updated" class="updated"></p>
       <ol id="hacker-news-list" class="list"></ol>
+    </section>
+
+    <section>
+      <h2>GitHub: new repos this week</h2>
+      <p id="github-updated" class="updated"></p>
+      <ol id="github-list" class="list"></ol>
+    </section>
+
+    <section>
+      <h2>Bluesky topics</h2>
+      <p id="bluesky-updated" class="updated"></p>
+      <ol id="bluesky-list" class="list"></ol>
+    </section>
+
+    <section>
+      <h2>Mastodon hashtags</h2>
+      <p id="mastodon-updated" class="updated"></p>
+      <ol id="mastodon-list" class="list"></ol>
+    </section>
+
+    <section>
+      <h2>CoinGecko trending coins</h2>
+      <p id="coingecko-updated" class="updated"></p>
+      <ol id="coingecko-list" class="list"></ol>
+    </section>
+
+    <section>
+      <h2>App Store top free (US)</h2>
+      <p id="apple-updated" class="updated"></p>
+      <ol id="apple-list" class="list"></ol>
     </section>
   </main>
 

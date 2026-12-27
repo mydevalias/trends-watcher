@@ -25,6 +25,9 @@ jobs:
       - run: npm ci
 
       - run: node scripts/fetch-trends.js
+        env:
+          # Used only for the GitHub search API, which has a low anonymous rate limit.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit data/trends.json if it changed
         run: |

@@ -1,0 +1,71 @@
+# Trends Watcher
+
+A static page that shows what is trending right now. There is no backend:
+a scheduled GitHub Action runs `scripts/fetch-trends.js` every 30 minutes,
+commits the result to `data/trends.json`, and GitHub Pages serves the site.
+
+Sources (no API keys):
+
+| Section | Source |
+| --- | --- |
+| Google Trends | `trends.google.com/trending/rss?geo=US` (10 items per country) |
+| Google Trends, last 6 hours | Snapshots of the Google Trends titles from each run, kept for 6 hours |
+| Google News | Top stories RSS for the US edition and the World section |
+| Wikipedia | Wikimedia top articles for en.wikipedia, yesterday (UTC) |
+| Hacker News | `hn.algolia.com` front page |
+| GitHub | Most-starred repos created in the last 7 days (search API) |
+| Bluesky | Trending topics (unofficial endpoint, may change) |
+| Mastodon | Trending hashtags on mastodon.social |
+| CoinGecko | Trending coins |
+| App Store | Apple top free apps, US |
+
+If a source fails, its previous data is kept and the page shows its age.
+A list is marked "Outdated" after 6 hours (48 hours for Wikipedia).
+
+## Run locally
+
+Requires Node.js 22 or newer.
+
+```sh
+npm ci
+node scripts/fetch-trends.js
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000/.
+
+## Enable GitHub Pages
+
+1. Push the repository to GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
+4. The site will be at `https://<username>.github.io/<repo-name>/`.
+
+## Run the workflow manually
+
+1. Go to the **Actions** tab and select **Update trends**.
+2. Click **Run workflow** and choose `main`.
+
+The workflow commits `data/trends.json` only when it changed. It also runs
+on its own at minutes 17 and 47 of every hour. GitHub may delay or skip
+scheduled runs when it is busy.
+
+## Adding countries or languages later
+
+- Google Trends: add country codes to `GOOGLE_TRENDS_COUNTRIES` in
+  `scripts/fetch-trends.js`. With 2 or more countries, the page shows a
+  country selector and a "Trending in several countries" section.
+- Wikipedia: add an entry to `WIKIPEDIA_LANGUAGES`. Each language has its
+  own main page title and special-page prefix. These were checked against
+  the live API:
+
+  | Language | Main page | Special prefix |
+  | --- | --- | --- |
+  | de | `Wikipedia:Hauptseite` | `Spezial:` |
+  | fr | `Wikipédia:Accueil_principal` | `Spécial:` |
+  | es | `Wikipedia:Portada` | `Especial:` |
+  | ja | `メインページ` | `特別:` |
+  | ro | `Pagina_principală` | `Special:` |
+
+Google Trends has no worldwide RSS feed: without a `geo` value it returns
+the feed for the caller's own location.

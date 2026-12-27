@@ -1,11 +1,11 @@
 {
   "googleTrends": {
     "US": {
-      "fetchedAt": "2026-12-27T11:56:52.818Z",
+      "fetchedAt": "2026-12-27T12:03:16.531Z",
       "items": [
         {
           "title": "marco rubio",
-          "traffic": "100+",
+          "traffic": "200+",
           "newsTitle": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
           "newsUrl": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
         },
@@ -14,6 +14,12 @@
           "traffic": "100+",
           "newsTitle": "Detroit Tigers 2026 position player combine: Arm Strength",
           "newsUrl": "https://www.blessyouboys.com/detroit-tigers-opinions-analysis/102204/detroit-tigers-analysis-arm-strength-ben-malgeri-zach-mckinstry-max-clark"
+        },
+        {
+          "title": "wnba",
+          "traffic": "10000+",
+          "newsTitle": "Women's sports outlet leaves Sophie Cunningham off its list of the year's most viral female athletes | OutKick",
+          "newsUrl": "https://www.foxnews.com/outkick-sports/womens-sports-outlet-leaves-sophie-cunningham-off-list-years-most-viral-female-athletes"
         },
         {
           "title": "las vegas weather",
@@ -26,6 +32,12 @@
           "traffic": "100+",
           "newsTitle": "‘I made a promise to myself at 25’: Kylie Jenner has made a decision on kids with Timothée Chalamet",
           "newsUrl": "https://www.yahoo.com/entertainment/celebrity/articles/made-promise-myself-25-kylie-113056492.html"
+        },
+        {
+          "title": "nfl scores yesterday",
+          "traffic": "20000+",
+          "newsTitle": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+          "newsUrl": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026"
         },
         {
           "title": "sam elliott",
@@ -50,481 +62,225 @@
           "traffic": "100+",
           "newsTitle": "Kirby Smart provides Nate Frazier update ahead of Peach Bowl",
           "newsUrl": "https://ugawire.usatoday.com/story/sports/college/bulldogs/football/2026/12/22/georgia-football-nate-frazier-injury-update-peach-bowl/93335362007/"
+        }
+      ]
+    }
+  },
+  "googleNews": {
+    "US": {
+      "fetchedAt": "2026-12-27T12:03:16.756Z",
+      "items": [
+        {
+          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5"
         },
         {
-          "title": "megan fox",
-          "traffic": "100+",
-          "newsTitle": "'World's sexiest woman' makes sensational claim after she's pictured kissing fan-favourite actor",
-          "newsUrl": "https://heatworld.com/celebrity/news/worlds-sexiest-woman-makes-sensational-claim-after-shes-pictured-kissing-fan-favourite-actor/"
+          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
         },
         {
-          "title": "the walking dead",
-          "traffic": "100+",
-          "newsTitle": "The Walking Dead Universe Begins Hitting Netflix in 2027: Every Release Date Confirmed So Far",
-          "newsUrl": "https://www.whats-on-netflix.com/coming-soon/the-walking-dead-universe-netflix-release-dates-2027/"
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5"
+        },
+        {
+          "title": "DOJ intensifies criminal probe into Rep Ilhan Omar’s citizenship as relative fights subpoena: report",
+          "source": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzNUX1Z5dktxVTBLMFk2bDNDYnRUOWdhYnF5bE40UkRVWDhORTZjVDF6WmU5VjRaZ1llR0FDQU1PeVNaOThNek1FS1c1dFRkZF9fakR5UGxpa1VudG9RQzZXUi1KdlRYM0tST0xranVLdGQ2MEFRVVJfcDZQWTY1MWtVNDlyVEhHMTBWcEJ0OTZFSWZfbmtYbkg3T0o1eWdzVGU3WlozcDZ0TjZtT2ZlaU1EQkNId9IBuwFBVV95cUxOQVVQSmRoNFByTXd5ZklmYnlkUUowY0VZTmVHbkhQQ0lZZGNzWjloTllncXBFVnZ4dHJLb29WYzlud2puSEVfaEpPVWlBZGwtMGRpNXpUbGFEVTA1czhJQWgySVlZODdDbzRUMk13Zmh1Z3R0T2ZXTVd3VnJuOU9KREo3LWc3T2RaZ25vcm5CNGNaZTI1ZE1YdFlfVno2TVdtM0NGUE5TNzAxbVltc0VLRW80YmE0MkxvMUNj?oc=5"
+        },
+        {
+          "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+          "source": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejNqZWczOURDalRxUFR3LXFQdkxic1RYdjgtLWs5REpuWUcwOTZPMV9jdUFXNlp6VFRyRmNSRHF5ak04QnF0QlNYUzJmQnMzYVpWaW5VTTNQOU9TUkxlbHQ3cDllYUVPRFU0cFdTUThvZXB1U1ZfblZiTnlHdlpUb1l6VVRvcUU2OWhsUDNXOFdJT09xMmVwaFVISGZNNE5RTzBQcEdBTWdzLW9GNW9kN1VfZw?oc=5"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
+        },
+        {
+          "title": "Nor’easter could disrupt travel as millions head home after Christmas",
+          "source": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5"
+        },
+        {
+          "title": "Three children, one woman stabbed to death in Florida",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5"
+        },
+        {
+          "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
+          "source": "KCRA",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5"
+        },
+        {
+          "title": "Heavy rain, strong winds and flooding concerns return to Maine Monday",
+          "source": "WMTW",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNldvVTBkUThxdk9GN01lZ3MyOWpQRUVuZV83SjNFWFltc1M5ME9NbXViMU5ZcGFtbmlHeUpDRWhza1JiZW1Id2liYmF5aE9SMlZNNkRnNi1PTWNHZmVsSXNrY01OSXkwRkdZSkhTb3dmZFppb3NLUFJZUEs3OXJsSnkybFNnTHJ2cHVJbFRqRTdNenhoYnM1RkRwejBwckpPN0xKNlEySXhRQQ?oc=5"
+        },
+        {
+          "title": "Four killed in Nepal helicopter crash",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5"
+        },
+        {
+          "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5"
+        },
+        {
+          "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5"
+        },
+        {
+          "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "source": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVlnbW8tQTE3SjFuTXh3akRsSkZ4eFFDcXhBZnNRcURKMGd2ODdPeWZVd20xRWZRQldqWmg0V3MtMk5HT19sMHlHQ0drYWdVbWgyamoyNDFudno0UVEyR3FYLTlaYlloVEFFS2I2aW4yNjFzVU0ydDIzSjZvWHB5TGJ6UXpOclVtX0lsdEJ2RdIBlAFBVV95cUxPX0Y0Z21SVHh6Yms5cjBJMmd0Y1FhYjdXX2pJV1dja0ZxelNoWGRsWC1rMVNfV05kanJDS1VEQjlKSXFKRUVQZG5TbjFpb3JNVVVlX0tXVjMtQWcwcEhxMVAxMWF2c0V3YUR2UVVLTUdRMDFDVkZpenJ6MWJUbU13UnBsWVhING9Tc0VIZW5pbXF6bjNK?oc=5"
+        },
+        {
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5"
+        },
+        {
+          "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+        },
+        {
+          "title": "China threatens retaliation over US AI chip export bill",
+          "source": "NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5"
+        },
+        {
+          "title": "Economy And Stock Market Outlook For 2027 (Upgrade)",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5"
+        },
+        {
+          "title": "The quantum threat is approaching: WhatsApp upgrades your message security",
+          "source": "Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKRnAwaU11U3hQY3BfeC04WEpZbnh6UzVJejVIMlpBR21uckxPZmdhay1YTV9COGlxekNrWV9ab2x5SHhSRGc3V0o4S2E4SFI1cUNEcVQ0UTlsTVplb3IycmFRRnNMbjN4d2ZEMjhB?oc=5"
+        },
+        {
+          "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+          "source": "9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOajlNVWxnRXE3b2ljaFpMSXFFWnBCbzVpUF9fWDcwZ09PUng5YnQxOEoxZTFkTEQwWGRtNGlBcTRUNzgxckhfUVRFVkp3S2lTcTBBTUdOUG1reV92cjdOVzVub0F5YTZyZ3prSi1qRnIwWTRNWkZwYm1XMGxRRzRiLVI5RQ?oc=5"
         }
       ]
     },
-    "GB": {
-      "fetchedAt": "2026-12-27T11:56:52.920Z",
+    "WORLD": {
+      "fetchedAt": "2026-12-27T12:03:17.024Z",
       "items": [
         {
-          "title": "areas facing snow tuesday",
-          "traffic": "1000+",
-          "newsTitle": "Met Office names 4 areas facing snow on Tuesday - full list",
-          "newsUrl": "https://www.express.co.uk/news/weather/2277192/met-office-names-4-areas-snow"
+          "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5"
         },
         {
-          "title": "russia ukraine war",
-          "traffic": "200+",
-          "newsTitle": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-          "newsUrl": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
         },
         {
-          "title": "diogo moreira",
-          "traffic": "200+",
-          "newsTitle": "Honda MotoGP rider Diogo Moreira involved in drink-driving incident",
-          "newsUrl": "https://www.crash.net/motogp/news/1112456/1/honda-motogp-rider-diogo-moreira-involved-drink-driving-incident"
+          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnFBWXdZNlRRMGZnSEpfZ1k4SDlXLW5zQ3lmZklRdFRfdmZsV3ZBbmFXalROWms0VkpscmRNRGdjcDVLbndiZHl4S2h3NWhCTTFMYVJTV29sRU56WnJUaW43cXdFTy1ueVRucHJpOUdFcDdXOUZCSk1YaS1kWUEydXNjT284dVJraTh2RnlKRkJ2YWdRVU4tQ0Nnc2lDQlFoY2loRmJKVUlEdU1tLXVlTU5BN3TSAboBQVVfeXFMT2N0WGNQdVVTUGFWTjNkaUVLLWFIeHFQaXE3SGVDSEVkR1dWck1JNnBqX2N4V2N0aTJhVzNxdTBnTjE0RDlQUTN2aVNaYzVhal9tR25ELV9oY3k4cVB5UlltQ2RwOUM5QW9JOW9lcURHclBkSFA0ajhETDdJeDFYX290NlhyOWI5UU94NHRDQmdyV1VXYTJQUXVSd05sZnhUMVhfWERYdUszTkJmaFNoVmNiT2s3MUJCWjJ3?oc=5"
         },
         {
-          "title": "football transfer news man utd",
-          "traffic": "500+",
-          "newsTitle": "Football gossip: Nunez, Keane, Camara, Schade, Balogun, Sakamoto",
-          "newsUrl": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo"
+          "title": "Four killed in Nepal helicopter crash",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5"
         },
         {
-          "title": "jordan cox",
-          "traffic": "200+",
-          "newsTitle": "Wicketkeeping position is Jordan Cox’s to lose whatever England may say",
-          "newsUrl": "https://www.thetimes.com/sport/cricket/article/jordan-cox-jamie-smith-england-south-africa-gdg6bdjvk"
+          "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5"
         },
         {
-          "title": "lucas tindall christmas debut",
-          "traffic": "500+",
-          "newsTitle": "Princess Anne’s Only Grandson Makes His Royal Christmas Debut",
-          "newsUrl": "https://www.townandcountrymag.com/society/tradition/a74793931/princess-anne-grandson-lucas-royal-christmas-debut/"
+          "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "source": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVlnbW8tQTE3SjFuTXh3akRsSkZ4eFFDcXhBZnNRcURKMGd2ODdPeWZVd20xRWZRQldqWmg0V3MtMk5HT19sMHlHQ0drYWdVbWgyamoyNDFudno0UVEyR3FYLTlaYlloVEFFS2I2aW4yNjFzVU0ydDIzSjZvWHB5TGJ6UXpOclVtX0lsdEJ2RdIBlAFBVV95cUxPX0Y0Z21SVHh6Yms5cjBJMmd0Y1FhYjdXX2pJV1dja0ZxelNoWGRsWC1rMVNfV05kanJDS1VEQjlKSXFKRUVQZG5TbjFpb3JNVVVlX0tXVjMtQWcwcEhxMVAxMWF2c0V3YUR2UVVLTUdRMDFDVkZpenJ6MWJUbU13UnBsWVhING9Tc0VIZW5pbXF6bjNK?oc=5"
         },
         {
-          "title": "gus atkinson",
-          "traffic": "500+",
-          "newsTitle": "South Africa vs England second Test live commentary as Stephen Fleming targets series win",
-          "newsUrl": "https://talksport.com/sport/4780936/south-africa-england-second-test-live-commentary-stephen-fleming/"
+          "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5"
         },
         {
-          "title": "chinese new year 2027",
-          "traffic": "200+",
-          "newsTitle": "Pay out two months' worth of pension and social insurance benefits together during Tet holiday.",
-          "newsUrl": "https://www.vietnam.vn/en/thuc-hien-chi-tra-gop-2-thang-luong-huu-tro-cap-bhxh-dip-tet"
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlpIWVZqZlR2TGRkRGhBc09weDZUcWJYZUVjbGpwbDFfUmdldzBtT1BNdTRfVmZYYmpBUEd6NG0tNXFsa05FMFl5SC0wSHE1TEhIWUZST2hTZEl2WUdvSjZUWGNiSHRYOWdPbURFUi1wN2lOd29Lc1FTXzhQY01QUTVpWjhRLURRX2RTcG9QZTV6VmVZcWFNTjRlc1haM1hCQ0QxS0tsQkFSay1Tdzl4SUJwaml4QdIBuwFBVV95cUxNVVpZb1dmbF82aFNmNmVLQjhickxCaVh2RzhNdUs2NkhoOS00NEd6X0h4eWZZY1pVQ2VNRUo3NnlOWFJVMTFzYlNJTEQzVHlLWFRQR1M1QU5INkVFc0ZoSG1YVDFwMnZCWU93OFZSU2dpQnRZYkFYRGdOcWJnelFzUHNXd0x4Zkp0M0hOTzhKYWpsOE5EQWJrcTJ4b3pxUmxSRTZrUWl1elZsTHhwc09zcXFqaVpsOF9SM29v?oc=5"
         },
         {
-          "title": "hearts vs hibernian",
-          "traffic": "2000+",
-          "newsTitle": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
-          "newsUrl": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o"
+          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
         },
         {
-          "title": "m25 traffic",
-          "traffic": "200+",
-          "newsTitle": "Major motorway closed after multi-vehicle crash near shopping hub",
-          "newsUrl": "https://www.thesun.co.uk/news/41506971/motorway-closed-crash-shoppers-warned/"
-        }
-      ]
-    },
-    "DE": {
-      "fetchedAt": "2026-12-27T11:56:53.264Z",
-      "items": [
-        {
-          "title": "heiner brand",
-          "traffic": "200+",
-          "newsTitle": "Handball-WM - Brands WM-Warnung: Mir wird zu viel von Dänemark gesprochen - Sport - SZ.de",
-          "newsUrl": "https://www.sueddeutsche.de/sport/handball-wm-brands-wm-warnung-mir-wird-zu-viel-von-daenemark-gesprochen-dpa.urn-newsml-dpa-com-20090101-261227-930-203747"
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5"
         },
         {
-          "title": "wald",
-          "traffic": "200+",
-          "newsTitle": "Landwirt kauft Ackerland für 125.680 Euro: Gemeinde nimmt Landwirt den Acker weg",
-          "newsUrl": "https://www.agrarheute.com/land-leben/landwirt-kauft-ackerland-fuer-125680-euro-gemeinde-nimmt-landwirt-acker-weg-644696"
+          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+          "source": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpJamFWcHA0WEhFd2dFcXpyNDkybkhZQy1SYko1NzRoTG9kZjlTeVphUnJ3ODF4S3dNbjl2MmMxcm52VkFnSmFKeGZ1anpwUzI2R3BLaGdPdkFjY3BSazVyTDF3bGxZRWNtVjV2ejZWY3lCYnMwcU9sbnc3a1VQQ0w1Wm5RNkhFT0dHR2RBcEFicDlvNUQ0bDg5blBYcVc0SUZwYzlVam0?oc=5"
         },
         {
-          "title": "leni klum",
-          "traffic": "200+",
-          "newsTitle": "Leni Klum bricht immer wieder dieses bekannte Mode-No-Go – und beweist, wie veraltet die Styling-Regel ist",
-          "newsUrl": "https://www.glamour.de/artikel/leni-klum-bricht-immer-mode-no-go-styling-inspiration"
+          "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks amid asylum dispute",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1VUTjBDcVNQR1p3dDlNYUZyUE9EUmMxOFlUblZON0szeDZmdFN4OVpmX3ctV2V1VUtuZEpNbFFHN08yOTJfRHpSUzY4Wll2VDY4WHUzeWdfaTdkZlRfSlV0MjdNck9jXzd0UVhQQ1BCZ2VVY01KNDY0QzdjcEkxQV9sdFlKREQ5Wjh2c2FFT1p3T0xJY1hRVU5LeFNkNEp6dEZFbNIBpAFBVV95cUxNdlZ5akIxdzdoQzRNcWVYUzBFeUtVYUROaThpYlFiLWFWSGRScHBWRmZfMW1XamdiZjNqWWFILXNwSGQ1emlRZ21YaFF1MWFic014U3JqbmRfYVJkOWZSM19RYzJ4SU10VnRvS3loZ3JGaERqMmJ0S1VBYWhNd3Z6aDVtamxLbmNucm9mdTVZWWR1bjBsVHhLNGtFU0dxYnJEeVlQTA?oc=5"
         },
         {
-          "title": "vierschanzentournee",
-          "traffic": "5000+",
-          "newsTitle": "Vierschanzentournee: England der Schanzen: Skispringer warten seit 25 Jahren",
-          "newsUrl": "https://www.zeit.de/news/2026-12/27/england-der-schanzen-skispringer-warten-seit-25-jahren"
+          "title": "Japan defense minister admits communication failures as army death scandal widens",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamZ5NTZ5R0FCNDkwR3JYRlZsYVdZaHRxcng1anF2cThqT1poWnFZNzFpMmRVc3ZwenV2a0ZKbTdFb3I3YnltRkdPODduM3lQWWRiRnN5eFFPUWpLeUlKRWtETVI2TlhpRmNLNGZRZU4zX0U1N2NsaTBWaXVPWkRpTW1tUUV3UW45ckU5dkZ2NGI5VTBBeXpuWDJUbVN4V1U4Znc?oc=5"
         },
         {
-          "title": "europas sportler des jahres",
-          "traffic": "200+",
-          "newsTitle": "Europas Sportler des Jahres: Alexander Zverev und Harry Kane vom FC Bayern verpassen klar das Treppchen",
-          "newsUrl": "https://www.spox.com/mehrsport/news/europas-sportler-des-jahres-alexander-zverev-und-harry-kane-vom-fc-bayern-verpassen-klar-das-treppchen/blt6f434c3cf77603e1"
+          "title": "Clashes erupt in Beirut as Hezbollah protests Lebanon weapons truck ruling",
+          "source": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lSGk4dnF6bkRjbWt2ZDdKWnd0cUZySnJpTWF4M0hXRVBNZEpSVm53ZlNXSVBtckxDem9KSGpZbkJzTlRSa251N0kzQjlqNFBjUTdSeTVKWlRRN1pU?oc=5"
         },
         {
-          "title": "nicolò tresoldi",
-          "traffic": "200+",
-          "newsTitle": "Forbs, messaggi d’amore al Milan: \"Per me sarebbe il top\"",
-          "newsUrl": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/milan/2026/12/27-153532224/forbs_messaggi_damore_al_milan_per_me_sarebbe_il_top"
+          "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+          "source": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmxSLU1OMHQ3dUl4cGItVnZIRVJOR1poVTlrdHF6SElXUHk1b1lFS21rb19ldWpBbHczVGN4dkdidXdKMEd3c0lhcUpWS0JIaVV1cHl0bW52b0tmZWpUNjZLRVB1Q2ZWQ1o5bURteWhNUFR1WDhSeEw3SkYyQ0l5dHBya1AtbHhUN1J0QVBn0gGTAUFVX3lxTE9vaEN1WUNBaHcweDN2RW9nczViYzVFRDJhbF9fNDZISmstUEdOYkhwNlJVdl9nVnhfYklMSUhsaU55dnRxM256WkxSRW9pNmxlRHdKZ3VoU2ZHUTBFRUEzRmJpTTcwRm9Rd181cDA5WmpfdVU4T0tEYU5KaVVLNE9IcVBqRnFmc2FBTzdCcy1lOFdQYw?oc=5"
         },
         {
-          "title": "neue zürcher zeitung",
-          "traffic": "500+",
-          "newsTitle": "\"Putin setzt auf eine Verlängerung des Kriegs\"",
-          "newsUrl": "https://www.n-tv.de/politik/Putin-setzt-auf-eine-Verlaengerung-des-Kriegs-id31668666.html"
+          "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+          "source": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3lodnlEVXNMVDFPSWxuUEIxM3d2RDdHS1ZMWjRpNlozWHRMS2dkQVlrRnZLekZ4T1Jwd0ZQRjdTLXpZb3ZfMmVrZHhaYXhkRklJNWtxVHlwQ3lra2JEcEo4U2paV0h0MlBmU1JjblZ3ZkxnMzhldWxpVzIwMzhZUFhndW9tMEhpZUttM1JkMGY3UjRKcEN1dTJXN2FmX3AwdFlRcV9paG5OOW5pcjIwQjVNYl9vY29mUkVr?oc=5"
         },
         {
-          "title": "meteorologie",
-          "traffic": "1000+",
-          "newsTitle": "Meteorologie erwartet Fortsetzung Wetters stark der Kälte",
-          "newsUrl": "https://www.saba.ye/de/news3868586.htm"
+          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5"
         },
         {
-          "title": "singulus aktie",
-          "traffic": "500+",
-          "newsTitle": "Singulus Technologies explodiert: Diese Entwicklung elektrisiert die Anleger",
-          "newsUrl": "https://www.wallstreet-online.de/nachricht/21889257-aktie-blicke-an-singulus-technologies-explodiert-entwicklung-elektrisiert-anleger"
+          "title": "\"Why would it be Russia?\" Trump asks about Serbia's deadly plant blasts. Preliminary US intelligence points to Moscow",
+          "source": "Euromaidan Press",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYk53SFNhT1VTY1MxQXZyeHZkc0ZkNjBQWWdrZzZrak1Fc3hLUzRTVWQta2dlUzNIY3BRbl9ISU1nS3hqamt6djExS2ZEZEszVVJRd3o0UVo2dENvblpzVUpQNnFHYVB5NVl3RVkyUE9icDV6bUYxd3ltZGVsdDdfNVA1UXVMYUtGR3dBak43c3JnbV9hMkpRTWpPbFJQVXdRRTNodkRnc2pId1lDSERndWxQUk5ZUUJkeTBFeHZ6cjdJVzRjRnphQXJRek4yTGRnbHZ3Y0k5LXVLLXNld2JrVW1SQzFqUms?oc=5"
         },
         {
-          "title": "arved fuchs",
-          "traffic": "500+",
-          "newsTitle": "Arved Fuchs – Wenn das Eis ruft im TV - Sendung",
-          "newsUrl": "https://www.tvspielfilm.de/tv-programm/sendung/arved-fuchs-wenn-das-eis-ruft,6b0e8b3c328b063a1f7f9559.html"
-        }
-      ]
-    },
-    "FR": {
-      "fetchedAt": "2026-12-27T11:56:53.763Z",
-      "items": [
-        {
-          "title": "assurance retraite",
-          "traffic": "500+",
-          "newsTitle": "Retraite : la Cnav va téléphoner à certains assurés pour leur verser des droits oubliés",
-          "newsUrl": "https://actu.orange.fr/france/retraite-la-cnav-va-telephoner-a-certains-assures-pour-leur-verser-des-droits-oublies-l-express-via-6medias-CNT000002ujd6M.html"
+          "title": "Dominican Republic Says It Seized Diesel Fuel Headed for Cuba",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDJaTW12YzFGZ1pYNTNKcG85bEE4bGxucVpuTlhEZFFWV1d0Q3pXZWhYT1JkdllaYjViUXAxQ2FXSHZ5Z2d5bU5PUlBiZHZFWUN1eVltNHg2RGszYWY1UW00QjNDczRWOGpYZ0ZyRUktaWViTFU3QTd2ZWZNbUVaNGU4R0MxbFk3YW40QXhOaEt0Q0NybjVUYmpGVDJ1MkhPTjFvUGVfSi1UT1BQVHlXQTRR?oc=5"
         },
         {
-          "title": "samu - urgences de france",
-          "traffic": "200+",
-          "newsTitle": "\"Ça reste très tendu\" dans les hôpitaux, constate Samu-Urgences de France qui \"attend toujours\" des mesures de la part du gouvernement",
-          "newsUrl": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html"
-        },
-        {
-          "title": "bhv paris",
-          "traffic": "200+",
-          "newsTitle": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
-          "newsUrl": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html"
-        },
-        {
-          "title": "les échos",
-          "traffic": "500+",
-          "newsTitle": "Nominations chez SNCF, Randstad, Safran, Banijay Gaming et UIA",
-          "newsUrl": "https://www.lesechos.fr/idees-debats/leadership-management/nominations-chez-sncf-randstad-safran-banijay-gaming-et-uia-2269495"
-        },
-        {
-          "title": "sully",
-          "traffic": "200+",
-          "newsTitle": "Clint Eastwood’s Hit Tom Hanks Movie Officially Debuts on Netflix in January",
-          "newsUrl": "https://collider.com/clint-eastwood-sully-streaming-netflix-january-2027/"
-        },
-        {
-          "title": "nba victor wembanyama",
-          "traffic": "200+",
-          "newsTitle": "Pour Charles Barkley, la défense de Karl-Anthony Towns sur Victor Wembanyama était du jeu déloyal lors de la rencontre entre les Knicks et les Spurs",
-          "newsUrl": "https://www.lequipe.fr/Basket/Actualites/Pour-charles-barkley-la-defense-de-karl-anthony-towns-sur-victor-wembanyama-etait-du-jeu-deloyal-lors-de-la-rencontre-entre-les-knicks-et-les-spurs/1753299"
-        },
-        {
-          "title": "île berder",
-          "traffic": "500+",
-          "newsTitle": "Bloqués par la marée sur une île dans le golfe du Morbihan, cinq adultes et quatre enfants secourus par les pompiers et les gendarmes",
-          "newsUrl": "https://www.ouest-france.fr/societe/faits-divers/cinq-adultes-et-quatre-enfants-bloques-par-la-maree-sur-une-ile-dans-le-golfe-du-morbihan-secourus-par-les-pompiers-et-les-gendarmes-e334b46a-01d3-11f2-a58a-82dd8596aa49"
-        },
-        {
-          "title": "franck sauzée",
-          "traffic": "200+",
-          "newsTitle": "Le dernier volet de notre série sur ces consultants qui ont coupé le son : l'insaisissable Franck Sauzée, disparu du milieu du foot",
-          "newsUrl": "https://www.lequipe.fr/Medias/Article/Ils-ont-coupe-le-son-5-5-brutalement-isole-du-milieu-du-foot-apres-une-carriere-de-joueur-et-de-consultant-l-insaisissable-franck-sauzee/1752234"
-        },
-        {
-          "title": "frank ocean",
-          "traffic": "200+",
-          "newsTitle": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know",
-          "newsUrl": "https://www.complex.com/music/a/markelibert/frank-ocean-remember-me-christmas-album-rumor"
-        },
-        {
-          "title": "diogo moreira",
-          "traffic": "200+",
-          "newsTitle": "Diogo Moreira , “Quando me divirto em cima da moto, sou rápido”",
-          "newsUrl": "https://motociclismo.pt/diogo-moreira-motogp-balanco-estreia/"
-        }
-      ]
-    },
-    "IN": {
-      "fetchedAt": "2026-12-27T11:56:54.131Z",
-      "items": [
-        {
-          "title": "प्रधानमंत्री किसान सम्मान निधि",
-          "traffic": "5000+",
-          "newsTitle": "PM Kisan 25th Installment: फरवरी 2027 में मिल सकते हैं 2,000 रुपये, जानें अगली किस्त पर क्या है अपडेट",
-          "newsUrl": "https://navbharatlive.com/utility-news/pm-kisan-25th-installment-date-february-2027-kns18"
-        },
-        {
-          "title": "anandabazar",
-          "traffic": "200+",
-          "newsTitle": "",
-          "newsUrl": ""
-        },
-        {
-          "title": "ravi teja",
-          "traffic": "200+",
-          "newsTitle": "'మెగావర్స్'లో రవితేజ, నాని సందడి.. చిరుపైనే పంచ్‌లు, నవ్వులు పూయిస్తోన్న కొత్త ప్రోమో",
-          "newsUrl": "https://telugu.samayam.com/telugu-movies/cinema-news/megaverse-episode-3-promo-chiranjeevi-hilarious-banter-with-ravi-teja-nani-and-director-bobby-goes-viral/articleshow/137054277.cms"
-        },
-        {
-          "title": "lawsuit",
-          "traffic": "200+",
-          "newsTitle": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-          "newsUrl": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
-        },
-        {
-          "title": "ನ್ಯಾಯಾಧೀಶ",
-          "traffic": "200+",
-          "newsTitle": "ಸಿವಿಲ್ ನ್ಯಾಯಾಧೀಶರ ನೇಮಕಾತಿಗೆ ಒಂದು ವರ್ಷ ವಕೀಲಿಕೆ ಅನುಭವ ಕಡ್ಡಾಯ: ಪ್ರತಿಕ್ರಿಯೆ ಬಯಸಿದ ಹೈಕೋರ್ಟ್‌",
-          "newsUrl": "https://kannada.barandbench.com/news/hc-seeks-response-to-pil-challenging-one-year-practice-requirement-for-civil-judge-recruitment"
-        },
-        {
-          "title": "uttar pradesh cricket team vs karnataka cricket team standings",
-          "traffic": "2000+",
-          "newsTitle": "Karnataka vs Uttar Pradesh at Ranchi, Vijay Hazare Trophy Elite, 27 Dec 2026",
-          "newsUrl": "https://www.bcci.tv/matches/590cd0b8-3694-4129-a639-cfa23568ca41/karnataka-vs-uttar-pradesh/scorecard"
-        },
-        {
-          "title": "ugc net",
-          "traffic": "2000+",
-          "newsTitle": "UGC NET Cutoff Trends: How many additional marks do candidates need for JRF over Assistant Professor eligibility?",
-          "newsUrl": "https://www.edexlive.com/exams/ugc-net-december-2026-jrf-vs-assistant-professor-cutoff-marks-difference"
-        },
-        {
-          "title": "jordan cox",
-          "traffic": "2000+",
-          "newsTitle": "Michael Atherton says Jordan Cox's role as England's wicketkeeper is 'his to lose' after taking gloves from Jamie Smith",
-          "newsUrl": "https://www.skysports.com/cricket/news/13627701/michael-atherton-says-jordan-coxs-role-as-englands-wicketkeeper-is-his-to-lose-after-taking-gloves-from-jamie-smith"
-        },
-        {
-          "title": "মোহনবাগান সুপার জায়ান্ট",
-          "traffic": "200+",
-          "newsTitle": "পানোস একা নন, চাকরি যেতে বসেছে মোহনবাগানের এক বিদেশি ফুটবলারেরও",
-          "newsUrl": "https://eisamay.com/sports/football/mohun-bagan-super-giant-coach-panos-exit-december-29-samir-zeljkovic-golden-handshake/200584689.cms"
-        },
-        {
-          "title": "ఈనాడు",
-          "traffic": "500+",
-          "newsTitle": "Naga Vamsi’s Super Fun With Abbavaram",
-          "newsUrl": "https://english.tupaki.com/entertainment/naga-vamsi-kiran-abbavaram-reality-visa-promotions-1521532"
-        }
-      ]
-    },
-    "BR": {
-      "fetchedAt": "2026-12-27T11:56:54.542Z",
-      "items": [
-        {
-          "title": "palermo fc",
-          "traffic": "100+",
-          "newsTitle": "Modena-Palermo: Galloppa names 24 players for Sunday",
-          "newsUrl": "https://www.tufutbolero.com/en/news/modena-palermo-galloppa-names-24-players-for-sunday-1a7c5f"
-        },
-        {
-          "title": "frank ocean",
-          "traffic": "200+",
-          "newsTitle": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know",
-          "newsUrl": "https://www.complex.com/music/a/markelibert/frank-ocean-remember-me-christmas-album-rumor"
-        },
-        {
-          "title": "forças armadas dos estados unidos",
-          "traffic": "10000+",
-          "newsTitle": "Como Cuba se preparou por décadas para uma invasão dos EUA",
-          "newsUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/como-cuba-se-preparou-por-decadas-para-uma-invasao-dos-eua.ghtml"
-        },
-        {
-          "title": "supermercado",
-          "traffic": "2000+",
-          "newsTitle": "Justiça determina prisão preventiva de homem que esfaqueou ex em supermercado na Grande BH",
-          "newsUrl": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/justica-determina-prisao-preventiva-de-homem-que-esfaqueou-ex-em-supermercado-na-grande-bh.ghtml"
-        },
-        {
-          "title": "anderlecht",
-          "traffic": "200+",
-          "newsTitle": "Prediction Anderlecht vs Sint-Truiden: analysis, odds and betting tips",
-          "newsUrl": "https://betmines.com/match-preview/anderlecht-vs-sint-truiden-prediction-match-preview-and-analysis-pro-league-27-12-2026"
-        },
-        {
-          "title": "casa",
-          "traffic": "10000+",
-          "newsTitle": "Como oxigênio em lar de idosos pode ter agravado incêndio com 14 mortos",
-          "newsUrl": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/27/por-que-cilindros-de-oxigenio-podem-ter-agravado-incendio-em-asilo-de-sc.ghtm"
-        },
-        {
-          "title": "vôlei",
-          "traffic": "500+",
-          "newsTitle": "Vôlei: campeão olímpico se reinventa e lidera 2 rankings da Superliga ao fim do turno",
-          "newsUrl": "https://noataque.com.br/volei/superliga-masculina-de-volei/noticia/2026/12/26/volei-campeao-olimpico-se-reinventa-e-lidera-2-rankings-da-superliga-ao-fim-do-turno/"
-        },
-        {
-          "title": "joão victor gonçalves",
-          "traffic": "1000+",
-          "newsTitle": "João Victor Gonçalves chora ao receber homenagem de Letícia Colin e Isabel Teixeira no Altas Horas",
-          "newsUrl": "https://gshow.globo.com/tv/altas-horas/noticia/joao-victor-goncalves-chora-ao-receber-homenagem-de-leticia-colin-e-isabel-teixeira-no-altas-horas.ghtml"
-        },
-        {
-          "title": "climatização",
-          "traffic": "200+",
-          "newsTitle": "Escolas ou saunas? No quinto ano de Capitão Nelson, 75% das salas de aula municipais de São Gonçalo não tinham climatização",
-          "newsUrl": "https://diariodorio.com/politica/2026/12/25/escolas-ou-saunas-no-quinto-ano-de-capitao-nelson-75-das-salas-de-aula-municipais-de-sao-goncalo-nao-tinham-climatizacao.html"
-        },
-        {
-          "title": "goleiro",
-          "traffic": "200+",
-          "newsTitle": "Emocionado, Tadeu se despede do Goiás: 'O verde vai comigo'",
-          "newsUrl": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/26/emocionado-tadeu-se-despede-do-goias-o-verde-vai-comigo.ghtml"
-        }
-      ]
-    },
-    "JP": {
-      "fetchedAt": "2026-12-27T11:56:54.729Z",
-      "items": [
-        {
-          "title": "コストコおすすめ商品",
-          "traffic": "200+",
-          "newsTitle": "2026年コストコ美味しいものランキングベスト20【後編】（Life log） - エキスパート",
-          "newsUrl": "https://news.yahoo.co.jp/expert/articles/bafd05427a1c6b0a4a9c53f1f63c402684a1df6d"
-        },
-        {
-          "title": "佐藤駿",
-          "traffic": "2000+",
-          "newsTitle": "【フィギュア】ＳＰ３位の佐藤駿は１７２・８５点、合計２６７・６４点 表彰台確定 大歓声に迎えられ４回転ルッツ成功…１０回目の全日本選手権（スポーツ報知）",
-          "newsUrl": "https://news.yahoo.co.jp/articles/14f4ab07014a8ce7b7ec12d66c2726224e47d048"
-        },
-        {
-          "title": "persib bandung vs psim",
-          "traffic": "200+",
-          "newsTitle": "Link Live Streaming Persib vs PSIM Malam Ini: Hadapi Parkir Bus Laskar Mataram, Tolic Mainkan Pakem 4-3-3, Kombinasi Haye-Peralta Jadi Tumpuan, Live di TV",
-          "newsUrl": "https://afu.id/olahraga/link-live-streaming-persib-vs-psim-malam-ini-hadapi-parkir-bus-laskar-mataram-tolic-mainkan-pakem-433-kombinasi-hayeperalta-jadi-tumpuan-live-di-tv"
-        },
-        {
-          "title": "fc東京u-18",
-          "traffic": "200+",
-          "newsTitle": "「ボランチでも取れることを証明したい」FC東京U-18 MF梶山蓮翔が待望の今大会初ゴール!!早期プロ契約にも意欲（ゲキサカ）",
-          "newsUrl": "https://news.yahoo.co.jp/articles/b65a45ed69255d988d02d17d1195965361a30fc0"
-        },
-        {
-          "title": "有馬記念 競馬場",
-          "traffic": "20000+",
-          "newsTitle": "【有馬記念】「他の海外陣営も興味を持ってくれれば」４着ゴリアット馬主が世界へ呼びかける",
-          "newsUrl": "https://www.nikkansports.com/keiba/news/202612270001324.html"
-        },
-        {
-          "title": "アナザースカイ",
-          "traffic": "1000+",
-          "newsTitle": "森香澄、テレ東入社早々に挫折味わわされた同期の人気アナの実名激白「『田中』って呼ばれたり…。悔しかったですね」",
-          "newsUrl": "https://news.yahoo.co.jp/articles/451172cc3ad0aeca7ddf3047f687018b87d9583e"
-        },
-        {
-          "title": "山本草太",
-          "traffic": "1000+",
-          "newsTitle": "",
-          "newsUrl": ""
-        },
-        {
-          "title": "成田市長選挙",
-          "traffic": "200+",
-          "newsTitle": "成田市長選２７日投開票 現新最後の訴え",
-          "newsUrl": "https://www.chibanippo.co.jp/articles/1711844"
-        },
-        {
-          "title": "ニンニンジャー",
-          "traffic": "200+",
-          "newsTitle": "「ニンニンジャー」オリキャス6人が約11年ぶり再集結！「仮面ライダーシノビ」スペシャル版に出演決定（シネマトゥデイ）",
-          "newsUrl": "https://news.yahoo.co.jp/articles/7fdf3f65907b15a78aa107ef20cd38f0d41352b0"
-        },
-        {
-          "title": "ヤンググランプリ",
-          "traffic": "100+",
-          "newsTitle": "【競輪】ヤンググランプリ９人集結 北は中石－山崎－小堀で結束／いわき平YGP（日刊スポーツ）",
-          "newsUrl": "https://news.yahoo.co.jp/articles/3818edeec46195b8c6a0a577edcd0e40965ed202"
-        }
-      ]
-    },
-    "RO": {
-      "fetchedAt": "2026-12-27T11:56:43.899Z",
-      "items": [
-        {
-          "title": "focșani",
-          "traffic": "500+",
-          "newsTitle": "Bubuituri puternice în Vrancea. MApN spune că a ridicat două avioane F-16 după o țintă detectată lângă România",
-          "newsUrl": "https://hotnews.ro/bubuituri-puternice-in-vrancea-mapn-spune-ca-a-ridicat-doua-avioane-f-16-dupa-o-tinta-detectata-langa-romania-2442895"
-        },
-        {
-          "title": "marcus rashford",
-          "traffic": "500+",
-          "newsTitle": "Bayern Munchen i-a găsit înlocuitor lui Harry Kane!",
-          "newsUrl": "https://www.sport.ro/germania/bayern-munchen-i-a-gasit-inlocuitor-lui-harry-kane.html"
-        },
-        {
-          "title": "venit",
-          "traffic": "200+",
-          "newsTitle": "Voucherele de vacanță ar putea fi scutite complet de impozitul pe venit și de CASS",
-          "newsUrl": "https://www.digi24.ro/digieconomic/consumer/voucherele-de-vacanta-ar-putea-fi-scutite-complet-de-impozitul-pe-venit-si-de-cass-133183"
-        },
-        {
-          "title": "gabriel tamaș",
-          "traffic": "1000+",
-          "newsTitle": "Gabi Tamaș, cu arcada tăiată și brățara la gleznă! Prima apariție publică după arestul la domiciliu",
-          "newsUrl": "https://www.gsp.ro/fotbal/liga-1/gabi-tamas-prima-aparitie-brasov-arest-domiciliu-1012859.html"
-        },
-        {
-          "title": "game",
-          "traffic": "500+",
-          "newsTitle": "Sonny Styles sparks another victory, as Commanders stay alive in NFC East",
-          "newsUrl": "https://www.espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings"
-        },
-        {
-          "title": "s27 ultra",
-          "traffic": "100+",
-          "newsTitle": "Samsung Galaxy S27, S27+, S27 Pro și S27 Ultra într-un tabel comparativ; Două modele pierd dotări hardware în 2027",
-          "newsUrl": "https://www.mobilissimo.ro/stiri-telefoane/samsung-galaxy-s27-s27-plus-s27-pro-si-s27-ultra-intr-un-tabel-comparativ-doua-modele-pierd-dotari-hardware-in-2027"
-        },
-        {
-          "title": "dinamo bucurești",
-          "traffic": "500+",
-          "newsTitle": "Două nume noi în cantonamentul lui Dinamo! Nuno Campos s-a convins: „Nu știu dacă e o întâmplare”",
-          "newsUrl": "https://www.gsp.ro/fotbal/liga-1/david-dinita-tudor-varzan-dinamo-cantonament-antalya-1012205.html"
-        },
-        {
-          "title": "therme bucuresti",
-          "traffic": "100+",
-          "newsTitle": "Therme bate Branul: „Este principalul vânzător al României”. Simona Constantinescu, preşedinta Federa",
-          "newsUrl": "https://www.zf.ro/companii/therme-bate-branul-principalul-vanzator-romaniei-simona-constantinescu-presedinta-federatiei-industriei-hoteliere-romania-lumea-vine-city-break-romania-therme-peste-1-5-milioane-vizitatori-anual-23318123"
-        },
-        {
-          "title": "fc bayern münchen",
-          "traffic": "500+",
-          "newsTitle": "Kane-Verletzung beim FC Bayern: Schließt Marcus Rashford gleich zwei Offensiv-Lücken im Winter?",
-          "newsUrl": "https://www.absolutfussball.com/deutschland/fc-bayern-muenchen/marcus-rashford-zu-bayern-loesung-fuer-zwei-offensiv-probleme-94654791.html"
-        },
-        {
-          "title": "plafar",
-          "traffic": "2000+",
-          "newsTitle": "ULTIMA ORĂ Plafar și-a cerut insolvența în Ajun de Crăciun. A doua oară, după experiența din criza financiară",
-          "newsUrl": "https://www.profit.ro/perspective/ultima-ora-plafar-si-a-cerut-insolventa-in-ajun-de-craciun-a-doua-oara-dupa-experienta-din-criza-financiara-23091623"
+          "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
         }
       ]
     }
   },
   "wikipedia": {
     "en": {
-      "fetchedAt": "2026-12-27T11:56:54.947Z",
-      "date": "2026-12-26",
+      "fetchedAt": "2026-12-27T12:03:17.254Z",
       "items": [
         {
           "title": "King (2026 film)",
@@ -626,143 +382,38 @@
           "views": 117303,
           "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
         }
-      ]
-    },
-    "ro": {
-      "fetchedAt": "2026-12-27T11:56:55.007Z",
-      "date": "2026-12-26",
-      "items": [
-        {
-          "title": "Sfântul Ștefan",
-          "views": 3239,
-          "url": "https://ro.wikipedia.org/wiki/Sf%C3%A2ntul_%C8%98tefan"
-        },
-        {
-          "title": "Luca Niculescu",
-          "views": 2599,
-          "url": "https://ro.wikipedia.org/wiki/Luca_Niculescu"
-        },
-        {
-          "title": "Fuego",
-          "views": 1721,
-          "url": "https://ro.wikipedia.org/wiki/Fuego"
-        },
-        {
-          "title": "Veolia Environnement",
-          "views": 1622,
-          "url": "https://ro.wikipedia.org/wiki/Veolia_Environnement"
-        },
-        {
-          "title": "Ștefan Bănică (junior)",
-          "views": 1496,
-          "url": "https://ro.wikipedia.org/wiki/%C8%98tefan_B%C4%83nic%C4%83_(junior)"
-        },
-        {
-          "title": "Crăciun",
-          "views": 1361,
-          "url": "https://ro.wikipedia.org/wiki/Cr%C4%83ciun"
-        },
-        {
-          "title": "Societatea Română de Televiziune",
-          "views": 1186,
-          "url": "https://ro.wikipedia.org/wiki/Societatea_Rom%C3%A2n%C4%83_de_Televiziune"
-        },
-        {
-          "title": "Ștefan Bănică",
-          "views": 922,
-          "url": "https://ro.wikipedia.org/wiki/%C8%98tefan_B%C4%83nic%C4%83"
-        },
-        {
-          "title": "Iulia Vântur",
-          "views": 825,
-          "url": "https://ro.wikipedia.org/wiki/Iulia_V%C3%A2ntur"
-        },
-        {
-          "title": "Nicolae Ceaușescu",
-          "views": 805,
-          "url": "https://ro.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu"
-        },
-        {
-          "title": "George Michael",
-          "views": 803,
-          "url": "https://ro.wikipedia.org/wiki/George_Michael"
-        },
-        {
-          "title": "Clint Eastwood",
-          "views": 793,
-          "url": "https://ro.wikipedia.org/wiki/Clint_Eastwood"
-        },
-        {
-          "title": "Valentin Ceaușescu",
-          "views": 777,
-          "url": "https://ro.wikipedia.org/wiki/Valentin_Ceau%C8%99escu"
-        },
-        {
-          "title": "România",
-          "views": 698,
-          "url": "https://ro.wikipedia.org/wiki/Rom%C3%A2nia"
-        },
-        {
-          "title": "SR Brașov",
-          "views": 626,
-          "url": "https://ro.wikipedia.org/wiki/SR_Bra%C8%99ov"
-        },
-        {
-          "title": "Bob Marley",
-          "views": 606,
-          "url": "https://ro.wikipedia.org/wiki/Bob_Marley"
-        },
-        {
-          "title": "Tudor Gheorghe",
-          "views": 592,
-          "url": "https://ro.wikipedia.org/wiki/Tudor_Gheorghe"
-        },
-        {
-          "title": "Nicu Ceaușescu",
-          "views": 587,
-          "url": "https://ro.wikipedia.org/wiki/Nicu_Ceau%C8%99escu"
-        },
-        {
-          "title": "Familia Ceaușescu",
-          "views": 545,
-          "url": "https://ro.wikipedia.org/wiki/Familia_Ceau%C8%99escu"
-        },
-        {
-          "title": "Lavinia Pârva",
-          "views": 538,
-          "url": "https://ro.wikipedia.org/wiki/Lavinia_P%C3%A2rva"
-        }
-      ]
+      ],
+      "date": "2026-12-26"
     }
   },
   "hackerNews": {
-    "fetchedAt": "2026-12-27T11:56:44.685Z",
+    "fetchedAt": "2026-12-27T12:03:24.387Z",
     "items": [
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "points": 1065,
-        "comments": 413,
+        "points": 1066,
+        "comments": 414,
         "discussionUrl": "https://news.ycombinator.com/item?id=51062875"
       },
       {
         "title": "The bitter lesson of biology: Compute doesn’t always win",
         "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "points": 407,
-        "comments": 413,
+        "points": 408,
+        "comments": 412,
         "discussionUrl": "https://news.ycombinator.com/item?id=51061657"
       },
       {
         "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "points": 360,
+        "points": 365,
         "comments": 30,
         "discussionUrl": "https://news.ycombinator.com/item?id=51065904"
       },
       {
         "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
         "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-        "points": 328,
+        "points": 329,
         "comments": 77,
         "discussionUrl": "https://news.ycombinator.com/item?id=51055663"
       },
@@ -777,13 +428,13 @@
         "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
         "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
         "points": 234,
-        "comments": 69,
+        "comments": 70,
         "discussionUrl": "https://news.ycombinator.com/item?id=51057952"
       },
       {
         "title": "Proxmox VE flaw lets container console users run commands as root on the host",
         "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "points": 201,
+        "points": 203,
         "comments": 85,
         "discussionUrl": "https://news.ycombinator.com/item?id=51063954"
       },
@@ -795,6 +446,13 @@
         "discussionUrl": "https://news.ycombinator.com/item?id=51066416"
       },
       {
+        "title": "We Built the Saturn V",
+        "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+        "points": 178,
+        "comments": 60,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51032454"
+      },
+      {
         "title": "Is buffer overflow detection already clean in Qwen3-32B?",
         "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
         "points": 177,
@@ -802,24 +460,17 @@
         "discussionUrl": "https://news.ycombinator.com/item?id=51066798"
       },
       {
-        "title": "C/C++: Faster Than Light Compiler",
-        "url": "https://rysana.com/ftlc",
-        "points": 176,
-        "comments": 157,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51066178"
-      },
-      {
         "title": "State of Obsidian 2026",
         "url": "https://obsidian.md/2026/",
-        "points": 166,
+        "points": 167,
         "comments": 94,
         "discussionUrl": "https://news.ycombinator.com/item?id=51067212"
       },
       {
         "title": "Dav1d 1.6.0 Concorde",
         "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "points": 151,
-        "comments": 31,
+        "points": 153,
+        "comments": 32,
         "discussionUrl": "https://news.ycombinator.com/item?id=51071146"
       },
       {
@@ -832,21 +483,21 @@
       {
         "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
         "url": "https://www.nippon.com/en/articles/-/58275",
-        "points": 128,
-        "comments": 76,
+        "points": 131,
+        "comments": 78,
         "discussionUrl": "https://news.ycombinator.com/item?id=51072023"
       },
       {
         "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
         "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
         "points": 109,
-        "comments": 139,
+        "comments": 142,
         "discussionUrl": "https://news.ycombinator.com/item?id=51070087"
       },
       {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "points": 102,
+        "points": 103,
         "comments": 23,
         "discussionUrl": "https://news.ycombinator.com/item?id=51070142"
       },
@@ -858,26 +509,593 @@
         "discussionUrl": "https://news.ycombinator.com/item?id=51070392"
       },
       {
+        "title": "Asahi Linux Progress Linux 7.4",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "points": 74,
+        "comments": 26,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51072336"
+      },
+      {
         "title": "Revisiting Windows NT circa April 1991",
         "url": "https://www.pcjs.org/blog/2026/12/21/",
         "points": 72,
-        "comments": 19,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51033495"
-      },
-      {
-        "title": "Asahi Linux Progress Linux 7.4",
-        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-        "points": 70,
         "comments": 20,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51072336"
+        "discussionUrl": "https://news.ycombinator.com/item?id=51033495"
       },
       {
         "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
         "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-        "points": 69,
-        "comments": 24,
+        "points": 70,
+        "comments": 25,
         "discussionUrl": "https://news.ycombinator.com/item?id=51035138"
       }
     ]
-  }
+  },
+  "github": {
+    "fetchedAt": "2026-12-27T12:03:24.631Z",
+    "items": [
+      {
+        "title": "fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 7413,
+        "language": "Rust",
+        "url": "https://github.com/fursonek/smooth"
+      },
+      {
+        "title": "yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 6482,
+        "language": "Go",
+        "url": "https://github.com/yetone/alma"
+      },
+      {
+        "title": "21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "stars": 5169,
+        "language": "Python",
+        "url": "https://github.com/21ar/open-ui"
+      },
+      {
+        "title": "anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 3688,
+        "language": "C",
+        "url": "https://github.com/anomalyco/bloodshot"
+      },
+      {
+        "title": "context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 2680,
+        "language": "JavaScript",
+        "url": "https://github.com/context-dot-dev/blood-browser"
+      },
+      {
+        "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+        "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+        "stars": 2556,
+        "language": "",
+        "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+      },
+      {
+        "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+        "stars": 2086,
+        "language": "",
+        "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+      },
+      {
+        "title": "jualatikah/rob",
+        "description": "",
+        "stars": 1828,
+        "language": "CSS",
+        "url": "https://github.com/jualatikah/rob"
+      },
+      {
+        "title": "ThornMinister31/Lossless-Scaling-Desktop",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "stars": 1631,
+        "language": "HTML",
+        "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop"
+      },
+      {
+        "title": "vunokfertoas/codex-jailbreak",
+        "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+        "stars": 1605,
+        "language": "Python",
+        "url": "https://github.com/vunokfertoas/codex-jailbreak"
+      },
+      {
+        "title": "pingdotgg/t3os",
+        "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+        "stars": 1508,
+        "language": "Python",
+        "url": "https://github.com/pingdotgg/t3os"
+      },
+      {
+        "title": "rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
+        "stars": 1304,
+        "language": "C++",
+        "url": "https://github.com/rysana-os/ftlc"
+      },
+      {
+        "title": "whstudio123/ChipCell",
+        "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+        "stars": 1262,
+        "language": "C",
+        "url": "https://github.com/whstudio123/ChipCell"
+      },
+      {
+        "title": "adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "stars": 1222,
+        "language": "Python",
+        "url": "https://github.com/adaptyteam/paywall-expert"
+      },
+      {
+        "title": "khang99kl/ai-pentest",
+        "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+        "stars": 1195,
+        "language": "Python",
+        "url": "https://github.com/khang99kl/ai-pentest"
+      },
+      {
+        "title": "cihataykas/talktofit-3d-exercises",
+        "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+        "stars": 1090,
+        "language": "Python",
+        "url": "https://github.com/cihataykas/talktofit-3d-exercises"
+      },
+      {
+        "title": "Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "stars": 1055,
+        "language": "Python",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
+      },
+      {
+        "title": "brocketdesign/cat-cursor",
+        "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+        "stars": 992,
+        "language": "Swift",
+        "url": "https://github.com/brocketdesign/cat-cursor"
+      },
+      {
+        "title": "taehnkim/webxtract",
+        "description": "99KB ML model for extracting fields from HTML",
+        "stars": 963,
+        "language": "JavaScript",
+        "url": "https://github.com/taehnkim/webxtract"
+      },
+      {
+        "title": "everettjf/PocketNT",
+        "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+        "stars": 951,
+        "language": "C++",
+        "url": "https://github.com/everettjf/PocketNT"
+      }
+    ]
+  },
+  "bluesky": {
+    "fetchedAt": "2026-12-27T12:03:25.001Z",
+    "items": [
+      {
+        "title": "Netanyahu calls antigovernment rally",
+        "description": "Former Israeli prime minister Benjamin Netanyahu urges right-wing supporters to protest in Tel Aviv.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7cd4c4e3d45c"
+      },
+      {
+        "title": "China warns US over Cuba threats",
+        "description": "Beijing demands Washington end force threats and its blockade, warning of \"unpredictable consequences.\"",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6434cd461d97"
+      },
+      {
+        "title": "Boreen daily trivia game",
+        "description": "Users share their scores from the English trivia game where rare answers carry them across England.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f88af548d538"
+      },
+      {
+        "title": "Boxing Day activities",
+        "description": "Users share how they spend the day after Christmas, from winter walks to films and knitting.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4"
+      },
+      {
+        "title": "Year-end 2026 roundups",
+        "description": "Users share best-of lists, from headline of the year nominees to top books and art exhibitions.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d5b9ea9de3b"
+      },
+      {
+        "title": "Russia strikes Kyiv after truce",
+        "description": "Ballistic missiles hit the Ukrainian capital as the first US-brokered holiday ceasefire ended.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2a1ded0ec886"
+      },
+      {
+        "title": "Israeli strike targets Hezbollah commander",
+        "description": "Israel says it hit an apartment in Dohat el-Hoss near Beirut, reportedly aiming at Bilal Abu Issa.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a7a260ee16bc"
+      },
+      {
+        "title": "HBO Harry Potter boycott calls",
+        "description": "Critics urge viewers to skip the new series, citing J.K. Rowling's funding of anti-trans causes.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e"
+      },
+      {
+        "title": "Robert Eggers' Werwulf",
+        "description": "The medieval horror film stars Aaron Taylor-Johnson and Willem Dafoe as audiences weigh in.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be992ad021a7"
+      },
+      {
+        "title": "Boxing Day football matches",
+        "description": "Fans of Everton, Plymouth Argyle, Portsmouth and Celtic share half-time reactions to holiday games.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4483ef211c99"
+      }
+    ]
+  },
+  "mastodon": {
+    "fetchedAt": "2026-12-27T12:03:25.109Z",
+    "items": [
+      {
+        "title": "#ProverbsOrPsalmsForWhiners",
+        "uses": 249,
+        "accounts": 59,
+        "url": "https://mastodon.social/tags/proverbsorpsalmsforwhiners"
+      },
+      {
+        "title": "#SilentSunday",
+        "uses": 303,
+        "accounts": 243,
+        "url": "https://mastodon.social/tags/silentsunday"
+      },
+      {
+        "title": "#Caturday",
+        "uses": 66,
+        "accounts": 63,
+        "url": "https://mastodon.social/tags/caturday"
+      },
+      {
+        "title": "#入管法改悪反対アクション",
+        "uses": 45,
+        "accounts": 36,
+        "url": "https://mastodon.social/tags/%E5%85%A5%E7%AE%A1%E6%B3%95%E6%94%B9%E6%82%AA%E5%8F%8D%E5%AF%BE%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3"
+      },
+      {
+        "title": "#HolidayRegretsASong",
+        "uses": 1,
+        "accounts": 1,
+        "url": "https://mastodon.social/tags/holidayregretsasong"
+      },
+      {
+        "title": "#日本社会はあらゆるルーツの人とともに",
+        "uses": 19,
+        "accounts": 18,
+        "url": "https://mastodon.social/tags/%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E3%81%AF%E3%81%82%E3%82%89%E3%82%86%E3%82%8B%E3%83%AB%E3%83%BC%E3%83%84%E3%81%AE%E4%BA%BA%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB"
+      },
+      {
+        "title": "#年末なので今年描いた絵を出して今年最後に繋がりたい",
+        "uses": 17,
+        "accounts": 16,
+        "url": "https://mastodon.social/tags/%E5%B9%B4%E6%9C%AB%E3%81%AA%E3%81%AE%E3%81%A7%E4%BB%8A%E5%B9%B4%E6%8F%8F%E3%81%84%E3%81%9F%E7%B5%B5%E3%82%92%E5%87%BA%E3%81%97%E3%81%A6%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%BE%8C%E3%81%AB%E7%B9%8B%E3%81%8C%E3%82%8A%E3%81%9F%E3%81%84"
+      },
+      {
+        "title": "#stillersonntag",
+        "uses": 16,
+        "accounts": 15,
+        "url": "https://mastodon.social/tags/stillersonntag"
+      },
+      {
+        "title": "#stopゼロプラン",
+        "uses": 12,
+        "accounts": 12,
+        "url": "https://mastodon.social/tags/stop%E3%82%BC%E3%83%AD%E3%83%97%E3%83%A9%E3%83%B3"
+      },
+      {
+        "title": "#好きなミスドのドーナツ書いてね",
+        "uses": 13,
+        "accounts": 13,
+        "url": "https://mastodon.social/tags/%E5%A5%BD%E3%81%8D%E3%81%AA%E3%83%9F%E3%82%B9%E3%83%89%E3%81%AE%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%AD"
+      }
+    ]
+  },
+  "coingecko": {
+    "fetchedAt": "2026-12-27T12:03:25.215Z",
+    "items": [
+      {
+        "title": "TAU FA (TAUFA)",
+        "rank": 569,
+        "priceUsd": 0.027188198143694678,
+        "change24h": 6.658328867647947,
+        "url": "https://www.coingecko.com/en/coins/tau-fa"
+      },
+      {
+        "title": "Official Trump (TRUMP)",
+        "rank": 122,
+        "priceUsd": 0.7584811509386987,
+        "change24h": 0.43616516612616874,
+        "url": "https://www.coingecko.com/en/coins/official-trump"
+      },
+      {
+        "title": "Bittensor (TAO)",
+        "rank": 37,
+        "priceUsd": 186.1201701220235,
+        "change24h": 5.976814137029512,
+        "url": "https://www.coingecko.com/en/coins/bittensor"
+      },
+      {
+        "title": "Bitcoin (BTC)",
+        "rank": 1,
+        "priceUsd": 49946.25598097072,
+        "change24h": 1.409156692680153,
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      {
+        "title": "Magma Finance (MAGMA)",
+        "rank": 265,
+        "priceUsd": 0.42257621840192755,
+        "change24h": 97.25412019439152,
+        "url": "https://www.coingecko.com/en/coins/magma-finance"
+      },
+      {
+        "title": "Solana (SOL)",
+        "rank": 7,
+        "priceUsd": 60.470596498820186,
+        "change24h": 0.8260431972310552,
+        "url": "https://www.coingecko.com/en/coins/solana"
+      },
+      {
+        "title": "Zcash (ZEC)",
+        "rank": 11,
+        "priceUsd": 807.9748495205255,
+        "change24h": 0.07608408550941302,
+        "url": "https://www.coingecko.com/en/coins/zcash"
+      },
+      {
+        "title": "Ethereum (ETH)",
+        "rank": 2,
+        "priceUsd": 1595.6611525600454,
+        "change24h": 1.477761392645995,
+        "url": "https://www.coingecko.com/en/coins/ethereum"
+      },
+      {
+        "title": "Lighter (LIT)",
+        "rank": 80,
+        "priceUsd": 2.631031525161459,
+        "change24h": 1.5539390064436611,
+        "url": "https://www.coingecko.com/en/coins/lighter"
+      },
+      {
+        "title": "Venice Token (VVV)",
+        "rank": 47,
+        "priceUsd": 32.566345776435504,
+        "change24h": -0.3775008396078119,
+        "url": "https://www.coingecko.com/en/coins/venice-token"
+      },
+      {
+        "title": "Starknet (STRK)",
+        "rank": 97,
+        "priceUsd": 0.06297486976911598,
+        "change24h": 5.042010260068916,
+        "url": "https://www.coingecko.com/en/coins/starknet"
+      },
+      {
+        "title": "Hyperliquid (HYPE)",
+        "rank": 10,
+        "priceUsd": 69.27337576391737,
+        "change24h": 0.10970936889307682,
+        "url": "https://www.coingecko.com/en/coins/hyperliquid"
+      },
+      {
+        "title": "Sui (SUI)",
+        "rank": 34,
+        "priceUsd": 0.5770195740760253,
+        "change24h": 0.9329699748875429,
+        "url": "https://www.coingecko.com/en/coins/sui"
+      },
+      {
+        "title": "Kaspa (KAS)",
+        "rank": 78,
+        "priceUsd": 0.024532988825126088,
+        "change24h": -0.4734128335255884,
+        "url": "https://www.coingecko.com/en/coins/kaspa"
+      },
+      {
+        "title": "Pump.fun (PUMP)",
+        "rank": 62,
+        "priceUsd": 0.0031418170223850707,
+        "change24h": 1.5837261076276508,
+        "url": "https://www.coingecko.com/en/coins/pump-fun"
+      }
+    ]
+  },
+  "appleApps": {
+    "fetchedAt": "2026-12-27T12:03:26.090Z",
+    "items": [
+      {
+        "title": "frenzy - friends only",
+        "developer": "Fire Apps Ltd",
+        "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741"
+      },
+      {
+        "title": "Muse from Meta",
+        "developer": "Meta Platforms, Inc.",
+        "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601"
+      },
+      {
+        "title": "Netflix Game Controller",
+        "developer": "Netflix, Inc.",
+        "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581"
+      },
+      {
+        "title": "Trump Accounts: Official App",
+        "developer": "U.S. Department of the Treasury",
+        "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919"
+      },
+      {
+        "title": "TikTok Pro - Events",
+        "developer": "TikTok Ltd.",
+        "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873"
+      },
+      {
+        "title": "Aura Frames",
+        "developer": "Aura Home, Inc.",
+        "url": "https://apps.apple.com/us/app/aura-frames/id990062908"
+      },
+      {
+        "title": "Vinted: Pre-loved marketplace",
+        "developer": "Vinted Limited",
+        "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380"
+      },
+      {
+        "title": "ChatGPT",
+        "developer": "OpenAI OpCo, LLC",
+        "url": "https://apps.apple.com/us/app/chatgpt/id6448311069"
+      },
+      {
+        "title": "PineDrama - Short Dramas",
+        "developer": "TikTok Ltd.",
+        "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922"
+      },
+      {
+        "title": "Frameo",
+        "developer": "Frameo A/S",
+        "url": "https://apps.apple.com/us/app/frameo/id1179744119"
+      },
+      {
+        "title": "Claude by Anthropic",
+        "developer": "Anthropic PBC",
+        "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684"
+      },
+      {
+        "title": "BlinkDrama - HD Short Dramas",
+        "developer": "Atlas Ventures Culture & Technology Limited",
+        "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043"
+      },
+      {
+        "title": "tonies",
+        "developer": "tonies GmbH",
+        "url": "https://apps.apple.com/us/app/tonies/id1504496868"
+      },
+      {
+        "title": "Meta AI",
+        "developer": "Meta Platforms, Inc.",
+        "url": "https://apps.apple.com/us/app/meta-ai/id1558240027"
+      },
+      {
+        "title": "Skylight App",
+        "developer": "Skylight Frame",
+        "url": "https://apps.apple.com/us/app/skylight-app/id1438779037"
+      },
+      {
+        "title": "VIZIO Remote (Official)",
+        "developer": "VIZIO",
+        "url": "https://apps.apple.com/us/app/vizio-remote-official/id1054033219"
+      },
+      {
+        "title": "HBO Max: Stream Movies & TV",
+        "developer": "WarnerMedia Global Digital Services, LLC",
+        "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815"
+      },
+      {
+        "title": "Bambu Handy",
+        "developer": "上海轮廓科技有限公司",
+        "url": "https://apps.apple.com/us/app/bambu-handy/id1625671285"
+      },
+      {
+        "title": "Oura",
+        "developer": "Oura Health Oy",
+        "url": "https://apps.apple.com/us/app/oura/id1043837948"
+      },
+      {
+        "title": "CapCut: Video & Photo Editor",
+        "developer": "Bytedance Pte. Ltd",
+        "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883"
+      }
+    ]
+  },
+  "history": [
+    {
+      "time": "2026-12-27T12:00:23.664Z",
+      "googleTrends": {
+        "US": [
+          "marco rubio",
+          "detroit tigers",
+          "las vegas weather",
+          "kylie jenner",
+          "sam elliott",
+          "elizabeth hurley christmas photo",
+          "truck",
+          "nate frazier",
+          "megan fox",
+          "the walking dead"
+        ]
+      }
+    },
+    {
+      "time": "2026-12-27T12:01:56.819Z",
+      "googleTrends": {
+        "US": [
+          "marco rubio",
+          "detroit tigers",
+          "las vegas weather",
+          "kylie jenner",
+          "sam elliott",
+          "elizabeth hurley christmas photo",
+          "truck",
+          "nate frazier",
+          "megan fox",
+          "the walking dead"
+        ]
+      }
+    },
+    {
+      "time": "2026-12-27T12:02:14.531Z",
+      "googleTrends": {
+        "US": [
+          "marco rubio",
+          "detroit tigers",
+          "wnba",
+          "las vegas weather",
+          "kylie jenner",
+          "sam elliott",
+          "elizabeth hurley christmas photo",
+          "truck",
+          "nate frazier",
+          "megan fox"
+        ]
+      }
+    },
+    {
+      "time": "2026-12-27T12:02:37.700Z",
+      "googleTrends": {
+        "US": [
+          "marco rubio",
+          "detroit tigers",
+          "wnba",
+          "las vegas weather",
+          "kylie jenner",
+          "sam elliott",
+          "elizabeth hurley christmas photo",
+          "truck",
+          "nate frazier",
+          "megan fox"
+        ]
+      }
+    },
+    {
+      "time": "2026-12-27T12:03:15.853Z",
+      "googleTrends": {
+        "US": [
+          "marco rubio",
+          "detroit tigers",
+          "wnba",
+          "las vegas weather",
+          "kylie jenner",
+          "nfl scores yesterday",
+          "sam elliott",
+          "elizabeth hurley christmas photo",
+          "truck",
+          "nate frazier"
+        ]
+      }
+    }
+  ]
 }

@@ -1,8 +1,11 @@
-// Fetches trending lists from Google Trends, Wikipedia and Hacker News
+// Fetches trending lists from several public sources (no API keys needed)
 // and writes them to data/trends.json.
 //
 // Each list is fetched independently. If one fails, its previous data and
 // fetchedAt are kept. The script exits with an error only if every list fails.
+//
+// The file also keeps a short history of Google Trends titles (last 6 hours)
+// so the page can show what has been trending over several updates.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { XMLParser } from "fast-xml-parser";
@@ -10,13 +13,20 @@ import { XMLParser } from "fast-xml-parser";
 const OUTPUT_FILE = new URL("../data/trends.json", import.meta.url);
 const MAX_ITEMS = 20;
 const TIMEOUT_MS = 15000;
+const HISTORY_HOURS = 6;
 
-const GOOGLE_COUNTRIES = ["US", "GB", "DE", "FR", "IN", "BR", "JP", "RO"];
+// Add more country codes here (e.g. "GB", "DE") to show more countries on the page.
+const GOOGLE_TRENDS_COUNTRIES = ["US"];
 
-// The main page has a different title in each language.
-const WIKIPEDIA_MAIN_PAGES = {
-  en: "Main_Page",
-  ro: "Pagina_principală",
+const GOOGLE_NEWS_FEEDS = {
+  US: "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+  WORLD: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+};
+
+// The main page and the special-page namespace have different names in each language.
+// To add a language, add its entry here (see README for names that were checked).
+const WIKIPEDIA_LANGUAGES = {
+  en: { mainPage: "Main_Page", specialPrefix: "Special:" },
 };
 
 // Wikimedia asks API clients to identify themselves with a way to contact them.
@@ -25,9 +35,9 @@ const repoUrl = process.env.GITHUB_REPOSITORY
   : "local run";
 const USER_AGENT = `trends-watcher/1.0 (static trends page updated by a scheduled GitHub Action; ${repoUrl})`;
 
-async function fetchWithTimeout(url) {
+async function fetchWithTimeout(url, extraHeaders = {}) {
   const response = await fetch(url, {
-    headers: { "User-Agent": USER_AGENT },
+    headers: { "User-Agent": USER_AGENT, ...extraHeaders },
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
   return response;
@@ -41,30 +51,40 @@ async function fetchText(url) {
   return response.text();
 }
 
-async function fetchJson(url) {
-  const response = await fetchWithTimeout(url);
+async function fetchJson(url, extraHeaders = {}) {
+  const response = await fetchWithTimeout(url, extraHeaders);
   if (!response.ok) {
     throw new Error(`HTTP ${response.status} for ${url}`);
   }
   return response.json();
 }
 
-// ---------- Google Trends ----------
+function requireItems(items, sourceName) {
+  if (items.length === 0) {
+    throw new Error(`${sourceName} returned no usable items`);
+  }
+  return items.slice(0, MAX_ITEMS);
+}
+
+// ---------- Google Trends and Google News (RSS) ----------
 
 const xmlParser = new XMLParser({
   // Always return these as arrays, even when there is only one.
   isArray: (name) => name === "item" || name === "ht:news_item",
 });
 
-async function fetchGoogleTrends(country) {
-  const url = `https://trends.google.com/trending/rss?geo=${country}`;
-  const xml = await fetchText(url);
-  const parsed = xmlParser.parse(xml);
-
-  const rawItems = parsed?.rss?.channel?.item;
+function parseRssItems(xml, sourceName) {
+  const rawItems = xmlParser.parse(xml)?.rss?.channel?.item;
   if (!Array.isArray(rawItems)) {
-    throw new Error(`No <item> elements in Google Trends feed for ${country}`);
+    throw new Error(`No <item> elements in ${sourceName}`);
   }
+  return rawItems;
+}
+
+async function fetchGoogleTrends(country) {
+  const sourceName = `Google Trends ${country}`;
+  const xml = await fetchText(`https://trends.google.com/trending/rss?geo=${country}`);
+  const rawItems = parseRssItems(xml, sourceName);
 
   const items = [];
   for (const rawItem of rawItems) {
@@ -82,11 +102,34 @@ async function fetchGoogleTrends(country) {
       newsUrl: firstNews ? String(firstNews["ht:news_item_url"] ?? "") : "",
     });
   }
+  return requireItems(items, sourceName);
+}
 
-  if (items.length === 0) {
-    throw new Error(`Google Trends feed for ${country} has no usable items`);
+async function fetchGoogleNews(feedName) {
+  const sourceName = `Google News ${feedName}`;
+  const xml = await fetchText(GOOGLE_NEWS_FEEDS[feedName]);
+  const rawItems = parseRssItems(xml, sourceName);
+
+  const items = [];
+  for (const rawItem of rawItems) {
+    let title = String(rawItem.title ?? "").trim();
+    const source = String(rawItem.source ?? "").trim();
+    if (title === "") {
+      continue;
+    }
+
+    // Titles end with " - Source name"; the source is shown separately.
+    if (source !== "" && title.endsWith(` - ${source}`)) {
+      title = title.slice(0, -(source.length + 3));
+    }
+
+    items.push({
+      title: title,
+      source: source,
+      url: String(rawItem.link ?? ""),
+    });
   }
-  return items.slice(0, MAX_ITEMS);
+  return requireItems(items, sourceName);
 }
 
 // ---------- Wikipedia ----------
@@ -134,10 +177,11 @@ async function fetchWikipedia(language) {
     throw new Error(`Unexpected Wikipedia response for ${language}`);
   }
 
+  const { mainPage, specialPrefix } = WIKIPEDIA_LANGUAGES[language];
   const items = [];
   for (const article of articles) {
     const name = String(article.article ?? "");
-    if (name === "" || name === WIKIPEDIA_MAIN_PAGES[language] || name.startsWith("Special:")) {
+    if (name === "" || name === mainPage || name.startsWith("Special:") || name.startsWith(specialPrefix)) {
       continue;
     }
 
@@ -146,13 +190,9 @@ async function fetchWikipedia(language) {
       views: Number(article.views) || 0,
       url: `https://${language}.wikipedia.org/wiki/${encodeURIComponent(name)}`,
     });
-
-    if (items.length === MAX_ITEMS) {
-      break;
-    }
   }
 
-  return { date: dateString.replaceAll("/", "-"), items: items };
+  return { date: dateString.replaceAll("/", "-"), items: requireItems(items, `Wikipedia ${language}`) };
 }
 
 // ---------- Hacker News ----------
@@ -180,8 +220,145 @@ async function fetchHackerNews() {
       discussionUrl: discussionUrl,
     });
   }
+  return requireItems(items, "Hacker News");
+}
 
-  return items.slice(0, MAX_ITEMS);
+// ---------- GitHub ----------
+
+async function fetchGitHub() {
+  const since = formatUtcDate(daysAgoUtc(7)).replaceAll("/", "-");
+  const url = `https://api.github.com/search/repositories?q=created:>${since}&sort=stars&order=desc&per_page=${MAX_ITEMS}`;
+
+  const headers = { Accept: "application/vnd.github+json" };
+  // In GitHub Actions the built-in token gives a higher rate limit than anonymous requests.
+  if (process.env.GITHUB_TOKEN) {
+    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+
+  const data = await fetchJson(url, headers);
+  if (!Array.isArray(data?.items)) {
+    throw new Error("Unexpected GitHub response");
+  }
+
+  const items = [];
+  for (const repo of data.items) {
+    const name = String(repo.full_name ?? "");
+    if (name === "") {
+      continue;
+    }
+    items.push({
+      title: name,
+      description: String(repo.description ?? ""),
+      stars: Number(repo.stargazers_count) || 0,
+      language: String(repo.language ?? ""),
+      url: String(repo.html_url ?? ""),
+    });
+  }
+  return requireItems(items, "GitHub");
+}
+
+// ---------- Mastodon ----------
+
+async function fetchMastodon() {
+  const data = await fetchJson("https://mastodon.social/api/v1/trends/tags");
+  if (!Array.isArray(data)) {
+    throw new Error("Unexpected Mastodon response");
+  }
+
+  const items = [];
+  for (const tag of data) {
+    const name = String(tag.name ?? "");
+    if (name === "") {
+      continue;
+    }
+    // history[0] is today: how many posts used the tag and how many accounts posted them.
+    const today = Array.isArray(tag.history) ? tag.history[0] : undefined;
+    items.push({
+      title: `#${name}`,
+      uses: today ? Number(today.uses) || 0 : 0,
+      accounts: today ? Number(today.accounts) || 0 : 0,
+      url: String(tag.url ?? ""),
+    });
+  }
+  return requireItems(items, "Mastodon");
+}
+
+// ---------- Bluesky ----------
+
+async function fetchBluesky() {
+  // Unofficial endpoint, may change.
+  const data = await fetchJson("https://public.api.bsky.app/xrpc/app.bsky.unspecced.getTrendingTopics");
+  if (!Array.isArray(data?.topics)) {
+    throw new Error("Unexpected Bluesky response");
+  }
+
+  const items = [];
+  for (const topic of data.topics) {
+    const title = String(topic.displayName ?? topic.topic ?? "").trim();
+    if (title === "") {
+      continue;
+    }
+    // Links are relative paths on bsky.app, e.g. /profile/did:plc:.../feed/...
+    const link = String(topic.link ?? "");
+    items.push({
+      title: title,
+      description: String(topic.description ?? ""),
+      url: link.startsWith("/") ? `https://bsky.app${link}` : link,
+    });
+  }
+  return requireItems(items, "Bluesky");
+}
+
+// ---------- CoinGecko ----------
+
+async function fetchCoinGecko() {
+  const data = await fetchJson("https://api.coingecko.com/api/v3/search/trending");
+  if (!Array.isArray(data?.coins)) {
+    throw new Error("Unexpected CoinGecko response");
+  }
+
+  const items = [];
+  for (const entry of data.coins) {
+    const coin = entry.item ?? {};
+    const name = String(coin.name ?? "");
+    if (name === "") {
+      continue;
+    }
+    const priceUsd = Number(coin.data?.price);
+    const change24h = Number(coin.data?.price_change_percentage_24h?.usd);
+    items.push({
+      title: `${name} (${String(coin.symbol ?? "")})`,
+      rank: Number(coin.market_cap_rank) || null,
+      priceUsd: Number.isFinite(priceUsd) ? priceUsd : null,
+      change24h: Number.isFinite(change24h) ? change24h : null,
+      url: `https://www.coingecko.com/en/coins/${encodeURIComponent(String(coin.id ?? ""))}`,
+    });
+  }
+  return requireItems(items, "CoinGecko");
+}
+
+// ---------- Apple App Store ----------
+
+async function fetchAppleTopFreeApps() {
+  const data = await fetchJson("https://rss.marketingtools.apple.com/api/v2/us/apps/top-free/25/apps.json");
+  const results = data?.feed?.results;
+  if (!Array.isArray(results)) {
+    throw new Error("Unexpected Apple response");
+  }
+
+  const items = [];
+  for (const app of results) {
+    const name = String(app.name ?? "");
+    if (name === "") {
+      continue;
+    }
+    items.push({
+      title: name,
+      developer: String(app.artistName ?? ""),
+      url: String(app.url ?? ""),
+    });
+  }
+  return requireItems(items, "Apple top free apps");
 }
 
 // ---------- Main ----------
@@ -200,56 +377,108 @@ async function readPreviousData() {
   }
 }
 
+// Runs one fetcher. Returns its result, or null if it failed (the failure is logged).
+async function tryFetch(sourceName, fetcher) {
+  try {
+    const value = await fetcher();
+    console.log(`${sourceName}: ok`);
+    return value;
+  } catch (error) {
+    console.error(`${sourceName} failed, keeping previous data: ${error.message}`);
+    return null;
+  }
+}
+
+function list(items) {
+  return { fetchedAt: new Date().toISOString(), items: items };
+}
+
 async function main() {
   const previous = await readPreviousData();
-
-  const result = {
-    googleTrends: previous.googleTrends ?? {},
-    wikipedia: previous.wikipedia ?? {},
-    hackerNews: previous.hackerNews ?? null,
-  };
-
   let successCount = 0;
   let failureCount = 0;
 
-  for (const country of GOOGLE_COUNTRIES) {
-    try {
-      const items = await fetchGoogleTrends(country);
-      result.googleTrends[country] = { fetchedAt: new Date().toISOString(), items: items };
+  // Start from the previous data, so a failed list keeps its old items and fetchedAt.
+  // Only configured countries/languages are copied, so removed ones disappear.
+  const result = {
+    googleTrends: {},
+    googleNews: {},
+    wikipedia: {},
+    hackerNews: previous.hackerNews ?? null,
+    github: previous.github ?? null,
+    bluesky: previous.bluesky ?? null,
+    mastodon: previous.mastodon ?? null,
+    coingecko: previous.coingecko ?? null,
+    appleApps: previous.appleApps ?? null,
+    history: Array.isArray(previous.history) ? previous.history : [],
+  };
+
+  // Google Trends titles fetched in this run, for the history snapshot.
+  const snapshot = { time: new Date().toISOString(), googleTrends: {} };
+
+  for (const country of GOOGLE_TRENDS_COUNTRIES) {
+    result.googleTrends[country] = previous.googleTrends?.[country] ?? null;
+    const items = await tryFetch(`Google Trends ${country}`, () => fetchGoogleTrends(country));
+    if (items) {
+      result.googleTrends[country] = list(items);
+      snapshot.googleTrends[country] = items.map((item) => item.title);
       successCount++;
-      console.log(`Google Trends ${country}: ${items.length} items`);
-    } catch (error) {
+    } else {
       failureCount++;
-      console.error(`Google Trends ${country} failed, keeping previous data: ${error.message}`);
     }
   }
 
-  for (const language of Object.keys(WIKIPEDIA_MAIN_PAGES)) {
-    try {
-      const wiki = await fetchWikipedia(language);
-      result.wikipedia[language] = { fetchedAt: new Date().toISOString(), date: wiki.date, items: wiki.items };
+  for (const feedName of Object.keys(GOOGLE_NEWS_FEEDS)) {
+    result.googleNews[feedName] = previous.googleNews?.[feedName] ?? null;
+    const items = await tryFetch(`Google News ${feedName}`, () => fetchGoogleNews(feedName));
+    if (items) {
+      result.googleNews[feedName] = list(items);
       successCount++;
-      console.log(`Wikipedia ${language} (${wiki.date}): ${wiki.items.length} items`);
-    } catch (error) {
+    } else {
       failureCount++;
-      console.error(`Wikipedia ${language} failed, keeping previous data: ${error.message}`);
     }
   }
 
-  try {
-    const items = await fetchHackerNews();
-    result.hackerNews = { fetchedAt: new Date().toISOString(), items: items };
-    successCount++;
-    console.log(`Hacker News: ${items.length} items`);
-  } catch (error) {
-    failureCount++;
-    console.error(`Hacker News failed, keeping previous data: ${error.message}`);
+  for (const language of Object.keys(WIKIPEDIA_LANGUAGES)) {
+    result.wikipedia[language] = previous.wikipedia?.[language] ?? null;
+    const wiki = await tryFetch(`Wikipedia ${language}`, () => fetchWikipedia(language));
+    if (wiki) {
+      result.wikipedia[language] = { ...list(wiki.items), date: wiki.date };
+      successCount++;
+    } else {
+      failureCount++;
+    }
+  }
+
+  const singleSources = [
+    ["hackerNews", "Hacker News", fetchHackerNews],
+    ["github", "GitHub", fetchGitHub],
+    ["bluesky", "Bluesky", fetchBluesky],
+    ["mastodon", "Mastodon", fetchMastodon],
+    ["coingecko", "CoinGecko", fetchCoinGecko],
+    ["appleApps", "Apple top free apps", fetchAppleTopFreeApps],
+  ];
+  for (const [key, sourceName, fetcher] of singleSources) {
+    const items = await tryFetch(sourceName, fetcher);
+    if (items) {
+      result[key] = list(items);
+      successCount++;
+    } else {
+      failureCount++;
+    }
   }
 
   if (successCount === 0) {
     console.error(`All ${failureCount} sources failed. data/trends.json was not changed.`);
     process.exit(1);
   }
+
+  // Add this run to the history and drop snapshots older than HISTORY_HOURS.
+  if (Object.keys(snapshot.googleTrends).length > 0) {
+    result.history.push(snapshot);
+  }
+  const oldestAllowed = Date.now() - HISTORY_HOURS * 60 * 60 * 1000;
+  result.history = result.history.filter((entry) => new Date(entry.time).getTime() >= oldestAllowed);
 
   await mkdir(new URL("../data/", import.meta.url), { recursive: true });
   await writeFile(OUTPUT_FILE, JSON.stringify(result, null, 2) + "\n");
