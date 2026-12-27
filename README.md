@@ -19,6 +19,7 @@ Sources (no API keys):
 | Mastodon | Trending hashtags on mastodon.social |
 | CoinGecko | Trending coins |
 | App Store | Apple top free apps, US |
+| AI | Google News search for "AI" (last day), Hacker News stories mentioning AI (last 24 hours, over 20 points), Hugging Face trending models and daily papers, plus AI keyword matches in all the other lists |
 
 The titles from each run are kept for 6 hours in the `history` field of
 `data/trends.json`. If a source fails, its previous data is kept and the page shows its age.
@@ -71,3 +72,6 @@ scheduled runs when it is busy.
 
 Google Trends has no worldwide RSS feed: without a `geo` value it returns
 the feed for the caller's own location.
+
+YouTube is not included: its trending list needs a YouTube Data API key,
+and there is no public feed for it.

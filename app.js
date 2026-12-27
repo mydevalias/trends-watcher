@@ -271,6 +271,20 @@ function getListsForNewItems() {
   lists.push({ key: "mastodon", label: "Mastodon", data: trends.mastodon, getUrl: (item) => item.url });
   lists.push({ key: "coingecko", label: "CoinGecko", data: trends.coingecko, getUrl: (item) => item.url });
   lists.push({ key: "appleApps", label: "App Store", data: trends.appleApps, getUrl: (item) => item.url });
+  lists.push({ key: "aiNews", label: "Google News AI", data: trends.aiNews, getUrl: (item) => item.url });
+  lists.push({ key: "aiHackerNews", label: "Hacker News AI", data: trends.aiHackerNews, getUrl: (item) => item.url });
+  lists.push({
+    key: "huggingFaceModels",
+    label: "Hugging Face models",
+    data: trends.huggingFaceModels,
+    getUrl: (item) => item.url,
+  });
+  lists.push({
+    key: "huggingFacePapers",
+    label: "Hugging Face papers",
+    data: trends.huggingFacePapers,
+    getUrl: (item) => item.url,
+  });
   return lists;
 }
 
@@ -342,14 +356,22 @@ function renderGoogle() {
   }));
 }
 
+function newsRow(item) {
+  return { title: item.title, url: item.url, details: [{ text: item.source }] };
+}
+
+function hackerNewsRow(item) {
+  return {
+    title: item.title,
+    url: item.url,
+    details: [{ text: `${item.points} points · ${item.comments} comments`, url: item.discussionUrl }],
+  };
+}
+
 function renderNews() {
   const edition = document.getElementById("news-select").value;
   const data = (trends.googleNews || {})[edition];
-  renderList("news-list", "news-updated", data, STALE_AFTER_MS, (item) => ({
-    title: item.title,
-    url: item.url,
-    details: [{ text: item.source }],
-  }));
+  renderList("news-list", "news-updated", data, STALE_AFTER_MS, newsRow);
 }
 
 function renderWikipedia() {
@@ -371,11 +393,7 @@ function renderWikipedia() {
 }
 
 function renderHackerNews() {
-  renderList("hacker-news-list", "hacker-news-updated", trends.hackerNews, STALE_AFTER_MS, (item) => ({
-    title: item.title,
-    url: item.url,
-    details: [{ text: `${item.points} points · ${item.comments} comments`, url: item.discussionUrl }],
-  }));
+  renderList("hacker-news-list", "hacker-news-updated", trends.hackerNews, STALE_AFTER_MS, hackerNewsRow);
 }
 
 function renderGitHub() {
@@ -433,6 +451,154 @@ function renderApple() {
   }));
 }
 
+// ---------- AI ----------
+
+// "AI" must be upper case, so words like "ai" in other languages do not match.
+const AI_UPPER_CASE_PATTERN = /\bAI\b/;
+const AI_WORDS_PATTERN =
+  /\b(A\.I\.|artificial intelligence|machine learning|LLMs?|GPT[-\w.]*|ChatGPT|OpenAI|Anthropic|Claude|Gemini|Copilot|DeepSeek|Mistral|Llama|Qwen|Grok|chatbots?)\b/i;
+
+function mentionsAi(text) {
+  return AI_UPPER_CASE_PATTERN.test(text) || AI_WORDS_PATTERN.test(text);
+}
+
+// Items from the non-AI lists whose title (or description) mentions AI.
+function findAiMentions() {
+  const sources = [];
+  for (const country of Object.keys(trends.googleTrends || {})) {
+    sources.push({
+      label: `Google Trends ${country}`,
+      data: trends.googleTrends[country],
+      getText: (item) => `${item.title} ${item.newsTitle}`,
+      getUrl: (item) => item.newsUrl,
+    });
+  }
+  for (const edition of Object.keys(trends.googleNews || {})) {
+    sources.push({
+      label: `Google News ${NEWS_EDITION_NAMES[edition] || edition}`,
+      data: trends.googleNews[edition],
+      getText: (item) => item.title,
+      getUrl: (item) => item.url,
+    });
+  }
+  for (const language of Object.keys(trends.wikipedia || {})) {
+    sources.push({
+      label: `Wikipedia ${language}`,
+      data: trends.wikipedia[language],
+      getText: (item) => item.title,
+      getUrl: (item) => item.url,
+    });
+  }
+  sources.push({ label: "Hacker News", data: trends.hackerNews, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({
+    label: "GitHub",
+    data: trends.github,
+    getText: (item) => `${item.title} ${item.description}`,
+    getUrl: (item) => item.url,
+  });
+  sources.push({
+    label: "Bluesky",
+    data: trends.bluesky,
+    getText: (item) => `${item.title} ${item.description}`,
+    getUrl: (item) => item.url,
+  });
+  sources.push({ label: "Mastodon", data: trends.mastodon, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "App Store", data: trends.appleApps, getText: (item) => item.title, getUrl: (item) => item.url });
+
+  const rows = [];
+  const seenTitles = new Set();
+  for (const source of sources) {
+    if (!source.data || !Array.isArray(source.data.items)) {
+      continue;
+    }
+    for (const item of source.data.items) {
+      const key = normalizeTitle(item.title);
+      if (seenTitles.has(key) || !mentionsAi(source.getText(item))) {
+        continue;
+      }
+      seenTitles.add(key);
+      rows.push({ title: item.title, url: source.getUrl(item), details: [{ text: source.label }] });
+    }
+  }
+  return rows;
+}
+
+function huggingFaceModelRow(item) {
+  const parts = [];
+  if (item.task) {
+    parts.push(item.task);
+  }
+  parts.push(`${formatNumber(item.likes)} likes`);
+  parts.push(`${formatNumber(item.downloads)} downloads`);
+  return { title: item.title, url: item.url, details: [{ text: parts.join(" · ") }] };
+}
+
+function huggingFacePaperRow(item) {
+  return {
+    title: item.title,
+    url: item.url,
+    details: [{ text: `${formatNumber(item.upvotes)} upvotes · ${formatNumber(item.comments)} comments` }],
+  };
+}
+
+// The choices in the AI selector. "mentions" has no fetchedAt of its own:
+// it is computed from the other lists.
+const AI_SOURCES = {
+  aiNews: { label: "Google News", rowFor: newsRow },
+  aiHackerNews: { label: "Hacker News", rowFor: hackerNewsRow },
+  huggingFaceModels: { label: "Hugging Face models", rowFor: huggingFaceModelRow },
+  huggingFacePapers: { label: "Hugging Face papers", rowFor: huggingFacePaperRow },
+};
+
+function fillAiSelect() {
+  const select = document.getElementById("ai-select");
+  const choices = [["all", "All sources"], ["mentions", "Mentioned in other lists"]];
+  for (const key of Object.keys(AI_SOURCES)) {
+    choices.push([key, AI_SOURCES[key].label]);
+  }
+  for (const [value, label] of choices) {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = label;
+    select.append(option);
+  }
+}
+
+function renderAi() {
+  const choice = document.getElementById("ai-select").value;
+  const updated = document.getElementById("ai-updated");
+
+  if (choice === "mentions") {
+    updated.textContent = "Keyword match on the other lists on this page; may include false positives.";
+    renderRows("ai-list", findAiMentions());
+    return;
+  }
+
+  if (choice === "all") {
+    // Top 5 from each source, labeled, then the mentions.
+    const rows = [];
+    for (const key of Object.keys(AI_SOURCES)) {
+      const data = trends[key];
+      if (!data || !Array.isArray(data.items)) {
+        continue;
+      }
+      for (const item of data.items.slice(0, 5)) {
+        const row = AI_SOURCES[key].rowFor(item);
+        row.details.push({ text: AI_SOURCES[key].label });
+        rows.push(row);
+      }
+    }
+    for (const row of findAiMentions().slice(0, 10)) {
+      rows.push(row);
+    }
+    updated.textContent = "Top 5 from each AI source, then mentions in the other lists.";
+    renderRows("ai-list", rows);
+    return;
+  }
+
+  renderList("ai-list", "ai-updated", trends[choice], STALE_AFTER_MS, AI_SOURCES[choice].rowFor);
+}
+
 // ---------- Start ----------
 
 async function start() {
@@ -453,8 +619,11 @@ async function start() {
   fillSelect("news-select", "news-label", Object.keys(trends.googleNews || {}), NEWS_EDITION_NAMES);
   fillSelect("language-select", "language-label", Object.keys(trends.wikipedia || {}), LANGUAGE_NAMES);
 
+  fillAiSelect();
+
   renderMultiCountry();
   renderJustAppeared();
+  renderAi();
   renderHistory();
   renderGoogle();
   renderNews();
@@ -469,6 +638,7 @@ async function start() {
   document.getElementById("country-select").addEventListener("change", renderGoogle);
   document.getElementById("news-select").addEventListener("change", renderNews);
   document.getElementById("language-select").addEventListener("change", renderWikipedia);
+  document.getElementById("ai-select").addEventListener("change", renderAi);
 }
 
 start();

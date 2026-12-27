@@ -106,9 +106,8 @@ async function fetchGoogleTrends(country) {
   return requireItems(items, sourceName);
 }
 
-async function fetchGoogleNews(feedName) {
-  const sourceName = `Google News ${feedName}`;
-  const xml = await fetchText(GOOGLE_NEWS_FEEDS[feedName]);
+async function fetchGoogleNews(url, sourceName) {
+  const xml = await fetchText(url);
   const rawItems = parseRssItems(xml, sourceName);
 
   const items = [];
@@ -198,10 +197,10 @@ async function fetchWikipedia(language) {
 
 // ---------- Hacker News ----------
 
-async function fetchHackerNews() {
-  const data = await fetchJson("https://hn.algolia.com/api/v1/search?tags=front_page");
+async function fetchHackerNews(url, sourceName) {
+  const data = await fetchJson(url);
   if (!Array.isArray(data?.hits)) {
-    throw new Error("Unexpected Hacker News response");
+    throw new Error(`Unexpected ${sourceName} response`);
   }
 
   const items = [];
@@ -221,7 +220,70 @@ async function fetchHackerNews() {
       discussionUrl: discussionUrl,
     });
   }
-  return requireItems(items, "Hacker News");
+  return requireItems(items, sourceName);
+}
+
+// ---------- AI ----------
+
+// Google News search for AI stories from the last day.
+const AI_NEWS_URL = "https://news.google.com/rss/search?q=AI%20when%3A1d&hl=en-US&gl=US&ceid=US:en";
+
+async function fetchAiHackerNews() {
+  // Stories mentioning AI from the last 24 hours with more than 20 points, most points first.
+  const since = Math.floor(Date.now() / 1000) - 24 * 60 * 60;
+  const filters = encodeURIComponent(`created_at_i>${since},points>20`);
+  const url = `https://hn.algolia.com/api/v1/search?query=AI&tags=story&numericFilters=${filters}&hitsPerPage=50`;
+  const items = await fetchHackerNews(url, "Hacker News AI");
+  return items.sort((a, b) => b.points - a.points);
+}
+
+async function fetchHuggingFaceModels() {
+  const data = await fetchJson("https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=20");
+  if (!Array.isArray(data)) {
+    throw new Error("Unexpected Hugging Face models response");
+  }
+
+  const items = [];
+  for (const model of data) {
+    const id = String(model.id ?? "");
+    if (id === "") {
+      continue;
+    }
+    items.push({
+      title: id,
+      task: String(model.pipeline_tag ?? ""),
+      likes: Number(model.likes) || 0,
+      downloads: Number(model.downloads) || 0,
+      url: `https://huggingface.co/${id}`,
+    });
+  }
+  return requireItems(items, "Hugging Face models");
+}
+
+async function fetchHuggingFacePapers() {
+  const data = await fetchJson("https://huggingface.co/api/daily_papers?limit=50");
+  if (!Array.isArray(data)) {
+    throw new Error("Unexpected Hugging Face papers response");
+  }
+
+  const items = [];
+  for (const entry of data) {
+    const paper = entry.paper ?? {};
+    const title = String(paper.title ?? entry.title ?? "").trim();
+    const id = String(paper.id ?? "");
+    if (title === "" || id === "") {
+      continue;
+    }
+    items.push({
+      title: title,
+      upvotes: Number(paper.upvotes) || 0,
+      comments: Number(entry.numComments) || 0,
+      url: `https://huggingface.co/papers/${encodeURIComponent(id)}`,
+    });
+  }
+  // The API returns the newest papers first; show the most upvoted.
+  items.sort((a, b) => b.upvotes - a.upvotes);
+  return requireItems(items, "Hugging Face papers");
 }
 
 // ---------- GitHub ----------
@@ -411,6 +473,10 @@ async function main() {
     mastodon: previous.mastodon ?? null,
     coingecko: previous.coingecko ?? null,
     appleApps: previous.appleApps ?? null,
+    aiNews: previous.aiNews ?? null,
+    aiHackerNews: previous.aiHackerNews ?? null,
+    huggingFaceModels: previous.huggingFaceModels ?? null,
+    huggingFacePapers: previous.huggingFacePapers ?? null,
     // Snapshots in an older format (without "titles") are dropped.
     history: Array.isArray(previous.history) ? previous.history.filter((entry) => entry.titles) : [],
   };
@@ -433,7 +499,7 @@ async function main() {
 
   for (const feedName of Object.keys(GOOGLE_NEWS_FEEDS)) {
     result.googleNews[feedName] = previous.googleNews?.[feedName] ?? null;
-    const items = await tryFetch(`Google News ${feedName}`, () => fetchGoogleNews(feedName));
+    const items = await tryFetch(`Google News ${feedName}`, () => fetchGoogleNews(GOOGLE_NEWS_FEEDS[feedName], `Google News ${feedName}`));
     if (items) {
       result.googleNews[feedName] = list(items);
       snapshot.titles[`googleNews:${feedName}`] = items.map((item) => item.title);
@@ -455,12 +521,16 @@ async function main() {
   }
 
   const singleSources = [
-    ["hackerNews", "Hacker News", fetchHackerNews],
+    ["hackerNews", "Hacker News", () => fetchHackerNews("https://hn.algolia.com/api/v1/search?tags=front_page", "Hacker News")],
     ["github", "GitHub", fetchGitHub],
     ["bluesky", "Bluesky", fetchBluesky],
     ["mastodon", "Mastodon", fetchMastodon],
     ["coingecko", "CoinGecko", fetchCoinGecko],
     ["appleApps", "Apple top free apps", fetchAppleTopFreeApps],
+    ["aiNews", "Google News AI", () => fetchGoogleNews(AI_NEWS_URL, "Google News AI")],
+    ["aiHackerNews", "Hacker News AI", fetchAiHackerNews],
+    ["huggingFaceModels", "Hugging Face models", fetchHuggingFaceModels],
+    ["huggingFacePapers", "Hugging Face papers", fetchHuggingFacePapers],
   ];
   for (const [key, sourceName, fetcher] of singleSources) {
     const items = await tryFetch(sourceName, fetcher);
