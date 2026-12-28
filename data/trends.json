@@ -1,99 +1,134 @@
 {
   "googleTrends": {
     "US": {
-      "fetchedAt": "2026-12-28T10:06:51.927Z",
+      "fetchedAt": "2026-12-28T12:30:19.560Z",
       "items": [
         {
-          "title": "cobalt in cuba",
+          "title": "texas lottery",
           "traffic": "100+",
-          "newsTitle": "MTG Hits Trump With 'Some Serious Questions' On Cuba: 'What Happened To America First?'",
-          "newsUrl": "https://www.yahoo.com/mtg-hits-trump-serious-questions-144457002.html",
-          "tag": "world",
-          "newTopic": false
+          "newsTitle": "Big Texas Lottery change goes into effect on Jan. 1, 2027",
+          "newsUrl": "https://www.kcentv.com/article/news/local/texas/texas-lottery-january-1-change/500-3fd885a4-ecbe-49a9-ab38-9ee652ebcd23",
+          "tag": "markets",
+          "newTopic": true
         },
         {
-          "title": "sydney fc",
-          "traffic": "100+",
-          "newsTitle": "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
-          "newsUrl": "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/",
-          "tag": "sports",
-          "newTopic": false
-        },
-        {
-          "title": "brad pitt movies cliff booth",
-          "traffic": "200+",
-          "newsTitle": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-          "newsUrl": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+          "title": "cbs news",
+          "traffic": "500+",
+          "newsTitle": "\"Face the Nation with Margaret Brennan\" guests for Dec. 27, 2026",
+          "newsUrl": "https://www.cbsnews.com/news/face-the-nation-with-margaret-brennan-guests-dec-27-2026/",
           "tag": "entertainment",
-          "newTopic": false
+          "newTopic": true
         },
         {
-          "title": "iran war",
+          "title": "ncis",
           "traffic": "200+",
-          "newsTitle": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-          "newsUrl": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "venezuela",
-          "traffic": "100+",
-          "newsTitle": "El Tribunal Supremo que necesita Venezuela",
-          "newsUrl": "https://www.elnacional.com/columnas/2026/12/el-tribunal-supremo-que-necesita-venezuela/",
-          "tag": "sports",
-          "newTopic": false
-        },
-        {
-          "title": "lol",
-          "traffic": "100+",
-          "newsTitle": "Tencent to shut down League of Legends Esports Manager",
-          "newsUrl": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/",
-          "tag": "sports",
-          "newTopic": false
-        },
-        {
-          "title": "the guardian",
-          "traffic": "200+",
-          "newsTitle": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-          "newsUrl": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-          "tag": "ai",
-          "newTopic": false
-        },
-        {
-          "title": "微博",
-          "traffic": "100+",
-          "newsTitle": "知名自媒体“兽爷”微博被禁言",
-          "newsUrl": "https://news.ifeng.com/c/8zDxU7Ys3lz",
+          "newsTitle": "‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show",
+          "newsUrl": "https://ew.com/ncis-mcgee-leaving-future-sean-murray-response-12411433",
           "tag": "entertainment",
-          "newTopic": false
+          "newTopic": true
         },
         {
-          "title": "politico",
+          "title": "brad keselowski cup series charters",
           "traffic": "100+",
-          "newsTitle": "Why Russia’s war against Ukraine won’t end in 2027",
-          "newsUrl": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/",
-          "tag": "world",
-          "newTopic": false
+          "newsTitle": "Brad Keselowski drops NASCAR charter bombshell that raises questions about his own future",
+          "newsUrl": "https://www.on3.com/nascar/news/brad-keselowski-drops-nascar-charter-bombshell-that-raises-questions-about-his-own-future/",
+          "tag": "sports",
+          "newTopic": true
         },
         {
-          "title": "ozempic",
+          "title": "ohio state buckeyes football",
+          "traffic": "200+",
+          "newsTitle": "Mark Ingram says Ohio State is ‘putting together’ a historic offer for Jeremiah Smith to return: Buckeye Breakast",
+          "newsUrl": "https://www.cleveland.com/osu/2026/12/mark-ingram-says-ohio-state-is-putting-together-a-historic-offer-for-jeremiah-smith-to-return-buckeye-breakast.html",
+          "tag": "sports",
+          "newTopic": true
+        },
+        {
+          "title": "weather richmond va",
           "traffic": "100+",
-          "newsTitle": "The curious collision of cannabis and weight-loss drugs",
-          "newsUrl": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/",
-          "tag": "science",
-          "newTopic": false
+          "newsTitle": "A Flood Watch is in effect through 1 PM as storm totals could reach 4 to 5 inches in some areas",
+          "newsUrl": "https://www.wtvr.com/weather/todays-forecast/richmond-virginia-dec-28-2026",
+          "tag": "weather",
+          "newTopic": true
+        },
+        {
+          "title": "south africa vs england",
+          "traffic": "200+",
+          "newsTitle": "South Africa vs England LIVE: Second Test, day three, Centurion - cricket score & updates",
+          "newsUrl": "https://www.bbc.com/sport/cricket/live/c802nkx3ng5t",
+          "tag": "sports",
+          "newTopic": true
+        },
+        {
+          "title": "weather boston",
+          "traffic": "100+",
+          "newsTitle": "New England braces for nor’easter to bring more rain, damaging winds just days after another powerful storm",
+          "newsUrl": "https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/",
+          "tag": "weather",
+          "newTopic": true
+        },
+        {
+          "title": "local news",
+          "traffic": "100+",
+          "newsTitle": "Redwood City flooding causes closure on Fifth Avenue",
+          "newsUrl": "https://www.smdailyjournal.com/news/local/redwood-city-flooding-causes-closure-on-fifth-avenue/article_02ea6b3a-6007-49b6-8b0a-566b2a44a309.html",
+          "tag": "weather",
+          "newTopic": true
+        },
+        {
+          "title": "michael morales",
+          "traffic": "100+",
+          "newsTitle": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
+          "newsUrl": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
+          "tag": "sports",
+          "newTopic": true
         }
       ]
     }
   },
   "googleNews": {
     "US": {
-      "fetchedAt": "2026-12-28T10:06:51.995Z",
+      "fetchedAt": "2026-12-28T12:30:19.598Z",
       "items": [
         {
-          "title": "Trump says Cuba is ‘ready to talk’ following U.S. military strikes",
+          "title": "European politicians slam Trump's attack on Cuba as 'state terrorism'",
           "source": "Politico",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQU5zdHBoalcxbkZmRVBGS1gya1Q5U3otWmF5N3ZFb1ZwenRybmdzRHhPVXQ1MFdCZXRMVmt3U0VVaXJmS0duaHVDRmUxenVfXzlDVTlRWS1vbVBUTXMtUFkzN09uVk43eTNlZFpLc2RmNXJPQUpkelpaWk51RGlMUTJ3YV9PSlFGX2h4bGVNWlRaaGtkQjIzTVllemVqYkRGQ2Z5RHY4R25lMW5jX0hseU9wVQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHlXdGpHMl9DVGlqMXpzcFhBMzVLV1dUbkFNckJyRVhkVDEwem91TDhCQnRvLXRDcGppN05hMzh4Yzc2TFI2emhBNVpGVHNWTzhvaUtTTDRmNDV0RmxzaW9KLWN1Y05FWUFmSzdOTXByNGMyaFVFVzZTUnhXWkU1STM0MWJEbzdBeDFjREVlbFBWMUtaeGhYa2R3?oc=5",
+          "tag": "world",
+          "newTopic": true
+        },
+        {
+          "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained",
+          "source": "KCRA",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3B0MzdwVFdIUndRaGVHeklIakhqZVNrbjdrZEliazRsU2tzTFFEY0RvV0JKaWh1dzIxY3lETFBCYVpFY212TXJkcXREalhfZGhxb0F4UEZPM082ckduLWR1d1UzcTJQVUI0LWVyWkx2MThPMFpXU0RSbEt4Y05mcHdCTQ?oc=5",
+          "tag": "crime",
+          "newTopic": false
+        },
+        {
+          "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
+          "tag": "weather",
+          "newTopic": true
+        },
+        {
+          "title": "Trump calls Taiwan part of China in social media post",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+          "tag": "world",
+          "newTopic": true
+        },
+        {
+          "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZCVmNlVERDN2JNQktUWmZDVGEtY2Q0a2tMYmFnZHBCZnlfOW1oUDRuM0t6QjFuUEJTQ05idXJsbGIxaXUzY3ZGSUFXMW1pV1ExWlFsRnV0MkhyY1ktbjJxV2xwZDlTbFVHQkJVOHhXQ25PRnVRdUl2WjdiM2gtcmZncG9VMWMwellkZGhTYmtUb2gtSEc0S1hTMk85X0FDenc?oc=5",
+          "tag": "world",
+          "newTopic": false
+        },
+        {
+          "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
           "tag": "world",
           "newTopic": false
         },
@@ -105,52 +140,10 @@
           "newTopic": false
         },
         {
-          "title": "Six people injured in targeted shooting at California Sikh temple, authorities say",
-          "source": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJU3haWUIzdkhwVDhGQjd6RFVuMENIWnBfMWl3MjY1N08wVkM0dHlETnhxS3ZNM1RTcHJTbFJFZ3ZfVzk0bTRHWS1sN2RxSkpyYlZrWDZEeFV3MWdvdnd2SGdLRmREVTJ3YWdEVnEzcTlSOTZHMHdzWQ?oc=5",
-          "tag": "crime",
-          "newTopic": false
-        },
-        {
-          "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
-          "source": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3hwS2U5V29MUkdwZi1qdWx6cmtGamRsQWlkUTAwclZpc0lJMjJobDZDS2xGM3F4YzVYYy1HR1hMNWt3OFd6ZEtKeEQ4b2pKaWRmZkZTdHBsQkRQclFqbE40VUtfaEstSTF4WnpWZkIxdS14RmpHb3IwZjRITjlHRmZDT2J0QzBBRVE2RWpnakltTDB2RkI1M1kwQ2tyeXZPQUFveF9oWWlZRmxnRHdTRU9JUQ?oc=5",
-          "tag": "sports",
-          "newTopic": false
-        },
-        {
-          "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaS1FZ2dCRVktYXctRTZ5VF9QNDJpMjJsdVpubDZZQ2tYUGFxdVFhTXZhS2NfUHhFcjg0OGlfUUsyY0VZR3pTT3RUNDVVWGRXYmxXeTczTEFxcWF5aEI3djJWQkdTMVc5Vk5lbm1Gb2pfLU5zRFhuNjBhb1BWeENzZHR6NTg2dThLTU5SLU5fTGpYdzNjSXh2Q25oUVF4ZU1SbkxYQzY3WTlISDlYa3d1NlRkT03SAboBQVVfeXFMT3lCUUprNWtMXzN5OThyZFUzdzBpbEhOTHVTZW1EWVlOR2tyM2VQd0QzVVBRcHVtNHNTS2VwQTVwMGR3ZmJGa3Y4OWE2Q3V4amhoNXpFem1JYWR2RE43djFhNjlXWlV5RGhvbUFSLWdNbXlLS2x4TXd4ek55eWIxOVc5Wno4ZTNMQll2X3J0aEF1NmRMcFI1TFZXMHgySUFqaWF3Y1pZSWdtXzNJNDZvYXp3V3pnMzZsNVl3?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
           "title": "State of emergency to take effect in New Jersey ahead of Monday nor'easter",
           "source": "6abc Philadelphia",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTBTREVCa2lUVzhUaXdRdWV0UmlhemtQcHFva2UtVU5UQ2hscmVSLWlaNTdrbXA1Wm5ESlZiejJIV3Z6ZXA3T1BUMTIteERJZjdWTTVMVnN1RUUxR2J4NTdTV2RJM3hZZlpBcjh6czR0bFI3Sy0xWFZlWWQ2MEVHYXdFOURTNnhVeFUyWEZuX2ljOVp0U1NxNNIBngFBVV95cUxPX2dtV1Z3b2xyZDFTeWttTGI2aFdjaDVnTHRuYWFMR3pyVnhXbEZqMEMzQU9ycUlkQWJMWWIyZUU4c3lROWVRX1N4S3h0MXFZQjg1ZkRCb2FzOEZLWUJzNWx1TXF3bkdtdi1nUWhMSU1DU00wa3RzNlE4ekZBdlh0MDE4Q2xtYkFzR1JFYXFUcm9IYlNmOHRZU1U4b1BSQQ?oc=5",
           "tag": "weather",
-          "newTopic": false
-        },
-        {
-          "title": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVFCc09OeGozZFRzRDNfbS1ad0VVLVlNRE5GZXR3U3kxSWxOcnBfY192bTBBdHpKTERCb1JaV1RIeWxLa2JKWk1Ub01vUkRGQmViRHR4aUg3aDhSbXlkUmpiSnF6eHUxUXdLNEdpUlkwZENlbmN2MVRVSzd6bnZFMlVB?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "City Council's Latest Effort To Pass Budget Fails With 2 Days Left Before Government Shutdown",
-          "source": "Block Club Chicago",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRmQyb2xmTkRCdTBOSm8wNjJWSnBST2dXYVI4WjYyVGVydFBkTzNvZjRodHhLZG5aR2F0SGxicG56bFlsQ0hVSGZZWUJLWEw3QzhvLURkSmNyX3FjRWdDUnB3Szg4YTJXblJTRURGNVRPU0RHcFJjTS1BRlVQdTh4WThtV2VwWE1tbDMxb291SGNqR1dVZmJjRDBCbnE3b294Wm9TV09qTDVycXFxelU1Q1JfS1dXc09NUUJLTXJHWnN3TlBPb1pTclFxejVhZw?oc=5",
-          "tag": "politics",
           "newTopic": false
         },
         {
@@ -161,18 +154,11 @@
           "newTopic": false
         },
         {
-          "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
-          "source": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
-          "tag": "world",
-          "newTopic": false
+          "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+          "source": "KTLA",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GaXBQUTZmVG1URTE0QjJUbklmMjhOcUpZYVFjN3Q1TnIwQzJ6dm9vcWRxazdadTVOUnZiUjdnT1pHTHR1Mzl6N2NEVktJVjdFaTlIOHdkbFF3LXEwbVQzTzVVR1Y3RW43TDk00gFwQVVfeXFMTjJPdnBQcmtSYTd5SldKQ3BsaW9ONk9LWllnN1NDTjhpeXlLOU5Ra2pMRHRFLU1GSVFEME1JdXN0QmhSTU9VTW5KTXpFWXRKS1YyMlktUUNVcGE0T280bnd0RkNubWVnN3pXTDFGa2g3SQ?oc=5",
+          "tag": "weather",
+          "newTopic": true
         },
         {
           "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
@@ -182,70 +168,9 @@
           "newTopic": false
         },
         {
-          "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZCVmNlVERDN2JNQktUWmZDVGEtY2Q0a2tMYmFnZHBCZnlfOW1oUDRuM0t6QjFuUEJTQ05idXJsbGIxaXUzY3ZGSUFXMW1pV1ExWlFsRnV0MkhyY1ktbjJxV2xwZDlTbFVHQkJVOHhXQ25PRnVRdUl2WjdiM2gtcmZncG9VMWMwellkZGhTYmtUb2gtSEc0S1hTMk85X0FDenc?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
-          "tag": "crime",
-          "newTopic": false
-        },
-        {
-          "title": "Elizabeth Holmes has a new legal team",
-          "source": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCZEd3a1BJakpJZjV5R1F2Yi0wc1Q2MTJKS0xVa05mUEFXLVhudURpWVBlTlo3Nk05ajY1S2gzTHdCd2RGMGtkM1V3NnNZeU1xNkt6Q3p2N2JWbXVIQk5WNm5nZ0xCWEpUVjhBNVl6Q0VUZWJEUGxIWTFmWmo?oc=5",
-          "tag": "ai",
-          "newTopic": false
-        },
-        {
-          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
-          "tag": "markets",
-          "newTopic": false
-        },
-        {
-          "title": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?oc=5",
-          "tag": "markets",
-          "newTopic": false
-        },
-        {
-          "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
-          "source": "MacRumors",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hWcEFNTWZoQWJSZlhYLXZZMXJWeGQyYzYwLWUxSzNjUjNoVkx5MS12c2ZfSkw0dE9wZFFXSjZDZmNfQVhoNFhLMFdMY3RJTXUtMXNzanVOMGNJUGMwSkdkOGlsaURCY0hQdnpocmJVd1RuanZVbjZwNkJyT2Z4NDllOFE1ekROTE1Yc2Y1cw?oc=5",
-          "tag": "ai",
-          "newTopic": false
-        },
-        {
-          "title": "I tested dozens of smartwatches in 2026 — these are the 3 I recommend the most for every budget",
-          "source": "Tom's Guide",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdDR0TW5td3Z6SFRMMWNuTjl6SWJSa0VuMjdrS0hneU1GSTU2SzlyUXVaSDJNRTYzR3pqRlQ2eVRFOEZMU1NndlduV3JfZUx1V3N2VnFzSHJHbnVMQzdhYVVvYVpwYzBYMWlZeEQ3UWlYVXpweU9HVTYwTnRkOENsMG5FcVdfTVJhdVZwYkhoS2F5NVRZdDFYTjN5S1ZyT0ppQ0FIX0F0UkNMakE4bjdmVWhlVW95YXlDY0VJeGpabEIyR09ENWJtRWZsOHcwYWU4TjlKN3NudVo?oc=5",
-          "tag": "technology",
-          "newTopic": false
-        }
-      ]
-    },
-    "WORLD": {
-      "fetchedAt": "2026-12-28T10:06:52.056Z",
-      "items": [
-        {
-          "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
+          "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
           "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence",
-          "source": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2ZhTDQyUlhXZk41V2RUVTFnVE9HV1ZlVjRzZGtxYlVUSEFyRE1WQndkb0FNTGJZYkU2YVBhU0Nsc1BDa3NzUlVaRHBKNVNhNVR3dC14U0hWYnhPY1JrdVpDVXdHTGpRM0ZlUkI4amJaa2ZDc3RObUVjejlTYk5tbEtJT0hTdWhhMGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
           "tag": "world",
           "newTopic": false
         },
@@ -253,27 +178,6 @@
           "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
           "source": "The Guardian",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZCVmNlVERDN2JNQktUWmZDVGEtY2Q0a2tMYmFnZHBCZnlfOW1oUDRuM0t6QjFuUEJTQ05idXJsbGIxaXUzY3ZGSUFXMW1pV1ExWlFsRnV0MkhyY1ktbjJxV2xwZDlTbFVHQkJVOHhXQ25PRnVRdUl2WjdiM2gtcmZncG9VMWMwellkZGhTYmtUb2gtSEc0S1hTMk85X0FDenc?oc=5",
           "tag": "world",
           "newTopic": false
         },
@@ -285,30 +189,105 @@
           "newTopic": false
         },
         {
-          "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
           "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qMlZDTzZYbzJRaTY4ZHhPcXhQMjhGaS1ZbGQ4UUtNSF9BdGpJVjdxWmpIWmZ5Wmd0c195OVlGZjEyYVFkdzV2ZkkzelZLZ0hxMUdpLVpWM3p5ZWppeVY2cHVNMm1XMmxacnM5WWljcExTWEhTY3lod0pzMA?oc=5",
-          "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "Japan executes 2 death row inmates including 2016 care home killer",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
           "tag": "crime",
           "newTopic": false
         },
         {
-          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlpIWVZqZlR2TGRkRGhBc09weDZUcWJYZUVjbGpwbDFfUmdldzBtT1BNdTRfVmZYYmpBUEd6NG0tNXFsa05FMFl5SC0wSHE1TEhIWUZST2hTZEl2WUdvSjZUWGNiSHRYOWdPbURFUi1wN2lOd29Lc1FTXzhQY01QUTVpWjhRLURRX2RTcG9QZTV6VmVZcWFNTjRlc1haM1hCQ0QxS0tsQkFSay1Tdzl4SUJwaml4QdIBuwFBVV95cUxNVVpZb1dmbF82aFNmNmVLQjhickxCaVh2RzhNdUs2NkhoOS00NEd6X0h4eWZZY1pVQ2VNRUo3NnlOWFJVMTFzYlNJTEQzVHlLWFRQR1M1QU5INkVFc0ZoSG1YVDFwMnZCWU93OFZSU2dpQnRZYkFYRGdOcWJnelFzUHNXd0x4Zkp0M0hOTzhKYWpsOE5EQWJrcTJ4b3pxUmxSRTZrUWl1elZsTHhwc09zcXFqaVpsOF9SM29v?oc=5",
-          "tag": "weather",
+          "title": "Major shake-up in Elizabeth Holmes’ fight to get out of prison",
+          "source": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZTdRekpBU0g0TFNhT2dIeThBRnJ3MDVZRjNQcmdaV1EzVG15bkNkckRhVHV1XzJ5RHIzVkdEd3dkR3ZqZ1ItdWVMWWFON2E2MW1UOFFWSjNudmxFZElkVk9qOGdVWHFSZzRaazFIZWlkMkE2QzB5dlhObnVhWFZOYmdTMWlxUFFZdEhLdmljQmR2S1ZvNG4yU3V5RUxJRUpsSlE?oc=5",
+          "tag": "entertainment",
+          "newTopic": true
+        },
+        {
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+          "tag": "technology",
           "newTopic": false
         },
         {
-          "title": "Third Christmas stampede in Nigeria kills 12",
+          "title": "Stocks falter on chip worries; yen hits five-month low",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+          "tag": "markets",
+          "newTopic": true
+        },
+        {
+          "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+          "source": "MacRumors",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hWcEFNTWZoQWJSZlhYLXZZMXJWeGQyYzYwLWUxSzNjUjNoVkx5MS12c2ZfSkw0dE9wZFFXSjZDZmNfQVhoNFhLMFdMY3RJTXUtMXNzanVOMGNJUGMwSkdkOGlsaURCY0hQdnpocmJVd1RuanZVbjZwNkJyT2Z4NDllOFE1ekROTE1Yc2Y1cw?oc=5",
+          "tag": "ai",
+          "newTopic": false
+        },
+        {
+          "title": "The quantum threat is approaching: WhatsApp upgrades your message security",
+          "source": "Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKRnAwaU11U3hQY3BfeC04WEpZbnh6UzVJejVIMlpBR21uckxPZmdhay1YTV9COGlxekNrWV9ab2x5SHhSRGc3V0o4S2E4SFI1cUNEcVQ0UTlsTVplb3IycmFRRnNMbjN4d2ZEMjhB?oc=5",
+          "tag": "technology",
+          "newTopic": true
+        }
+      ]
+    },
+    "WORLD": {
+      "fetchedAt": "2026-12-28T12:30:19.657Z",
+      "items": [
+        {
+          "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
+          "tag": "world",
+          "newTopic": true
+        },
+        {
+          "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5",
+          "tag": "world",
+          "newTopic": false
+        },
+        {
+          "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+          "tag": "world",
+          "newTopic": false
+        },
+        {
+          "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
+          "tag": "world",
+          "newTopic": false
+        },
+        {
+          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkpvZm5ENWxMaWNaSlk2bXdPWjQxOEtOT29pOWJ2dS0tb0h3NE9yRGhFZWM0QmljTXpKcTktY0d5d3JWTXJVU2UwcTBxZHJzYjRMYXJ6MDhCcjNfdU4tNENTS0R3eUNYcTlXUWpfemZTTEI2bTQ1TzZTMlRyWHlBZ00wQXNyT1N4VVpqT3JVMNIBlAFBVV95cUxPUTBhVDJRVzJNWUg3VFcxcThsVG9rT2hfM3liLXg0Mk1tQkZkSExzX2RzWjFham5aX29ScDhMTF93YjM1RnpzelIyWUF4SXBleWYwMlJXN1lJVVVTS1Jtc0VjYm9iaVdPZlJWSi05NXNERTVzb2w4UmZXOXlyMDZWay1GZmFSTklDWUgyOVd4T2x4c1pD?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHJkOVpSNHVkUnJZWmNkakxLY0dwd1ExNnA1UDcyM2pEZHdkUFg0NnVyVUNHNXJmRGpiVHpEZFNoX0FNX25rWTJHSjZvTjV0enozZlJSRkl4bkNVV0JSbG1QNHNEWWhpYnBmd3hQUjNTNm9qWEw3SjI0NTVITFlYVlNNc092YmFYb2RXaENxdGdZRTN2d0lxRUkzRDhIeWI4dnZTRlhTS3BEQnBaYlRV0gG0AUFVX3lxTE8weklTVzJ0NUVQdnZsZEZNb2NNYXhkNTZiYllCcDRMcTlGNmlCT2tkOFhVb0ZEM3k0MllELWNjSmpJa0gzSGZmOUhCMmdYS1Q5WlBENzBXV1R6RkdYd2Vlb2FWTTNHY0Z6d2toNU04NTRCREs3OHB0NU9jdGtLbnNTT2JOWElyNk0tYTVmb2dkNnExM2tlMDU2bmZmMDB6d1RpclE4ZEhfNWdacHE4NndBdS1QVw?oc=5",
+          "tag": "world",
+          "newTopic": false
+        },
+        {
+          "title": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+          "source": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
+          "tag": "world",
+          "newTopic": false
+        },
+        {
+          "title": "At least 21 dead in stampede ahead of French rapper's concert, authorities say",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0RTSm9aTzFuOS1wTUNJVzBzVzZudjgtMElGVW9CWDdMZzhLZDdKUkZ6VUNfdkJKajgyeW05Q2hOZFU5YVVZanA3WUs3c25RY0YwZ2Z0cnY4dkhkRlh6WGVPMVV6UUZIWGdGVE5yaE01NTBMYlFGZElRWEtLWUVJa1hHcGlIeFVDWS1n?oc=5",
+          "tag": "world",
+          "newTopic": true
+        },
+        {
+          "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qMlZDTzZYbzJRaTY4ZHhPcXhQMjhGaS1ZbGQ4UUtNSF9BdGpJVjdxWmpIWmZ5Wmd0c195OVlGZjEyYVFkdzV2ZkkzelZLZ0hxMUdpLVpWM3p5ZWppeVY2cHVNMm1XMmxacnM5WWljcExTWEhTY3lod0pzMA?oc=5",
           "tag": "world",
           "newTopic": false
         },
@@ -320,11 +299,32 @@
           "newTopic": false
         },
         {
+          "title": "Germany: One dead, several missing after apartment building partially collapses in Leverkusen",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNi1Gb1pLQ1hjNVNLTHJHeXV5cFVobnlidlVFU1M4Sm5jZ2ZNUTVlc0k5ZFYxdG11ekVpYk5jdUR4Tk5FRERfaDVMYlNndzhXQjhSdkJvTWoteEdOYXhCek5JWmRLLUVEaUVxcHk2bmdjQUJfTmhCZ1ZRVVFEVU80TmdDTmhETmNyNFZEYTFDUnF1bmxCbEhyZ01SLVFtNFhpRkHSAaIBQVVfeXFMUGtYYWVPbmJxaG1UV0s1Q1BZN1YyRHBJbDlfWndSZkF1aXZjZTd4VzlBUy1pajNSb25MYmhxZ01wYTM1dFhpYzIwWkd1WTFSYktDd0Zaa2dCaFBETFhvMVdjSnlxMkZmMnNHRXhUNWRyWmFtWHBzUktVUmpOUkdrX0ZyZUdnSGRzMm1TLUtJN2VVWkdiN3dUa2F0ZEs2TUdmbmVR?oc=5",
+          "tag": "world",
+          "newTopic": true
+        },
+        {
+          "title": "Third Christmas stampede in Nigeria kills 12",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkpvZm5ENWxMaWNaSlk2bXdPWjQxOEtOT29pOWJ2dS0tb0h3NE9yRGhFZWM0QmljTXpKcTktY0d5d3JWTXJVU2UwcTBxZHJzYjRMYXJ6MDhCcjNfdU4tNENTS0R3eUNYcTlXUWpfemZTTEI2bTQ1TzZTMlRyWHlBZ00wQXNyT1N4VVpqT3JVMNIBlAFBVV95cUxPUTBhVDJRVzJNWUg3VFcxcThsVG9rT2hfM3liLXg0Mk1tQkZkSExzX2RzWjFham5aX29ScDhMTF93YjM1RnpzelIyWUF4SXBleWYwMlJXN1lJVVVTS1Jtc0VjYm9iaVdPZlJWSi05NXNERTVzb2w4UmZXOXlyMDZWay1GZmFSTklDWUgyOVd4T2x4c1pD?oc=5",
+          "tag": "world",
+          "newTopic": false
+        },
+        {
           "title": "Multiple people injured in traffic accident in Hangzhou, China, police say",
           "source": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0?oc=5",
           "tag": "crime",
           "newTopic": false
+        },
+        {
+          "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
+          "tag": "world",
+          "newTopic": true
         },
         {
           "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
@@ -334,17 +334,17 @@
           "newTopic": false
         },
         {
-          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+          "title": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy",
+          "source": "The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWMyZURablpMb2YwV0VDbk1KV1RERWRpQzA3REllUW1wbzY2ak5sTGpBU0tDYWdVWEI3RkY0LVhCb25xQ3hsSUg2UHJOM1RCWDdtdG9ydXZkSUJFSllET2FVZ1dXdUpwaEJXb09QM2c5X3ZFWldBUGRUVVFVWlh6TU5ndUY2ZlFySlEwZEtFN2FMOEpYbXNndUxzRDBWSEFZT0NTVDJpSVc2aXBWVU1yLWdJWEJqQTZvdVBN0gHAAUFVX3lxTE05YlFKX3c1TEgwUTdqWGRueEJJaHBUTDBPM1B5SjZDakFMdDB6LUJQWTVDQjlpbk12UGJMdGZKLU1BWjJ3S3c4ckFPNkJMNEhkWWZUNGFzTndrNnlpS09VZEdfSW1lbE5xN0xyakNEV2JFdlNSQWhEbFBydVM0UjBRQ2xxV2phaW80TFNJbzVqVHRrTlljTFA5R0lWLU5FbEt5Q09qWEVSemZ6V0JWWWVWT2VxUW8zUVdkVUJWa2JLUg?oc=5",
           "tag": "world",
-          "newTopic": false
+          "newTopic": true
         },
         {
-          "title": "Serbian Military Shoots Down Unidentified Drone Near Prva Iskra Plant",
-          "source": "Мілітарний",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVJ2Um4xM25yeWN3S2xuNUNTM3RISG05NUdWdkZuUVFaNEJzeldhbWFoQzcxcWxlZFM2cUJYWUJkNHdYNHR3cmxGYVY3aVgwa2lzeDZ2eVRTOTVLOUFyVE9pdEVBdTZyaVNyeThvR3B4TnhpNTZuUFhUX3ZXc0YtdVpXUkJ0STNlbC1tUTB5S3pxNEVSaS1kV2JIdks4dkw2VTV3?oc=5",
-          "tag": "world",
+          "title": "Top news headlines of 2026 month-by-month",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJWXBpMW5lQlo2WUNUcmlqWjhVd2ozTEN6NzZiWlMwc0tzR0NoMlU5Z0tNT0FaMG5VbjdBNkloREdRa2tOUEtJeldLWUNSRnRJMjlQMjdxNVZvYkFIeHlSbTRkSVM5TzNXTW5wTDZDZFJSUEEteWdJQ1Btbw?oc=5",
+          "tag": "markets",
           "newTopic": false
         },
         {
@@ -355,6 +355,13 @@
           "newTopic": false
         },
         {
+          "title": "Japan executes 2 death row inmates including 2016 care home killer",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+          "tag": "crime",
+          "newTopic": false
+        },
+        {
           "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
           "source": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5",
@@ -362,17 +369,10 @@
           "newTopic": false
         },
         {
-          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+          "title": "Serbian Military Shoots Down Unidentified Drone Near Prva Iskra Plant",
+          "source": "Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVJ2Um4xM25yeWN3S2xuNUNTM3RISG05NUdWdkZuUVFaNEJzeldhbWFoQzcxcWxlZFM2cUJYWUJkNHdYNHR3cmxGYVY3aVgwa2lzeDZ2eVRTOTVLOUFyVE9pdEVBdTZyaVNyeThvR3B4TnhpNTZuUFhUX3ZXc0YtdVpXUkJ0STNlbC1tUTB5S3pxNEVSaS1kV2JIdks4dkw2VTV3?oc=5",
           "tag": "world",
-          "newTopic": false
-        },
-        {
-          "title": "Top news headlines of 2026 month-by-month",
-          "source": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJWXBpMW5lQlo2WUNUcmlqWjhVd2ozTEN6NzZiWlMwc0tzR0NoMlU5Z0tNT0FaMG5VbjdBNkloREdRa2tOUEtJeldLWUNSRnRJMjlQMjdxNVZvYkFIeHlSbTRkSVM5TzNXTW5wTDZDZFJSUEEteWdJQ1Btbw?oc=5",
-          "tag": "markets",
           "newTopic": false
         }
       ]
@@ -380,7 +380,7 @@
   },
   "wikipedia": {
     "en": {
-      "fetchedAt": "2026-12-28T10:06:52.142Z",
+      "fetchedAt": "2026-12-28T12:30:19.711Z",
       "items": [
         {
           "title": ".xxx",
@@ -393,7 +393,7 @@
           "title": "Wikipedia:Featured pictures",
           "views": 522558,
           "url": "https://en.wikipedia.org/wiki/Wikipedia%3AFeatured_pictures",
-          "tag": "science",
+          "tag": "entertainment",
           "newTopic": false
         },
         {
@@ -527,31 +527,40 @@
     }
   },
   "hackerNews": {
-    "fetchedAt": "2026-12-28T10:06:52.438Z",
+    "fetchedAt": "2026-12-28T12:30:31.511Z",
     "items": [
-      {
-        "title": "Pulling up the ladder, locking down the future",
-        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-        "points": 1468,
-        "comments": 622,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51074546",
-        "tag": "markets",
-        "newTopic": false
-      },
       {
         "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
         "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "points": 1433,
-        "comments": 405,
+        "points": 1692,
+        "comments": 472,
         "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
         "tag": "technology",
         "newTopic": false
       },
       {
+        "title": "Pulling up the ladder, locking down the future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "points": 1529,
+        "comments": 632,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51074546",
+        "tag": "markets",
+        "newTopic": false
+      },
+      {
+        "title": "I'm Exhausted",
+        "url": "https://news.ycombinator.com/item?id=51083345",
+        "points": 886,
+        "comments": 356,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51083345",
+        "tag": "entertainment",
+        "newTopic": false
+      },
+      {
         "title": "New Collision Attacks on SHA-512",
         "url": "https://eprint.iacr.org/2026/3595",
-        "points": 618,
-        "comments": 182,
+        "points": 627,
+        "comments": 189,
         "discussionUrl": "https://news.ycombinator.com/item?id=51072633",
         "tag": "technology",
         "newTopic": false
@@ -559,143 +568,116 @@
       {
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "points": 573,
+        "points": 598,
         "comments": 103,
         "discussionUrl": "https://news.ycombinator.com/item?id=51075712",
         "tag": "technology",
         "newTopic": false
       },
       {
-        "title": "Asahi Linux Progress Linux 7.4",
-        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-        "points": 516,
-        "comments": 204,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51072336",
-        "tag": "technology",
-        "newTopic": false
-      },
-      {
         "title": "M4 Max on Linux: up to 2.8× the battery life",
         "url": "https://axxzywastaken.github.io/aurora-feed/",
-        "points": 507,
-        "comments": 262,
+        "points": 573,
+        "comments": 292,
         "discussionUrl": "https://news.ycombinator.com/item?id=51080048",
         "tag": "technology",
         "newTopic": false
       },
       {
-        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "points": 406,
-        "comments": 316,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
-        "tag": "ai",
-        "newTopic": false
-      },
-      {
         "title": "Writing Leads to Thinking",
         "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "points": 399,
-        "comments": 98,
+        "points": 497,
+        "comments": 116,
         "discussionUrl": "https://news.ycombinator.com/item?id=51081074",
         "tag": "ai",
         "newTopic": false
       },
       {
-        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-        "points": 395,
-        "comments": 307,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "points": 413,
+        "comments": 323,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
         "tag": "ai",
+        "newTopic": false
+      },
+      {
+        "title": "U.S. Has Launched Military Strike on Cuba",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+        "points": 407,
+        "comments": 336,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51084326",
+        "tag": "world",
         "newTopic": false
       },
       {
         "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
         "url": "https://tinyapps.org/",
-        "points": 387,
+        "points": 398,
         "comments": 81,
         "discussionUrl": "https://news.ycombinator.com/item?id=51073734",
         "tag": "technology",
         "newTopic": false
       },
       {
-        "title": "I'm Exhausted",
-        "url": "https://news.ycombinator.com/item?id=51083345",
-        "points": 340,
-        "comments": 144,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51083345",
-        "tag": "entertainment",
-        "newTopic": false
-      },
-      {
         "title": "Model_Citizens: 40th Chaos Communication Congress",
         "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-        "points": 275,
-        "comments": 123,
+        "points": 279,
+        "comments": 130,
         "discussionUrl": "https://news.ycombinator.com/item?id=51074580",
         "tag": "politics",
         "newTopic": false
       },
       {
-        "title": "I built a camera lens that works like the human eye [video]",
-        "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-        "points": 180,
-        "comments": 17,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51023882",
-        "tag": "ai",
-        "newTopic": false
-      },
-      {
         "title": "Everything I know about arithmetic tensor geometry",
         "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-        "points": 173,
-        "comments": 44,
+        "points": 185,
+        "comments": 47,
         "discussionUrl": "https://news.ycombinator.com/item?id=51045308",
         "tag": "science",
         "newTopic": false
       },
       {
-        "title": "Why people don't use RSS readers",
-        "url": "https://dynomight.net/feed-readers/",
-        "points": 163,
-        "comments": 77,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51080118",
-        "tag": "technology",
-        "newTopic": false
-      },
-      {
         "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
         "url": "https://status.ansible.community",
-        "points": 154,
-        "comments": 62,
+        "points": 172,
+        "comments": 67,
         "discussionUrl": "https://news.ycombinator.com/item?id=51079983",
         "tag": "technology",
         "newTopic": false
       },
       {
+        "title": "I Give Up on Games",
+        "url": "https://ivysly.com/blog/i-give-up-on-games",
+        "points": 153,
+        "comments": 130,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51085372",
+        "tag": "entertainment",
+        "newTopic": true
+      },
+      {
+        "title": "Ask HN: What are you building in your Christmas holidays?",
+        "url": "https://news.ycombinator.com/item?id=51080177",
+        "points": 151,
+        "comments": 387,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51080177",
+        "tag": "entertainment",
+        "newTopic": false
+      },
+      {
         "title": "AI in 2050: Three obsessions and a utopia",
         "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-        "points": 135,
-        "comments": 81,
+        "points": 149,
+        "comments": 92,
         "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
         "tag": "ai",
         "newTopic": false
       },
       {
-        "title": "Ask HN: What are you building in your Christmas holidays?",
-        "url": "https://news.ycombinator.com/item?id=51080177",
-        "points": 125,
-        "comments": 328,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51080177",
-        "tag": "technology",
-        "newTopic": false
-      },
-      {
         "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
         "url": "https://arxiv.org/abs/2612.32252",
-        "points": 114,
-        "comments": 48,
+        "points": 125,
+        "comments": 56,
         "discussionUrl": "https://news.ycombinator.com/item?id=51080492",
         "tag": "ai",
         "newTopic": false
@@ -703,21 +685,39 @@
       {
         "title": "University of Arizona Systems Down After Cybersecurity Incident",
         "url": "https://it.arizona.edu/incident",
-        "points": 99,
-        "comments": 8,
+        "points": 120,
+        "comments": 10,
         "discussionUrl": "https://news.ycombinator.com/item?id=51081476",
         "tag": "technology",
         "newTopic": false
+      },
+      {
+        "title": "FM Radio Cartridge for Game Boy",
+        "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+        "points": 110,
+        "comments": 10,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51081936",
+        "tag": "ai",
+        "newTopic": true
+      },
+      {
+        "title": "My Little Software Factory",
+        "url": "https://obryant.dev/p/little-software-factory/",
+        "points": 104,
+        "comments": 46,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51080911",
+        "tag": "technology",
+        "newTopic": true
       }
     ]
   },
   "github": {
-    "fetchedAt": "2026-12-28T10:06:53.049Z",
+    "fetchedAt": "2026-12-28T12:30:32.181Z",
     "items": [
       {
         "title": "fursonek/smooth",
         "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-        "stars": 9740,
+        "stars": 9939,
         "language": "Rust",
         "url": "https://github.com/fursonek/smooth",
         "tag": "technology"
@@ -725,7 +725,7 @@
       {
         "title": "yetone/alma",
         "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "stars": 7435,
+        "stars": 7500,
         "language": "Go",
         "url": "https://github.com/yetone/alma",
         "tag": "technology"
@@ -733,7 +733,7 @@
       {
         "title": "anomalyco/bloodshot",
         "description": "A code-first film studio written in Blood",
-        "stars": 5007,
+        "stars": 5153,
         "language": "C",
         "url": "https://github.com/anomalyco/bloodshot",
         "tag": "entertainment"
@@ -741,7 +741,7 @@
       {
         "title": "context-dot-dev/blood-browser",
         "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "stars": 3714,
+        "stars": 3823,
         "language": "JavaScript",
         "url": "https://github.com/context-dot-dev/blood-browser",
         "tag": "technology"
@@ -749,18 +749,10 @@
       {
         "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
         "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-        "stars": 3175,
+        "stars": 3232,
         "language": "",
         "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
         "tag": "ai"
-      },
-      {
-        "title": "jualatikah/rob",
-        "description": "",
-        "stars": 2725,
-        "language": "CSS",
-        "url": "https://github.com/jualatikah/rob",
-        "tag": "entertainment"
       },
       {
         "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
@@ -771,25 +763,25 @@
         "tag": "ai"
       },
       {
-        "title": "canaone-ca/canada-one",
-        "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-        "stars": 1916,
-        "language": "JavaScript",
-        "url": "https://github.com/canaone-ca/canada-one",
-        "tag": "entertainment"
-      },
-      {
         "title": "LiteLoaderCC/LiteloaderCC",
         "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-        "stars": 1884,
+        "stars": 2045,
         "language": "JavaScript",
         "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
         "tag": "ai"
       },
       {
+        "title": "canaone-ca/canada-one",
+        "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+        "stars": 1955,
+        "language": "JavaScript",
+        "url": "https://github.com/canaone-ca/canada-one",
+        "tag": "entertainment"
+      },
+      {
         "title": "rysana-os/ftlc",
         "description": "FTLC is a C and C++ compiler",
-        "stars": 1786,
+        "stars": 1821,
         "language": "C++",
         "url": "https://github.com/rysana-os/ftlc",
         "tag": "technology"
@@ -797,7 +789,7 @@
       {
         "title": "ThornMinister31/Lossless-Scaling-Desktop",
         "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-        "stars": 1645,
+        "stars": 1646,
         "language": "HTML",
         "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
         "tag": "technology"
@@ -805,7 +797,7 @@
       {
         "title": "everettjf/PocketNT",
         "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-        "stars": 1489,
+        "stars": 1541,
         "language": "C++",
         "url": "https://github.com/everettjf/PocketNT",
         "tag": "technology"
@@ -813,7 +805,7 @@
       {
         "title": "cihataykas/talktofit-3d-exercises",
         "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-        "stars": 1403,
+        "stars": 1419,
         "language": "Python",
         "url": "https://github.com/cihataykas/talktofit-3d-exercises",
         "tag": "technology"
@@ -821,9 +813,17 @@
       {
         "title": "brocketdesign/cat-cursor",
         "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-        "stars": 1349,
+        "stars": 1381,
         "language": "Swift",
         "url": "https://github.com/brocketdesign/cat-cursor",
+        "tag": "technology"
+      },
+      {
+        "title": "adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "stars": 1247,
+        "language": "Python",
+        "url": "https://github.com/adaptyteam/paywall-expert",
         "tag": "technology"
       },
       {
@@ -835,17 +835,9 @@
         "tag": "ai"
       },
       {
-        "title": "adaptyteam/paywall-expert",
-        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-        "stars": 1244,
-        "language": "Python",
-        "url": "https://github.com/adaptyteam/paywall-expert",
-        "tag": "technology"
-      },
-      {
         "title": "Symbolia-Assurance/hybrid-cls-v2",
         "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-        "stars": 1103,
+        "stars": 1107,
         "language": "Python",
         "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
         "tag": "technology"
@@ -853,7 +845,7 @@
       {
         "title": "imetn/homelab-os",
         "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-        "stars": 1053,
+        "stars": 1077,
         "language": "Go",
         "url": "https://github.com/imetn/homelab-os",
         "tag": "technology"
@@ -861,7 +853,7 @@
       {
         "title": "Revealer-team/Terminus",
         "description": "",
-        "stars": 1022,
+        "stars": 1031,
         "language": "Objective-C",
         "url": "https://github.com/Revealer-team/Terminus",
         "tag": "entertainment"
@@ -869,15 +861,23 @@
       {
         "title": "erfanzar/inferrax",
         "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-        "stars": 1009,
+        "stars": 1018,
         "language": "Rust",
         "url": "https://github.com/erfanzar/inferrax",
+        "tag": "ai"
+      },
+      {
+        "title": "zeeekh35k/deepseek-pojia",
+        "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+        "stars": 941,
+        "language": "Python",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia",
         "tag": "ai"
       }
     ]
   },
   "bluesky": {
-    "fetchedAt": "2026-12-28T10:06:53.164Z",
+    "fetchedAt": "2026-12-28T12:30:32.318Z",
     "items": [
       {
         "title": "Calls to impeach Trump",
@@ -887,17 +887,17 @@
         "newTopic": false
       },
       {
+        "title": "Rubio's blueprint for US imperialism",
+        "description": "Secretary of State Marco Rubio draws on histories of conquest to push an expansionist foreign policy.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13b6478efd75",
+        "tag": "world",
+        "newTopic": true
+      },
+      {
         "title": "Films you'll never watch again",
         "description": "Users name movies like Irreversible, Grease and American History X that they refuse to rewatch.",
         "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/752121f09251",
         "tag": "entertainment",
-        "newTopic": false
-      },
-      {
-        "title": "Trump posts Cuban drone photos",
-        "description": "Users question the images of small hobby-style drones, offered as evidence of a threat from Cuba.",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6434cd461d97",
-        "tag": "politics",
         "newTopic": false
       },
       {
@@ -908,23 +908,23 @@
         "newTopic": false
       },
       {
-        "title": "Word search omens for the year",
-        "description": "Users share the first three words they spot in a letter grid as predictions for the coming year.",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d991613384ee",
-        "tag": "ai",
+        "title": "Europeans urging Americans to stop Trump",
+        "description": "A viral post asks why European governments won't sanction the US instead of lecturing American protesters.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6434cd461d97",
+        "tag": "world",
+        "newTopic": true
+      },
+      {
+        "title": "HBO Harry Potter boycott calls",
+        "description": "Critics urge viewers to skip the new series, citing J.K. Rowling's funding of anti-trans causes.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
+        "tag": "entertainment",
         "newTopic": false
       },
       {
         "title": "First video game you remember",
         "description": "Users repost a prompt sharing their earliest gaming memories, like Ecco the Dolphin and Pokémon.",
         "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/33447c2cfcc7",
-        "tag": "entertainment",
-        "newTopic": false
-      },
-      {
-        "title": "Year-end 2026 roundups",
-        "description": "Users share best-of lists, from headline of the year nominees to top books and art exhibitions.",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d5b9ea9de3b",
         "tag": "entertainment",
         "newTopic": false
       },
@@ -936,58 +936,72 @@
         "newTopic": false
       },
       {
-        "title": "Shooting reported at California Sikh temple",
-        "description": "Seven people were hospitalized after gunfire at a gurdwara in French Camp, San Joaquin County; one suspect is in custody.",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/64235a48657d",
-        "tag": "crime",
+        "title": "Word search omens for the year",
+        "description": "Users share the first three words they spot in a letter grid as predictions for the coming year.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d991613384ee",
+        "tag": "ai",
         "newTopic": false
       },
       {
-        "title": "HBO Harry Potter boycott calls",
-        "description": "Critics urge viewers to skip the new series, citing J.K. Rowling's funding of anti-trans causes.",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
-        "tag": "politics",
-        "newTopic": false
+        "title": "Possible bomb cyclone threatens East Coast",
+        "description": "A second post-Christmas storm could bring heavy rain, flooding and strong gusts to the DC area.",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "tag": "weather",
+        "newTopic": true
       }
     ]
   },
   "mastodon": {
-    "fetchedAt": "2026-12-28T10:06:53.690Z",
+    "fetchedAt": "2026-12-28T12:30:32.703Z",
     "items": [
       {
-        "title": "#SilentSunday",
-        "uses": 32,
-        "accounts": 31,
-        "url": "https://mastodon.social/tags/silentsunday",
-        "tag": "entertainment"
-      },
-      {
         "title": "#FirstSnowDayAMovieOrPlay",
-        "uses": 274,
-        "accounts": 72,
+        "uses": 275,
+        "accounts": 73,
         "url": "https://mastodon.social/tags/firstsnowdayamovieorplay",
         "tag": "entertainment"
       },
       {
         "title": "#lhp3",
-        "uses": 52,
-        "accounts": 51,
+        "uses": 64,
+        "accounts": 63,
         "url": "https://mastodon.social/tags/lhp3",
         "tag": "entertainment"
       },
       {
         "title": "#PixelfedEveryColor",
-        "uses": 31,
-        "accounts": 29,
+        "uses": 59,
+        "accounts": 54,
         "url": "https://mastodon.social/tags/pixelfedeverycolor",
         "tag": "technology"
       },
       {
+        "title": "#SilentSunday",
+        "uses": 35,
+        "accounts": 34,
+        "url": "https://mastodon.social/tags/silentsunday",
+        "tag": "entertainment"
+      },
+      {
         "title": "#hochwasser",
-        "uses": 53,
-        "accounts": 52,
+        "uses": 65,
+        "accounts": 64,
         "url": "https://mastodon.social/tags/hochwasser",
         "tag": "sports"
+      },
+      {
+        "title": "#kuba",
+        "uses": 285,
+        "accounts": 202,
+        "url": "https://mastodon.social/tags/kuba",
+        "tag": "sports"
+      },
+      {
+        "title": "#Cuba",
+        "uses": 1135,
+        "accounts": 654,
+        "url": "https://mastodon.social/tags/cuba",
+        "tag": "world"
       },
       {
         "title": "#ProverbsOrPsalmsForWhiners",
@@ -997,162 +1011,148 @@
         "tag": "ai"
       },
       {
-        "title": "#kuba",
-        "uses": 166,
-        "accounts": 134,
-        "url": "https://mastodon.social/tags/kuba",
-        "tag": "sports"
-      },
-      {
         "title": "#havana",
-        "uses": 65,
-        "accounts": 26,
+        "uses": 96,
+        "accounts": 38,
         "url": "https://mastodon.social/tags/havana",
-        "tag": "entertainment"
-      },
-      {
-        "title": "#WhoSlewAuntieRoo1972",
-        "uses": 265,
-        "accounts": 17,
-        "url": "https://mastodon.social/tags/whoslewauntieroo1972",
         "tag": "other"
       },
       {
         "title": "#Monsterdon",
-        "uses": 2302,
-        "accounts": 94,
+        "uses": 2303,
+        "accounts": 95,
         "url": "https://mastodon.social/tags/monsterdon",
         "tag": "sports"
       }
     ]
   },
   "coingecko": {
-    "fetchedAt": "2026-12-28T10:06:53.731Z",
+    "fetchedAt": "2026-12-28T12:30:32.741Z",
     "items": [
+      {
+        "title": "Magma Finance (MAGMA)",
+        "rank": 186,
+        "priceUsd": 0.6642624870103528,
+        "change24h": 58.304224518365544,
+        "url": "https://www.coingecko.com/en/coins/magma-finance",
+        "tag": "crypto"
+      },
+      {
+        "title": "Official Trump (TRUMP)",
+        "rank": 124,
+        "priceUsd": 0.7280510462600388,
+        "change24h": -4.0863753598207655,
+        "url": "https://www.coingecko.com/en/coins/official-trump",
+        "tag": "crypto"
+      },
       {
         "title": "Bitcoin (BTC)",
         "rank": 1,
-        "priceUsd": 48324.68212986788,
-        "change24h": -2.7292876648460545,
+        "priceUsd": 48141.65001904504,
+        "change24h": -3.354160253817662,
         "url": "https://www.coingecko.com/en/coins/bitcoin",
-        "tag": "crypto"
-      },
-      {
-        "title": "Solana (SOL)",
-        "rank": 7,
-        "priceUsd": 58.75696303943402,
-        "change24h": -2.6219072757801576,
-        "url": "https://www.coingecko.com/en/coins/solana",
-        "tag": "crypto"
-      },
-      {
-        "title": "Venice Token (VVV)",
-        "rank": 48,
-        "priceUsd": 32.42744565854358,
-        "change24h": -1.7057053177044967,
-        "url": "https://www.coingecko.com/en/coins/venice-token",
-        "tag": "crypto"
-      },
-      {
-        "title": "LayerZero (ZRO)",
-        "rank": 105,
-        "priceUsd": 0.5555056825205779,
-        "change24h": -10.359329479538298,
-        "url": "https://www.coingecko.com/en/coins/layerzero",
-        "tag": "crypto"
-      },
-      {
-        "title": "Bittensor (TAO)",
-        "rank": 38,
-        "priceUsd": 175.99818040092487,
-        "change24h": -4.590097241758132,
-        "url": "https://www.coingecko.com/en/coins/bittensor",
-        "tag": "crypto"
-      },
-      {
-        "title": "Starknet (STRK)",
-        "rank": 99,
-        "priceUsd": 0.05602393473243166,
-        "change24h": -12.73372446326161,
-        "url": "https://www.coingecko.com/en/coins/starknet",
-        "tag": "crypto"
-      },
-      {
-        "title": "Hyperliquid (HYPE)",
-        "rank": 10,
-        "priceUsd": 68.03963968992447,
-        "change24h": -1.3628817352856604,
-        "url": "https://www.coingecko.com/en/coins/hyperliquid",
-        "tag": "crypto"
-      },
-      {
-        "title": "Algorand (ALGO)",
-        "rank": 65,
-        "priceUsd": 0.10504230759913302,
-        "change24h": -2.9514639199176695,
-        "url": "https://www.coingecko.com/en/coins/algorand",
-        "tag": "crypto"
-      },
-      {
-        "title": "Magma Finance (MAGMA)",
-        "rank": 184,
-        "priceUsd": 0.6674082027417103,
-        "change24h": 67.56261425735069,
-        "url": "https://www.coingecko.com/en/coins/magma-finance",
         "tag": "crypto"
       },
       {
         "title": "NEAR Protocol (NEAR)",
         "rank": 27,
-        "priceUsd": 2.1050687453273533,
-        "change24h": -5.7731246741755085,
+        "priceUsd": 2.1265297608010894,
+        "change24h": -4.635032082347623,
         "url": "https://www.coingecko.com/en/coins/near",
         "tag": "crypto"
       },
       {
-        "title": "Aero (AERO)",
-        "rank": 115,
-        "priceUsd": 0.3948134172241263,
-        "change24h": -4.647736570725713,
-        "url": "https://www.coingecko.com/en/coins/aero",
+        "title": "Solana (SOL)",
+        "rank": 7,
+        "priceUsd": 58.56344917231543,
+        "change24h": -2.9855903679348037,
+        "url": "https://www.coingecko.com/en/coins/solana",
         "tag": "crypto"
       },
       {
-        "title": "Zcash (ZEC)",
-        "rank": 11,
-        "priceUsd": 781.2675447354902,
-        "change24h": -3.3443037533841617,
-        "url": "https://www.coingecko.com/en/coins/zcash",
+        "title": "Bittensor (TAO)",
+        "rank": 38,
+        "priceUsd": 176.00184268384376,
+        "change24h": -5.598872948914362,
+        "url": "https://www.coingecko.com/en/coins/bittensor",
         "tag": "crypto"
       },
       {
-        "title": "Derive (DRV)",
-        "rank": 109,
-        "priceUsd": 0.31980269630422814,
-        "change24h": -3.5906513037350765,
-        "url": "https://www.coingecko.com/en/coins/derive",
+        "title": "Pearl (PEARL)",
+        "rank": 87,
+        "priceUsd": 1.312004825884768,
+        "change24h": -7.266035736244955,
+        "url": "https://www.coingecko.com/en/coins/pearl-2",
         "tag": "crypto"
       },
       {
-        "title": "Avalanche (AVAX)",
-        "rank": 31,
-        "priceUsd": 5.555412448197633,
-        "change24h": -3.7407427018726374,
-        "url": "https://www.coingecko.com/en/coins/avalanche-2",
+        "title": "Starknet (STRK)",
+        "rank": 99,
+        "priceUsd": 0.05525058013101,
+        "change24h": -10.465073017825995,
+        "url": "https://www.coingecko.com/en/coins/starknet",
         "tag": "crypto"
       },
       {
-        "title": "Dogecoin (DOGE)",
-        "rank": 14,
-        "priceUsd": 0.04705448304567023,
-        "change24h": -3.592979333091073,
-        "url": "https://www.coingecko.com/en/coins/dogecoin",
+        "title": "LayerZero (ZRO)",
+        "rank": 105,
+        "priceUsd": 0.5585130696680174,
+        "change24h": -9.845495964062705,
+        "url": "https://www.coingecko.com/en/coins/layerzero",
+        "tag": "crypto"
+      },
+      {
+        "title": "Grass (GRASS)",
+        "rank": 136,
+        "priceUsd": 0.2930735385541379,
+        "change24h": -4.345041300940109,
+        "url": "https://www.coingecko.com/en/coins/grass",
+        "tag": "crypto"
+      },
+      {
+        "title": "HOME (HOME)",
+        "rank": 355,
+        "priceUsd": 0.01193342020160431,
+        "change24h": 56.82792616178507,
+        "url": "https://www.coingecko.com/en/coins/home",
+        "tag": "crypto"
+      },
+      {
+        "title": "Stellar (XLM)",
+        "rank": 21,
+        "priceUsd": 0.10955253732485723,
+        "change24h": -5.345697005065694,
+        "url": "https://www.coingecko.com/en/coins/stellar",
+        "tag": "crypto"
+      },
+      {
+        "title": "Pump.fun (PUMP)",
+        "rank": 60,
+        "priceUsd": 0.0031161742565727567,
+        "change24h": -0.18437562840412614,
+        "url": "https://www.coingecko.com/en/coins/pump-fun",
+        "tag": "crypto"
+      },
+      {
+        "title": "Beldex (BDX)",
+        "rank": 93,
+        "priceUsd": 0.06455792568590667,
+        "change24h": -3.66669365035282,
+        "url": "https://www.coingecko.com/en/coins/beldex",
+        "tag": "crypto"
+      },
+      {
+        "title": "Kaspa (KAS)",
+        "rank": 83,
+        "priceUsd": 0.022399127713172578,
+        "change24h": -8.887525835419131,
+        "url": "https://www.coingecko.com/en/coins/kaspa",
         "tag": "crypto"
       }
     ]
   },
   "appleApps": {
-    "fetchedAt": "2026-12-28T10:06:54.114Z",
+    "fetchedAt": "2026-12-28T12:30:33.353Z",
     "items": [
       {
         "title": "frenzy - friends only",
@@ -1173,16 +1173,16 @@
         "tag": "entertainment"
       },
       {
-        "title": "Trump Accounts: Official App",
-        "developer": "U.S. Department of the Treasury",
-        "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
-        "tag": "technology"
-      },
-      {
         "title": "TikTok Pro - Events",
         "developer": "TikTok Ltd.",
         "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873",
         "tag": "entertainment"
+      },
+      {
+        "title": "Trump Accounts: Official App",
+        "developer": "U.S. Department of the Treasury",
+        "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+        "tag": "technology"
       },
       {
         "title": "Vinted: Pre-loved marketplace",
@@ -1191,16 +1191,16 @@
         "tag": "entertainment"
       },
       {
-        "title": "ChatGPT",
-        "developer": "OpenAI OpCo, LLC",
-        "url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
-        "tag": "technology"
-      },
-      {
         "title": "PineDrama - Short Dramas",
         "developer": "TikTok Ltd.",
         "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
         "tag": "entertainment"
+      },
+      {
+        "title": "ChatGPT",
+        "developer": "OpenAI OpCo, LLC",
+        "url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+        "tag": "technology"
       },
       {
         "title": "Claude by Anthropic",
@@ -1221,22 +1221,16 @@
         "tag": "technology"
       },
       {
-        "title": "Frameo",
-        "developer": "Frameo A/S",
-        "url": "https://apps.apple.com/us/app/frameo/id1179744119",
-        "tag": "technology"
-      },
-      {
         "title": "CapCut: Video & Photo Editor",
         "developer": "Bytedance Pte. Ltd",
         "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
         "tag": "technology"
       },
       {
-        "title": "HBO Max: Stream Movies & TV",
-        "developer": "WarnerMedia Global Digital Services, LLC",
-        "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815",
-        "tag": "entertainment"
+        "title": "Frameo",
+        "developer": "Frameo A/S",
+        "url": "https://apps.apple.com/us/app/frameo/id1179744119",
+        "tag": "technology"
       },
       {
         "title": "Playout: Get Rewarded",
@@ -1245,15 +1239,15 @@
         "tag": "sports"
       },
       {
+        "title": "HBO Max: Stream Movies & TV",
+        "developer": "WarnerMedia Global Digital Services, LLC",
+        "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815",
+        "tag": "entertainment"
+      },
+      {
         "title": "VIZIO Remote (Official)",
         "developer": "VIZIO",
         "url": "https://apps.apple.com/us/app/vizio-remote-official/id1054033219",
-        "tag": "technology"
-      },
-      {
-        "title": "Skylight App",
-        "developer": "Skylight Frame",
-        "url": "https://apps.apple.com/us/app/skylight-app/id1438779037",
         "tag": "technology"
       },
       {
@@ -1263,35 +1257,62 @@
         "tag": "markets"
       },
       {
-        "title": "Bambu Handy",
-        "developer": "上海轮廓科技有限公司",
-        "url": "https://apps.apple.com/us/app/bambu-handy/id1625671285",
+        "title": "Skylight App",
+        "developer": "Skylight Frame",
+        "url": "https://apps.apple.com/us/app/skylight-app/id1438779037",
         "tag": "technology"
       },
       {
-        "title": "DoorDash: Food, Grocery, More",
-        "developer": "DoorDash, Inc.",
-        "url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451",
+        "title": "NetShort - Popular Dramas & TV",
+        "developer": "NETSTORY PTE. LTD.",
+        "url": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169",
         "tag": "entertainment"
+      },
+      {
+        "title": "Google Gemini",
+        "developer": "Google",
+        "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
+        "tag": "ai"
       }
     ]
   },
   "aiNews": {
-    "fetchedAt": "2026-12-28T10:06:54.502Z",
+    "fetchedAt": "2026-12-28T12:30:33.821Z",
     "items": [
       {
-        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+        "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+        "tag": "technology",
+        "newTopic": false
+      },
+      {
+        "title": "How to master AI's five parallel universes",
+        "source": "Axios",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WcVpQRG1pVXhZQlJRaEFSQjZqb2xFV3J2WUs4MnhiSlNraG9WYU5IdURLek15VlFlSTNpX2xpemZyUlBsMXo4alZpWWVlZGttbjl3Z0h0Wk9UWnNETEt1RXY0blFSSHlGTTFJalZSSQ?oc=5",
+        "tag": "ai",
+        "newTopic": true
+      },
+      {
+        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
         "source": "NPR",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX005V1RxeVlYNlQyT25JNkNzWlkxYm1MS0VydG52M01xekl4dnRXaDc2Q1VxcUFsSWdzMFRXNVRIYnN3UmlnbXhyc084ZTBRMFBPczcxSzdUcWNXT0xCT3dPSFVLSVJ2OVpQWXBKTFdSUjB4NDY3QjBfd2M2QUQtNWgwbw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1BTZUNwdWZhNFA4OVgyQmpKVFEycHZ0Zkx4cXlkUllYOW5iQVpZSk5YcUNFV2V6UnpHVDAyTTJ1SlFjWXlpb3JOUGRMeTBnd0pvazNDaGdfeFcyT0lmSjNPMUxlS0hveWxoUEJfdndEalpBVGJHTUZYSUg3Qk9uUmtqQ3g1WVZ3bndjb0lyZUVBQUdhYm1CODdMV21oQUJWVjY5R3pHX05PRU15Ujktd2E2NA?oc=5",
         "tag": "crime",
         "newTopic": false
       },
       {
-        "title": "Trump will not sign China AI chip bill but will let it become law",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+        "title": "Trust the Human, Learn From AI?",
+        "source": "planadviser",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLSGpiS1M2ZnpONS1tU0d6YXJUbUNUMlJrNGxSWlFCRVhkdkZ6ZXZOYkp5V3BESGg2T0IwOUpDV2ZybEE3Ukl3aS1MRTR5aG5NaEc4NWU1LU1SY1RVdEtTYVVLejB5UHRieEE?oc=5",
         "tag": "ai",
-        "newTopic": false
+        "newTopic": true
+      },
+      {
+        "title": "Help! I’m In Love With an AI Song",
+        "source": "The Atlantic",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSy1ZclIxSU1oSTl0THl5MXlYbldOTHVjNGNBanMwaHJTc1ExbnhGNUFvWWlVRFEwdDVGYlh6dlNXemhwUFRfZFhIUnN2SmJGQlFTT3hvcG1lYWFLVTVBUFFWd3gwbDNSdUxlTy1CWk5HLXpzS2FjVnZyX19wWFBlWQ?oc=5",
+        "tag": "ai",
+        "newTopic": true
       },
       {
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -1301,6 +1322,27 @@
         "newTopic": false
       },
       {
+        "title": "Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks",
+        "source": "Bulletin of the Atomic Scientists",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjF2aFZfXzFLYlB6MGhiUzMySDAxNFBEblBCUVdBczFfTVZKU3Q0V2VXMXkyV1hGOTBWX0tFVWtCTXYzazVpdE1pOGV6OVd3QUhxVnZKdG1MQ09yZWNNb3pJV3RQV3ZiaVAzcVptZjM5ZU8ycFcwWTNaNmxpTGxvNmpQem9Pdk9EWS0wc1V2NkZnSWJLQmZkRnF1Ni1DQQ?oc=5",
+        "tag": "markets",
+        "newTopic": true
+      },
+      {
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "source": "The Hacker News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNWJobVpaMFF5bmJtSlVwelVMcVA4QkhqbjNTeDk0VmhsVHNQVWkxazJXTkczX2UzeG10eEVXMVBmaXp3clJwWVZ0TC10bFNLaFdobmU3cXZnRHRtbU9wNFZmS00wQTduaUNWV2NGdHpQRWplVnBFUHJyYVZPdw?oc=5",
+        "tag": "technology",
+        "newTopic": true
+      },
+      {
+        "title": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
+        "source": "Semafor",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHdYSmo5c21PeFYzdVRsSFZuc05lZU5FSWIwLS1ub1ZyQjQ1dHF4cmNZeVZlbE82dWdxZHJrMnFBaGZ2R0hjWmpiVWstTE5GOFdfNHNUU3lzTnp6THAxTGRFMkNRY1NWbjRlTmVXbjZoLWFOd2JaaTZ3VHJxRWo4UVhDQ3NuaTRKVDNmckU3Q2pIOXM4bUtZVldrMm1BM1FxbFhCMWswRHd4dw?oc=5",
+        "tag": "technology",
+        "newTopic": true
+      },
+      {
         "title": "Few people trust AI with their money. Finance apps are pushing it anyway",
         "source": "Fortune",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb09GSmlZOFZFSVh6Rk5ZUVdIQ29aZTV2N3prMU01YUZUbEVTdzhaOG84UGZYTmZDMEZRenB6ZDFrY2R0VGhHdVJDN2twdy1qMHhJZllOOFZ0WEt6YmZieE1nY1VqQm9SRzVIR2pTa0RaTnJISGRuNjJrMUNVc1FzWjFZMWttdw?oc=5",
@@ -1308,109 +1350,67 @@
         "newTopic": false
       },
       {
-        "title": "Trump says he won’t sign AI chips export control bill but it will become law without him",
-        "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+        "title": "Make it Happen: AI & Journalism",
+        "source": "Toledo Free Press",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtWm43S25GWjlsaTZLQmcwZ2hRdHJiQUdwRHl3Rm8yS20yMW5CM21TdGI4Q2dDOEE2UmQ0Q3BVUGd3ckZ6TEJTMlFNdU5QWmpjQ09xLVlGWnR1RWxOTWV0QnNvYnJCR2dp?oc=5",
         "tag": "ai",
-        "newTopic": false
+        "newTopic": true
       },
       {
-        "title": "Opinion: The Value of Real-World Research in the Age of AI",
-        "source": "Undark Magazine",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSMHNqd1FjZTlwUWU1cVd1TnBNbEpqbmVWSWhiX1ZBa1J1eUFsakVJSHNESHUxMG5rUVMzNmFOWm9nOVhvd3FTQ1I2VURFdHlFbnZMMUNmOXNrXzkzMExZV2s3MlhwQnBtUHNkNlJWay1MX2s1U2c?oc=5",
+        "title": "EDITORIAL: A new AI law, a new headache for Colorado",
+        "source": "Colorado Springs Gazette",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2t5bGgxaDk3S1g5TFhodjZCb2ZUMzY0TWgzQUI3QV9Bbm93a1l4eWVITE5Cc0VLRlRnNXNUUHFvUmljSWdUT0d4R1RJTTVmMlVJUUFZZGM0RWwxZ1M2NGFldlczRENEeUhLUGNhc1dPYVNEcVdOYmQyemtMQ3YxcjdaQUtPLVR4MUE?oc=5",
         "tag": "ai",
-        "newTopic": false
+        "newTopic": true
       },
       {
-        "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
+        "title": "Legal AI in 2026: Can the Work Withstand Scrutiny?",
+        "source": "Law.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORW1GMDYyNFp6MnBrZXJlMTh0WDRPLUY2Zm1vYUxfWThkUzI0MDJQUUxQYUhaQ3U5YWs3d29nN1N2QWhFakNvb3ZHRGIzMTdIcWpUR1hUM3kxdk9FT0I1NjAzX3h1X0swWUkxRlJ1d0Q1cXFINms0NS1BcXJLUjhDbnNiTVZKcnhUTW9DZE1TcjFhYy1VMXVsV1prNE5sanM?oc=5",
         "tag": "ai",
-        "newTopic": false
+        "newTopic": true
       },
       {
-        "title": "Opinion: What moment defined my year? My writing being mangled into a podcast blurring AI and journalism",
-        "source": "Kansas Reflector",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMzU5NEZHYlBWVFlBMHJKc1BDdi1YdDFscnlkRWdKOFFkdlEyWDlybVRaU2ozNlBfblljc0xBcVFXNnZPVDNydUQ0bTRxN3lfeW43NlJGLWRJRk1HOURfTC04YXp4MG9KRUUtbmdTT2Q4b3F1d3ZBOXNQNlcxM21JaVFpckpSTGV3RVVLN2hZODFGYXVESHNiY3NlWGRjd2lFNEJNQkFTN1BsN1pNSVhRczhqVnZ3UkVBN2FWX0dxZGFXMVlCX3VLRzJoYVlrdU0?oc=5",
+        "title": "When AI Remembers Too Much, It’s Time to Assess Privacy Risks",
+        "source": "Bloomberg Law News",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWUY1STBoNUhYT1lnOFVENkdtQmZjSEFzWUM3VGIxVERmTGd6Zldxa2I5LTl2VDlwRFhBSzRRTlRHMU9IdlBidTljNEhrbEFSUHI5Q09zX0lxSHBiWnh2bUZGdlRTN1ZTdFpZSU5jTk92czZfdXVDSzFTbFVha0pzdTZoUHhXUTZ5QmdrOXBOYWlOdktzeUhyb0VyckJ3ODNPMTNpclN0a2xpb29feUdxRGR6TUhnVEtjNVNMOWd2UGd5V01rcTJv?oc=5",
         "tag": "ai",
-        "newTopic": false
+        "newTopic": true
       },
       {
-        "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5",
+        "title": "Opinion | Your chatbot can’t love you back",
+        "source": "The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2s5QllXTU5HMzFWY0x2b3N5TnZPc0RzbERDSFBHNHcwUzhKYk5LZFNjNU9fZnQ3OEs2cXlHR2NRN2xQTFk5dlpvd2xQaUlhZHl3ZW5SdHY5NE1PV3ozdW1vMFpMR000NHRlc0RUNFZpeUlfelZxYmxlTTRqLWlXdkVLdUdiVGx4ZWYySno0eXBlUEE?oc=5",
         "tag": "ai",
-        "newTopic": false
+        "newTopic": true
       },
       {
-        "title": "UAE Leads Middle East Push to Develop AI in Africa",
-        "source": "Global Finance Magazine",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMnliVFFIb2tEYmF4Q3ZHTmRXeDFUcDBhaXpfX3FPYlpLQUowbDVIdjQtQTJoalFFZUF1ZUNrUTRvc1dwS2RudXA2MlZFSEJJQ0hNOG8zSWpidTZBVHc5cU44c0hIREh6d2cwajNpNUJhZ1BnQkdpZGt1U0ZuZw?oc=5",
-        "tag": "world",
-        "newTopic": false
-      },
-      {
-        "title": "Disciplines for the Age of AI and Safety | Newswise",
-        "source": "Newswise",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSTFKZGdyS2hOZm9WWmhhV2t4UnZ5cWVucVBSTjhXY3NpdVBOS0pYWWtfR1p0eEhobTNnV1pJNVVHalNLNEZhQkk3d2FKajVGdFhlUldWemxkUnhWcV9OaEhZQ2dTT1MwaTlOMlpKQzJBSU96V3paM0VyZDc1R3PSAX9BVV95cUxQLUkxSmRncktoTmZvVlpoYVdreFJ2eXFlbnFQUk44V2NzaXVQTktKWFlrX0dadHhIaG0zZ1daSTVVR2pTSzRGYUJJN3dhSmo1RnRYZVJXVnpsZFJ4VnFfTmhIWUNnU09TMGk5TjJaSkMyQUlPeld6WjNFcmQ3NUdz?oc=5",
+        "title": "The hidden environmental cost of AI data centers",
+        "source": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
         "tag": "ai",
-        "newTopic": false
+        "newTopic": true
       },
       {
-        "title": "Let the Great Machine Spin",
-        "source": "Keen On America",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83VTdGdVQweDhUZnpkVlg1dmNmQ1NJYmhnZlpNWXVlcW5RWTlfUldrSlNpajRNWkpNYThOWjNzN1lHdHhrdUp0SHRKZV8yd1VBV0UyWUo4bFhMWGtuNERyY3RsZnVKcFU?oc=5",
-        "tag": "ai",
-        "newTopic": false
-      },
-      {
-        "title": "Is your AI a theological flatterer?",
-        "source": "Baptist News Global",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LZGJJOU9rbk9pMVFxLU8zSGZVWVJtTGlJVTluOWVJTG5iR2hYcGktRldIczZLYkNPUlF2bUUwZ3hhUjIybmo0VThzN2E1Q3NUb0c4eURFVWF4NnR2MHZFcEFjUWZIdE9ZYzdyZ1FhcFA2RnNaa0E?oc=5",
-        "tag": "ai",
-        "newTopic": false
-      },
-      {
-        "title": "If AI speeds up coding, why don’t companies see real benefits?",
-        "source": "CIO",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEdVR2s2Um94aEtoWU9XVnpndGZpaDlLUVF5eGJqNUp5N1pPNk5JUnlXZ3RWUk1zeU1iSmdnN3ByV0d6UkI5UXNuV2MyYWZPeUxSeDZFSXdxZkkyYU5SQW5CcERNSVYzSjRxU0Y1WTMzMDlIaERQWVlGQ3JLNXBLVXhpLW1zaERsUVd6REd3SzM5dC1yX2VSQ05HS19MY0t1VVE?oc=5",
-        "tag": "ai",
-        "newTopic": false
-      },
-      {
-        "title": "AI on Farms",
-        "source": "AG INFORMATION NETWORK OF THE WEST",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcm11ZWdZZzRzLXNtZnc0eS15blVvaE9RUzNRVy1fXy00cV9Qc1dySlctdWtETXpjT1BMVF9nc3l5c2Z5M0hiOWdBOWM2V1VqX0tSWnNKRHZMWUxtbVNCcXIzVHhiSG1Hek5KdGZUSVRVd3VXTV9QWnZfekJiMG9UN0xyRWJTajE4X253?oc=5",
-        "tag": "ai",
-        "newTopic": false
-      },
-      {
-        "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-        "source": "The Register",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkxvXzZzSU8zQkIwTjlTWjE0NGl6U0ZId3hVQ2hIZXdqalhSVm5DQk1UMHB4WHJjYUJ1SUZVMGZXcExpd2ZqckFjeU40VFZuQjB3V1AxVXFIQmlyTHRURWxnb0ExUFdQVXdUYjRqSUloMVlOVWR2aEJCeXBUSlJLYWc2c2JETmhIem1nUGVjZm9obnNXakF0bkxfeEJNcm00T2pWSlhsdDlXczhnTzd3NDlyb0NGVmFHX2pMUk1HMTc?oc=5",
-        "tag": "ai",
-        "newTopic": false
-      },
-      {
-        "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+        "title": "Trump will not sign China AI chip bill but will let it become law",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-        "tag": "technology",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+        "tag": "ai",
         "newTopic": false
       },
       {
-        "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
+        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+        "source": "NPR",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX005V1RxeVlYNlQyT25JNkNzWlkxYm1MS0VydG52M01xekl4dnRXaDc2Q1VxcUFsSWdzMFRXNVRIYnN3UmlnbXhyc084ZTBRMFBPczcxSzdUcWNXT0xCT3dPSFVLSVJ2OVpQWXBKTFdSUjB4NDY3QjBfd2M2QUQtNWgwbw?oc=5",
         "tag": "crime",
         "newTopic": false
       },
       {
-        "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
-        "tag": "technology",
-        "newTopic": false
+        "title": "Gen Z, AI and tarot: A bid for connection in a world of chatbots",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGFob0p6UW1YeVA4QWJja09TSl9ma3pWcENzZllJdktfaHFLWi1tbzdKdWRZeEtsVDFoRmZKYkdSRGkxSHRpRWJqWmZWQTkxcmc4ZDQ4dzdGMTA?oc=5",
+        "tag": "ai",
+        "newTopic": true
       },
       {
         "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
@@ -1422,31 +1422,31 @@
     ]
   },
   "aiHackerNews": {
-    "fetchedAt": "2026-12-28T10:06:54.793Z",
+    "fetchedAt": "2026-12-28T12:30:45.878Z",
     "items": [
-      {
-        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "points": 406,
-        "comments": 316,
-        "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
-        "tag": "ai",
-        "newTopic": false
-      },
       {
         "title": "I'm Exhausted",
         "url": "https://news.ycombinator.com/item?id=51083345",
-        "points": 355,
-        "comments": 146,
+        "points": 892,
+        "comments": 359,
         "discussionUrl": "https://news.ycombinator.com/item?id=51083345",
         "tag": "entertainment",
         "newTopic": false
       },
       {
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "points": 413,
+        "comments": 323,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
+        "tag": "ai",
+        "newTopic": false
+      },
+      {
         "title": "AI debt insurance cost surges to record level",
         "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "points": 221,
-        "comments": 156,
+        "points": 226,
+        "comments": 157,
         "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
         "tag": "markets",
         "newTopic": false
@@ -1454,7 +1454,7 @@
       {
         "title": "Anthropic engineer argues Claude should have conditional lethal authority",
         "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-        "points": 151,
+        "points": 152,
         "comments": 4,
         "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
         "tag": "ai",
@@ -1463,8 +1463,8 @@
       {
         "title": "AI in 2050: Three obsessions and a utopia",
         "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-        "points": 135,
-        "comments": 81,
+        "points": 149,
+        "comments": 92,
         "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
         "tag": "ai",
         "newTopic": false
@@ -1481,8 +1481,8 @@
       {
         "title": "US AI Compute to More Than Quintuple by 2028",
         "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-        "points": 72,
-        "comments": 80,
+        "points": 73,
+        "comments": 82,
         "discussionUrl": "https://news.ycombinator.com/item?id=51078365",
         "tag": "ai",
         "newTopic": false
@@ -1517,8 +1517,8 @@
       {
         "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
         "url": "https://news.ycombinator.com/item?id=51076993",
-        "points": 29,
-        "comments": 24,
+        "points": 30,
+        "comments": 25,
         "discussionUrl": "https://news.ycombinator.com/item?id=51076993",
         "tag": "ai",
         "newTopic": false
@@ -1535,12 +1535,12 @@
     ]
   },
   "huggingFaceModels": {
-    "fetchedAt": "2026-12-28T10:06:54.878Z",
+    "fetchedAt": "2026-12-28T12:30:45.928Z",
     "items": [
       {
         "title": "zai-org/GLM-5.4",
         "task": "text-generation",
-        "likes": 1121,
+        "likes": 1129,
         "downloads": 14124,
         "url": "https://huggingface.co/zai-org/GLM-5.4",
         "tag": "ai"
@@ -1548,31 +1548,31 @@
       {
         "title": "meta-models/Muse-Glimmer-1.5-30B",
         "task": "image-text-to-text",
-        "likes": 2222,
+        "likes": 2234,
         "downloads": 83905,
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "tag": "ai"
       },
       {
-        "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "task": "image-text-to-text",
-        "likes": 2992,
-        "downloads": 52407,
-        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "tag": "ai"
-      },
-      {
         "title": "TelegramMessenger/TinyASR",
         "task": "automatic-speech-recognition",
-        "likes": 793,
+        "likes": 858,
         "downloads": 0,
         "url": "https://huggingface.co/TelegramMessenger/TinyASR",
         "tag": "ai"
       },
       {
+        "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "task": "image-text-to-text",
+        "likes": 3007,
+        "downloads": 52407,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tag": "ai"
+      },
+      {
         "title": "Qwen/Qwen4-35B-A3B",
         "task": "image-text-to-text",
-        "likes": 12033,
+        "likes": 12043,
         "downloads": 567520,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tag": "ai"
@@ -1580,7 +1580,7 @@
       {
         "title": "FermionResearch/Neutrino-2",
         "task": "text-generation",
-        "likes": 654,
+        "likes": 661,
         "downloads": 12050,
         "url": "https://huggingface.co/FermionResearch/Neutrino-2",
         "tag": "ai"
@@ -1588,31 +1588,31 @@
       {
         "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "task": "image-text-to-text",
-        "likes": 5358,
+        "likes": 5368,
         "downloads": 235891,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "tag": "ai"
       },
       {
-        "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-        "task": "text-generation",
-        "likes": 1241,
-        "downloads": 22136,
-        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-        "tag": "ai"
-      },
-      {
         "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
         "task": "image-text-to-text",
-        "likes": 607,
+        "likes": 608,
         "downloads": 1166392,
         "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
         "tag": "ai"
       },
       {
+        "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "task": "text-generation",
+        "likes": 1247,
+        "downloads": 22136,
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "tag": "ai"
+      },
+      {
         "title": "tencent/Hy4.1-flash",
         "task": "image-text-to-text",
-        "likes": 488,
+        "likes": 489,
         "downloads": 6320,
         "url": "https://huggingface.co/tencent/Hy4.1-flash",
         "tag": "ai"
@@ -1620,7 +1620,7 @@
       {
         "title": "inclusionAI/Ling-3.3-flash",
         "task": "image-text-to-text",
-        "likes": 469,
+        "likes": 470,
         "downloads": 2934,
         "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
         "tag": "ai"
@@ -1628,15 +1628,15 @@
       {
         "title": "Lightricks/LTX-2.5",
         "task": "image-to-video",
-        "likes": 17658,
-        "downloads": 3776294,
+        "likes": 17679,
+        "downloads": 3805272,
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
         "tag": "ai"
       },
       {
         "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
         "task": "text-generation",
-        "likes": 482,
+        "likes": 484,
         "downloads": 122439,
         "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
         "tag": "ai"
@@ -1644,7 +1644,7 @@
       {
         "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
         "task": "image-text-to-text",
-        "likes": 1097,
+        "likes": 1098,
         "downloads": 3765139,
         "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
         "tag": "ai"
@@ -1652,7 +1652,7 @@
       {
         "title": "neuphonic/neutts-mini-1",
         "task": "text-to-speech",
-        "likes": 478,
+        "likes": 487,
         "downloads": 9539,
         "url": "https://huggingface.co/neuphonic/neutts-mini-1",
         "tag": "ai"
@@ -1668,7 +1668,7 @@
       {
         "title": "LoyalAI/loyal-6gb",
         "task": "text-generation",
-        "likes": 1149,
+        "likes": 1151,
         "downloads": 535811,
         "url": "https://huggingface.co/LoyalAI/loyal-6gb",
         "tag": "ai"
@@ -1676,31 +1676,31 @@
       {
         "title": "apple/FLiTo",
         "task": "image-to-3d",
-        "likes": 1119,
+        "likes": 1123,
         "downloads": 102513,
         "url": "https://huggingface.co/apple/FLiTo",
         "tag": "ai"
       },
       {
-        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "title": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
         "task": "image-text-to-text",
-        "likes": 4970,
-        "downloads": 46486217,
-        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "likes": 316,
+        "downloads": 528057,
+        "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
         "tag": "ai"
       },
       {
-        "title": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
         "task": "image-text-to-text",
-        "likes": 313,
-        "downloads": 528057,
-        "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+        "likes": 4971,
+        "downloads": 46486217,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tag": "ai"
       }
     ]
   },
   "huggingFacePapers": {
-    "fetchedAt": "2026-12-28T10:06:55.009Z",
+    "fetchedAt": "2026-12-28T12:30:45.979Z",
     "items": [
       {
         "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
@@ -1711,21 +1711,21 @@
       },
       {
         "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-        "upvotes": 189,
-        "comments": 7,
+        "upvotes": 190,
+        "comments": 10,
         "url": "https://huggingface.co/papers/2612.41450",
         "tag": "ai"
       },
       {
         "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-        "upvotes": 64,
+        "upvotes": 73,
         "comments": 2,
         "url": "https://huggingface.co/papers/2612.41456",
         "tag": "ai"
       },
       {
         "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-        "upvotes": 49,
+        "upvotes": 50,
         "comments": 1,
         "url": "https://huggingface.co/papers/2612.34357",
         "tag": "ai"
@@ -1753,7 +1753,7 @@
       },
       {
         "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-        "upvotes": 22,
+        "upvotes": 27,
         "comments": 1,
         "url": "https://huggingface.co/papers/2612.37610",
         "tag": "ai"
@@ -1788,9 +1788,23 @@
       },
       {
         "title": "Nesterov Policy Optimization",
-        "upvotes": 14,
+        "upvotes": 15,
         "comments": 2,
         "url": "https://huggingface.co/papers/2612.41057",
+        "tag": "ai"
+      },
+      {
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "upvotes": 13,
+        "comments": 2,
+        "url": "https://huggingface.co/papers/2612.41334",
+        "tag": "ai"
+      },
+      {
+        "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+        "upvotes": 13,
+        "comments": 2,
+        "url": "https://huggingface.co/papers/2612.39241",
         "tag": "ai"
       },
       {
@@ -1803,7 +1817,7 @@
       {
         "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
         "upvotes": 13,
-        "comments": 8,
+        "comments": 9,
         "url": "https://huggingface.co/papers/2612.40097",
         "tag": "ai"
       },
@@ -1815,17 +1829,10 @@
         "tag": "ai"
       },
       {
-        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
         "upvotes": 11,
         "comments": 1,
-        "url": "https://huggingface.co/papers/2612.41334",
-        "tag": "ai"
-      },
-      {
-        "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-        "upvotes": 11,
-        "comments": 1,
-        "url": "https://huggingface.co/papers/2612.39241",
+        "url": "https://huggingface.co/papers/2612.27098",
         "tag": "ai"
       },
       {
@@ -1833,13 +1840,6 @@
         "upvotes": 11,
         "comments": 2,
         "url": "https://huggingface.co/papers/2612.32047",
-        "tag": "ai"
-      },
-      {
-        "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-        "upvotes": 10,
-        "comments": 2,
-        "url": "https://huggingface.co/papers/2612.38130",
         "tag": "ai"
       }
     ]
@@ -1876,6 +1876,23 @@
           "微博",
           "politico",
           "ozempic"
+        ]
+      }
+    },
+    {
+      "time": "2026-12-28T12:30:19.367Z",
+      "titles": {
+        "googleTrends:US": [
+          "texas lottery",
+          "cbs news",
+          "ncis",
+          "brad keselowski cup series charters",
+          "ohio state buckeyes football",
+          "weather richmond va",
+          "south africa vs england",
+          "weather boston",
+          "local news",
+          "michael morales"
         ]
       }
     }
@@ -1939,7 +1956,7 @@
     {
       "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
       "text": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Six people injured in targeted shooting at California Sikh temple, authorities say",
@@ -1959,12 +1976,12 @@
     {
       "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
       "text": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "State of emergency to take effect in New Jersey ahead of Monday nor'easter",
       "text": "State of emergency to take effect in New Jersey ahead of Monday nor'easter",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
@@ -1979,12 +1996,12 @@
     {
       "title": "Trump seeks to ban remittances from US to Somalia",
       "text": "Trump seeks to ban remittances from US to Somalia",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
       "text": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
@@ -1994,12 +2011,12 @@
     {
       "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
       "text": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
       "text": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
@@ -2024,7 +2041,7 @@
     {
       "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
       "text": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "I tested dozens of smartwatches in 2026 — these are the 3 I recommend the most for every budget",
@@ -2039,17 +2056,17 @@
     {
       "title": "Serbia’s student-backed Saicic declares victory in presidential election",
       "text": "Serbia’s student-backed Saicic declares victory in presidential election",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
       "text": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Japan executes 2 death row inmates including 2016 care home killer",
       "text": "Japan executes 2 death row inmates including 2016 care home killer",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
@@ -2059,22 +2076,22 @@
     {
       "title": "Third Christmas stampede in Nigeria kills 12",
       "text": "Third Christmas stampede in Nigeria kills 12",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "2026 in environment and climate",
       "text": "2026 in environment and climate",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Multiple people injured in traffic accident in Hangzhou, China, police say",
       "text": "Multiple people injured in traffic accident in Hangzhou, China, police say",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
       "text": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
@@ -2084,17 +2101,17 @@
     {
       "title": "Serbian Military Shoots Down Unidentified Drone Near Prva Iskra Plant",
       "text": "Serbian Military Shoots Down Unidentified Drone Near Prva Iskra Plant",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
       "text": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
       "text": "Snowfall brings life to a halt in Indian-controlled Kashmir",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
@@ -2104,127 +2121,127 @@
     {
       "title": "Top news headlines of 2026 month-by-month",
       "text": "Top news headlines of 2026 month-by-month",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": ".xxx",
       "text": ".xxx",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Wikipedia:Featured pictures",
       "text": "Wikipedia:Featured pictures",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "King (2026 film)",
       "text": "King (2026 film)",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Avengers: Doomsday",
       "text": "Avengers: Doomsday",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Harry Potter (TV series)",
       "text": "Harry Potter (TV series)",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Werwulf",
       "text": "Werwulf",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Clint Eastwood",
       "text": "Clint Eastwood",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
       "text": "The Further Mis-Adventures of Cliff Booth",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Dune: Part Three",
       "text": "Dune: Part Three",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Aakasamlo Oka Tara",
       "text": "Aakasamlo Oka Tara",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Irandu Vaanam",
       "text": "Irandu Vaanam",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Deaths in 2026",
       "text": "Deaths in 2026",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Bel Powley",
       "text": "Bel Powley",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "XXX: State of the Union",
       "text": "XXX: State of the Union",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Dominic McLaughlin",
       "text": "Dominic McLaughlin",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Beau Greaves",
       "text": "Beau Greaves",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "XXX: Return of Xander Cage",
       "text": "XXX: Return of Xander Cage",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Arabella Stanton",
       "text": "Arabella Stanton",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Jumanji: Open World",
       "text": "Jumanji: Open World",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Ah Meng",
       "text": "Ah Meng",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Pulling up the ladder, locking down the future",
       "text": "Pulling up the ladder, locking down the future",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "text": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "New Collision Attacks on SHA-512",
       "text": "New Collision Attacks on SHA-512",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "text": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
@@ -2234,17 +2251,17 @@
     {
       "title": "M4 Max on Linux: up to 2.8× the battery life",
       "text": "M4 Max on Linux: up to 2.8× the battery life",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "text": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Writing Leads to Thinking",
       "text": "Writing Leads to Thinking",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
@@ -2254,17 +2271,17 @@
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "text": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "I'm Exhausted",
       "text": "I'm Exhausted",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "text": "Model_Citizens: 40th Chaos Communication Congress",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "I built a camera lens that works like the human eye [video]",
@@ -2274,7 +2291,7 @@
     {
       "title": "Everything I know about arithmetic tensor geometry",
       "text": "Everything I know about arithmetic tensor geometry",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Why people don't use RSS readers",
@@ -2284,37 +2301,37 @@
     {
       "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
       "text": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "AI in 2050: Three obsessions and a utopia",
       "text": "AI in 2050: Three obsessions and a utopia",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Ask HN: What are you building in your Christmas holidays?",
       "text": "Ask HN: What are you building in your Christmas holidays?",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
       "text": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "text": "University of Arizona Systems Down After Cybersecurity Incident",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Calls to impeach Trump",
       "text": "Calls to impeach Trump. Users urge Democrats in Congress to remove President Donald Trump from office over alleged abuses.",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Films you'll never watch again",
       "text": "Films you'll never watch again. Users name movies like Irreversible, Grease and American History X that they refuse to rewatch.",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Trump posts Cuban drone photos",
@@ -2324,17 +2341,17 @@
     {
       "title": "Justice Department withholds Epstein files",
       "text": "Justice Department withholds Epstein files. Todd Blanche rejected Robert Garcia's Oversight Committee request for unredacted records.",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Word search omens for the year",
       "text": "Word search omens for the year. Users share the first three words they spot in a letter grid as predictions for the coming year.",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "First video game you remember",
       "text": "First video game you remember. Users repost a prompt sharing their earliest gaming memories, like Ecco the Dolphin and Pokémon.",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Year-end 2026 roundups",
@@ -2344,7 +2361,7 @@
     {
       "title": "Boxing Day activities",
       "text": "Boxing Day activities. Users share how they spend the day after Christmas, from winter walks to films and knitting.",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Shooting reported at California Sikh temple",
@@ -2354,27 +2371,27 @@
     {
       "title": "HBO Harry Potter boycott calls",
       "text": "HBO Harry Potter boycott calls. Critics urge viewers to skip the new series, citing J.K. Rowling's funding of anti-trans causes.",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
       "text": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Trump will not sign China AI chip bill but will let it become law",
       "text": "Trump will not sign China AI chip bill but will let it become law",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "text": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Few people trust AI with their money. Finance apps are pushing it anyway",
       "text": "Few people trust AI with their money. Finance apps are pushing it anyway",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Trump says he won’t sign AI chips export control bill but it will become law without him",
@@ -2439,7 +2456,7 @@
     {
       "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
       "text": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
@@ -2449,102 +2466,316 @@
     {
       "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
       "text": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
       "text": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "AI debt insurance cost surges to record level",
       "text": "AI debt insurance cost surges to record level",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "text": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Things AI won't do in 2027",
       "text": "Things AI won't do in 2027",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "US AI Compute to More Than Quintuple by 2028",
       "text": "US AI Compute to More Than Quintuple by 2028",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Ask HN: What software is made by humans?",
       "text": "Ask HN: What software is made by humans?",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
       "text": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "You Had No Taste Before AI",
       "text": "You Had No Taste Before AI",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
       "text": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     },
     {
       "title": "My framework for AI-free game dev",
       "text": "My framework for AI-free game dev",
-      "lastSeen": "2026-12-28T10:07:06.147Z"
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "texas lottery",
+      "text": "texas lottery. Big Texas Lottery change goes into effect on Jan. 1, 2027",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "cbs news",
+      "text": "cbs news. \"Face the Nation with Margaret Brennan\" guests for Dec. 27, 2026",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "ncis",
+      "text": "ncis. ‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "brad keselowski cup series charters",
+      "text": "brad keselowski cup series charters. Brad Keselowski drops NASCAR charter bombshell that raises questions about his own future",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "ohio state buckeyes football",
+      "text": "ohio state buckeyes football. Mark Ingram says Ohio State is ‘putting together’ a historic offer for Jeremiah Smith to return: Buckeye Breakast",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "weather richmond va",
+      "text": "weather richmond va. A Flood Watch is in effect through 1 PM as storm totals could reach 4 to 5 inches in some areas",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "south africa vs england",
+      "text": "south africa vs england. South Africa vs England LIVE: Second Test, day three, Centurion - cricket score & updates",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "weather boston",
+      "text": "weather boston. New England braces for nor’easter to bring more rain, damaging winds just days after another powerful storm",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "local news",
+      "text": "local news. Redwood City flooding causes closure on Fifth Avenue",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "michael morales",
+      "text": "michael morales. Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "European politicians slam Trump's attack on Cuba as 'state terrorism'",
+      "text": "European politicians slam Trump's attack on Cuba as 'state terrorism'",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained",
+      "text": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
+      "text": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Trump calls Taiwan part of China in social media post",
+      "text": "Trump calls Taiwan part of China in social media post",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+      "text": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+      "text": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+      "text": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Major shake-up in Elizabeth Holmes’ fight to get out of prison",
+      "text": "Major shake-up in Elizabeth Holmes’ fight to get out of prison",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Stocks falter on chip worries; yen hits five-month low",
+      "text": "Stocks falter on chip worries; yen hits five-month low",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "The quantum threat is approaching: WhatsApp upgrades your message security",
+      "text": "The quantum threat is approaching: WhatsApp upgrades your message security",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+      "text": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+      "text": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "At least 21 dead in stampede ahead of French rapper's concert, authorities say",
+      "text": "At least 21 dead in stampede ahead of French rapper's concert, authorities say",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Germany: One dead, several missing after apartment building partially collapses in Leverkusen",
+      "text": "Germany: One dead, several missing after apartment building partially collapses in Leverkusen",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+      "text": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy",
+      "text": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "U.S. Has Launched Military Strike on Cuba",
+      "text": "U.S. Has Launched Military Strike on Cuba",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "I Give Up on Games",
+      "text": "I Give Up on Games",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "FM Radio Cartridge for Game Boy",
+      "text": "FM Radio Cartridge for Game Boy",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "My Little Software Factory",
+      "text": "My Little Software Factory",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Rubio's blueprint for US imperialism",
+      "text": "Rubio's blueprint for US imperialism. Secretary of State Marco Rubio draws on histories of conquest to push an expansionist foreign policy.",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Europeans urging Americans to stop Trump",
+      "text": "Europeans urging Americans to stop Trump. A viral post asks why European governments won't sanction the US instead of lecturing American protesters.",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Possible bomb cyclone threatens East Coast",
+      "text": "Possible bomb cyclone threatens East Coast. A second post-Christmas storm could bring heavy rain, flooding and strong gusts to the DC area.",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "How to master AI's five parallel universes",
+      "text": "How to master AI's five parallel universes",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "text": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Trust the Human, Learn From AI?",
+      "text": "Trust the Human, Learn From AI?",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Help! I’m In Love With an AI Song",
+      "text": "Help! I’m In Love With an AI Song",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks",
+      "text": "Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "text": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
+      "text": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Make it Happen: AI & Journalism",
+      "text": "Make it Happen: AI & Journalism",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "EDITORIAL: A new AI law, a new headache for Colorado",
+      "text": "EDITORIAL: A new AI law, a new headache for Colorado",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Legal AI in 2026: Can the Work Withstand Scrutiny?",
+      "text": "Legal AI in 2026: Can the Work Withstand Scrutiny?",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "When AI Remembers Too Much, It’s Time to Assess Privacy Risks",
+      "text": "When AI Remembers Too Much, It’s Time to Assess Privacy Risks",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Opinion | Your chatbot can’t love you back",
+      "text": "Opinion | Your chatbot can’t love you back",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "The hidden environmental cost of AI data centers",
+      "text": "The hidden environmental cost of AI data centers",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
+    },
+    {
+      "title": "Gen Z, AI and tarot: A bid for connection in a world of chatbots",
+      "text": "Gen Z, AI and tarot: A bid for connection in a world of chatbots",
+      "lastSeen": "2026-12-28T12:30:52.575Z"
     }
   ],
   "analysis": {
-    "analyzedAt": "2026-12-28T10:07:06.147Z",
+    "analyzedAt": "2026-12-28T12:30:52.575Z",
     "model": "Xenova/all-MiniLM-L6-v2",
     "stories": [
       {
-        "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
+        "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
         "tag": "world",
         "newTopic": false,
         "families": [
-          "Google Trends",
-          "Google News"
-        ],
-        "items": [
-          {
-            "title": "iran war",
-            "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-            "source": "Google Trends US"
-          },
-          {
-            "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
-            "source": "Google News WORLD"
-          }
-        ]
-      },
-      {
-        "title": "Six people injured in targeted shooting at California Sikh temple, authorities say",
-        "tag": "crime",
-        "newTopic": false,
-        "families": [
           "Google News",
-          "Bluesky"
+          "Hacker News"
         ],
         "items": [
           {
-            "title": "Six people injured in targeted shooting at California Sikh temple, authorities say",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJU3haWUIzdkhwVDhGQjd6RFVuMENIWnBfMWl3MjY1N08wVkM0dHlETnhxS3ZNM1RTcHJTbFJFZ3ZfVzk0bTRHWS1sN2RxSkpyYlZrWDZEeFV3MWdvdnd2SGdLRmREVTJ3YWdEVnEzcTlSOTZHMHdzWQ?oc=5",
-            "source": "Google News US"
+            "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
+            "source": "Google News WORLD"
           },
           {
-            "title": "Shooting reported at California Sikh temple",
-            "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/64235a48657d",
-            "source": "Bluesky"
+            "title": "U.S. Has Launched Military Strike on Cuba",
+            "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+            "source": "Hacker News"
           }
         ]
       }
