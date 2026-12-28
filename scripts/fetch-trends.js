@@ -478,6 +478,8 @@ async function main() {
     huggingFacePapers: previous.huggingFacePapers ?? null,
     // Snapshots in an older format (without "titles") are dropped.
     history: Array.isArray(previous.history) ? previous.history.filter((entry) => entry.titles) : [],
+    // Written by analyze-trends.js (topics seen in recent runs); kept as it is here.
+    recentTopics: previous.recentTopics ?? [],
   };
 
   // Google Trends titles fetched in this run, for the history snapshot.

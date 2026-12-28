@@ -1,30 +1,31 @@
 // Runs after fetch-trends.js. Uses a small embedding model (on the CPU) to:
-// 1. tag every item with one of the topics defined in tags.json, and
+// 1. tag every item with one of the topics defined in tags.json,
 // 2. group items that are about the same story, so the page can show
-//    stories that appear in several different sources.
+//    stories that appear in several different sources, and
+// 3. mark items whose topic was not seen in any run in the last few hours.
 //
-// The results are written back into data/trends.json: a "tag" field on each
-// item and an "analysis" object with the story groups.
+// The results are written back into data/trends.json: "tag" and "newTopic" fields
+// on the items, an "analysis" object with the story groups, and "recentTopics",
+// the memory used for step 3.
 
 import { readFile, writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
-import { pipeline, env } from "@huggingface/transformers";
+import {
+  MODEL_NAME,
+  SAME_STORY_SIMILARITY,
+  loadEmbedder,
+  cosine,
+  normalize,
+  trainTagClassifier,
+  classify,
+} from "./text-model.js";
 
 const DATA_FILE = new URL("../data/trends.json", import.meta.url);
 const TAGS_FILE = new URL("../tags.json", import.meta.url);
+const TRAINING_FILE = new URL("../analysis/training-items.json", import.meta.url);
 
-// The smallest and fastest sentence-embedding model that gave good groups (3 layers, 384 dimensions).
-const MODEL_NAME = "Xenova/paraphrase-MiniLM-L3-v2";
-
-// A tag's score is the average similarity to its two closest examples. Below this
-// score for every tag, the item gets the fallback tag ("Other").
-const MIN_TAG_SCORE = 0.25;
-// Cosine similarity needed between an item and a group for the item to join the group.
-const MIN_GROUP_SIMILARITY = 0.6;
 const MAX_STORIES = 20;
-
-// Cache the downloaded model in the repository folder (ignored by git, cached in the workflow).
-env.cacheDir = fileURLToPath(new URL("../.model-cache/", import.meta.url));
+// An item is a "new topic" when nothing similar was seen in any run during this time.
+const RECENT_TOPIC_HOURS = 6;
 
 // ---------- Collecting items ----------
 
@@ -90,56 +91,6 @@ function describeLists(trends) {
   return lists.filter((list) => list.data && Array.isArray(list.data.items));
 }
 
-// ---------- Math ----------
-
-// The model returns normalized vectors, so the dot product is the cosine similarity.
-function cosine(a, b) {
-  let sum = 0;
-  for (let i = 0; i < a.length; i++) {
-    sum += a[i] * b[i];
-  }
-  return sum;
-}
-
-function normalize(vector) {
-  let length = 0;
-  for (const value of vector) {
-    length += value * value;
-  }
-  length = Math.sqrt(length) || 1;
-  return vector.map((value) => value / length);
-}
-
-async function embedAll(extractor, texts) {
-  const output = await extractor(texts, { pooling: "mean", normalize: true });
-  return output.tolist();
-}
-
-// ---------- Tagging ----------
-
-// Averaging the two closest examples is steadier than using only the closest one.
-function tagScore(vector, exampleVectors) {
-  const similarities = exampleVectors.map((exampleVector) => cosine(vector, exampleVector));
-  similarities.sort((a, b) => b - a);
-  if (similarities.length === 1) {
-    return similarities[0];
-  }
-  return (similarities[0] + similarities[1]) / 2;
-}
-
-function chooseTag(vector, tagVectors, fallbackId) {
-  let bestId = fallbackId;
-  let bestScore = MIN_TAG_SCORE;
-  for (const { id, vectors } of tagVectors) {
-    const score = tagScore(vector, vectors);
-    if (score > bestScore) {
-      bestScore = score;
-      bestId = id;
-    }
-  }
-  return bestId;
-}
-
 // ---------- Grouping ----------
 
 // Greedy grouping: each item joins the most similar existing group if it is
@@ -148,7 +99,7 @@ function groupItems(entries) {
   const groups = [];
   for (const entry of entries) {
     let bestGroup = null;
-    let bestSimilarity = MIN_GROUP_SIMILARITY;
+    let bestSimilarity = SAME_STORY_SIMILARITY;
     for (const group of groups) {
       const similarity = cosine(entry.vector, group.centroid);
       if (similarity >= bestSimilarity) {
@@ -188,6 +139,7 @@ function buildStories(groups) {
     stories.push({
       title: headline.item.title,
       tag: headline.item.tag,
+      newTopic: group.entries.every((entry) => entry.item.newTopic === true),
       families: families,
       items: group.entries.map((entry) => ({
         title: entry.item.title,
@@ -201,12 +153,62 @@ function buildStories(groups) {
   return stories.slice(0, MAX_STORIES);
 }
 
+// ---------- New topics ----------
+
+// recentTopics in data/trends.json: [{ title, text, lastSeen }] for every groupable item
+// seen in the last RECENT_TOPIC_HOURS. It comes from the file, so check its shape.
+function readRecentTopics(trends) {
+  if (!Array.isArray(trends.recentTopics)) {
+    return [];
+  }
+  return trends.recentTopics.filter(
+    (topic) =>
+      topic !== null &&
+      typeof topic.title === "string" &&
+      typeof topic.text === "string" &&
+      !Number.isNaN(Date.parse(topic.lastSeen))
+  );
+}
+
+// An item is new when no earlier item had the same title or a similar text.
+// Without earlier topics (the first run) there is nothing to compare with, so nothing is new.
+async function markNewTopics(embed, entries, previousTopics) {
+  const previousTitles = new Set(previousTopics.map((topic) => topic.title));
+  let previousVectors = [];
+  if (previousTopics.length > 0) {
+    previousVectors = await embed(previousTopics.map((topic) => topic.text));
+  }
+
+  for (const entry of entries) {
+    if (previousTopics.length === 0 || previousTitles.has(entry.item.title)) {
+      entry.item.newTopic = false;
+      continue;
+    }
+    const seenBefore = previousVectors.some((vector) => cosine(entry.vector, vector) >= SAME_STORY_SIMILARITY);
+    entry.item.newTopic = !seenBefore;
+  }
+}
+
+function updateRecentTopics(entries, previousTopics, now) {
+  const topicsByText = new Map();
+  for (const topic of previousTopics) {
+    topicsByText.set(topic.text, topic);
+  }
+  for (const entry of entries) {
+    topicsByText.set(entry.text, { title: entry.item.title, text: entry.text, lastSeen: now.toISOString() });
+  }
+
+  const oldestAllowed = now.getTime() - RECENT_TOPIC_HOURS * 60 * 60 * 1000;
+  return [...topicsByText.values()].filter((topic) => Date.parse(topic.lastSeen) >= oldestAllowed);
+}
+
 // ---------- Main ----------
 
 async function main() {
   const startTime = Date.now();
   const trends = JSON.parse(await readFile(DATA_FILE, "utf8"));
   const tagConfig = JSON.parse(await readFile(TAGS_FILE, "utf8"));
+  const trainingItems = JSON.parse(await readFile(TRAINING_FILE, "utf8"));
 
   const entries = [];
   for (const list of describeLists(trends)) {
@@ -226,41 +228,45 @@ async function main() {
     throw new Error("No items to analyze in data/trends.json");
   }
 
-  const extractor = await pipeline("feature-extraction", MODEL_NAME, { dtype: "q8" });
-  const loadedTime = Date.now();
+  const embed = await loadEmbedder();
+  const classifier = await trainTagClassifier(embed, tagConfig, trainingItems);
+  const trainedTime = Date.now();
 
-  const vectors = await embedAll(extractor, entries.map((entry) => entry.text));
+  const vectors = await embed(entries.map((entry) => entry.text));
   for (let i = 0; i < entries.length; i++) {
     entries[i].vector = vectors[i];
-  }
-
-  const tagVectors = [];
-  for (const tag of tagConfig.tags) {
-    tagVectors.push({ id: tag.id, vectors: await embedAll(extractor, tag.examples) });
   }
 
   for (const entry of entries) {
     if (entry.fixedTag) {
       entry.item.tag = entry.fixedTag;
     } else {
-      entry.item.tag = chooseTag(entry.vector, tagVectors, tagConfig.fallback.id);
+      entry.item.tag = classify(classifier, entry.vector);
     }
   }
 
-  const groups = groupItems(entries.filter((entry) => entry.groupable));
-  const stories = buildStories(groups);
+  // New topics and story groups only use the news-like lists (not GitHub, App Store and so on).
+  const groupableEntries = entries.filter((entry) => entry.groupable);
+  const previousTopics = readRecentTopics(trends);
+  await markNewTopics(embed, groupableEntries, previousTopics);
+  const newTopicCount = groupableEntries.filter((entry) => entry.item.newTopic).length;
 
+  const stories = buildStories(groupItems(groupableEntries));
+
+  const now = new Date();
   trends.analysis = {
-    analyzedAt: new Date().toISOString(),
+    analyzedAt: now.toISOString(),
     model: MODEL_NAME,
     stories: stories,
   };
+  trends.recentTopics = updateRecentTopics(groupableEntries, previousTopics, now);
   await writeFile(DATA_FILE, JSON.stringify(trends, null, 2) + "\n");
 
   const seconds = (milliseconds) => (milliseconds / 1000).toFixed(1);
   console.log(
-    `Tagged ${entries.length} items and found ${stories.length} stories in several sources ` +
-      `(model load ${seconds(loadedTime - startTime)} s, analysis ${seconds(Date.now() - loadedTime)} s).`
+    `Tagged ${entries.length} items, found ${stories.length} stories in several sources and ` +
+      `${newTopicCount} new topics (model load and training ${seconds(trainedTime - startTime)} s, ` +
+      `analysis ${seconds(Date.now() - trainedTime)} s).`
   );
 }
 

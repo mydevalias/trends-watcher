@@ -118,6 +118,13 @@ function renderRows(listId, rows) {
   for (const row of shownRows) {
     const listItem = document.createElement("li");
     listItem.append(createLinkOrText(row.title, row.url, "item-title"));
+    if (row.newTopic) {
+      const newBadge = document.createElement("span");
+      newBadge.className = "new-badge";
+      newBadge.textContent = "New";
+      newBadge.title = "Nothing similar was seen in the last 6 hours";
+      listItem.append(newBadge);
+    }
     const chip = createTagChip(row.tag);
     if (chip) {
       listItem.append(chip);
@@ -179,6 +186,7 @@ function renderList(listId, updatedId, data, staleAfterMs, toRow, extraText) {
   const rows = data.items.map((item) => {
     const row = toRow(item);
     row.tag = item.tag;
+    row.newTopic = item.newTopic === true;
     return row;
   });
   renderRows(listId, rows);
@@ -330,7 +338,7 @@ function renderStories() {
     for (const item of story.items) {
       details.push({ text: `${item.source}: ${item.title}`, url: item.url });
     }
-    return { title: story.title, tag: story.tag, details: details };
+    return { title: story.title, tag: story.tag, newTopic: story.newTopic === true, details: details };
   });
   renderRows("stories-list", rows);
 }
@@ -525,7 +533,13 @@ function findAiMentions() {
         continue;
       }
       seenTitles.add(key);
-      rows.push({ title: item.title, url: source.getUrl(item), tag: item.tag, details: [{ text: source.label }] });
+      rows.push({
+        title: item.title,
+        url: source.getUrl(item),
+        tag: item.tag,
+        newTopic: item.newTopic === true,
+        details: [{ text: source.label }],
+      });
     }
   }
   return rows;
@@ -593,6 +607,7 @@ function renderAi() {
       for (const item of data.items.slice(0, 5)) {
         const row = AI_SOURCES[key].rowFor(item);
         row.tag = item.tag;
+        row.newTopic = item.newTopic === true;
         row.details.push({ text: AI_SOURCES[key].label });
         rows.push(row);
       }

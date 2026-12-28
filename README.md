@@ -10,7 +10,7 @@ Sources (no API keys):
 | Section | Source |
 | --- | --- |
 | Google Trends | `trends.google.com/trending/rss?geo=US` (10 items per country) |
-| In multiple places | The same story found in 2 or more different sources (see "Tags and story groups") |
+| In multiple places | The same story found in 2 or more different sources (see "Tags, story groups and new topics") |
 | Google Trends, last 6 hours | Google Trends titles ranked by how many runs in the last 6 hours included them |
 | Google News | Top stories RSS for the US edition and the World section |
 | Wikipedia | Wikimedia top articles for en.wikipedia, yesterday (UTC) |
@@ -26,23 +26,45 @@ The titles from each run are kept for 6 hours in the `history` field of
 `data/trends.json`. If a source fails, its previous data is kept and the page shows its age.
 A list is marked "Outdated" after 6 hours (48 hours for Wikipedia).
 
-## Tags and story groups
+## Tags, story groups and new topics
 
 `scripts/analyze-trends.js` runs a small sentence-embedding model,
-`Xenova/paraphrase-MiniLM-L3-v2` (about 17 MB), on the CPU with
-transformers.js. It takes about a second for all items. It:
+`Xenova/all-MiniLM-L6-v2` (about 23 MB), on the CPU with transformers.js.
+The model and the classifier are in `scripts/text-model.js`. A run takes a few
+seconds. It:
 
-- **tags** every item with the closest topic from `tags.json`, or "Other" if
-  nothing is close enough. CoinGecko is always tagged Crypto, and the Hugging
-  Face lists are always tagged AI.
+- **tags** every item with a topic from `tags.json`, or "Other". A small
+  classifier is trained on every run from the `examples` in `tags.json` and the
+  hand-labeled items in `analysis/training-items.json`. CoinGecko is always
+  tagged Crypto, and the Hugging Face lists are always tagged AI.
 - **groups** items about the same story. Groups that span 2 or more sources
   (for example Google Trends, Google News and Bluesky) are shown in
   "In multiple places".
+- **marks new topics**: a news-like item (Google Trends, Google News,
+  Wikipedia, Hacker News, Bluesky) gets a "New" badge when nothing with the
+  same title or a similar text was seen in any run in the last 6 hours. These
+  recent topics are kept in the `recentTopics` field of `data/trends.json`.
+  Nothing is marked on the first run, because there is nothing to compare with.
 
 If the analysis fails, the fetched data is still committed without tags.
 
 Tags are approximate. Short items with little text, like a trending search
-"npr" or a GitHub repo name, often end up in "Other".
+"npr", a hashtag or an app name, are the most often wrong.
+
+### Measuring changes
+
+`analysis/` holds a hand-labeled test set, separate from the training items:
+`test-items.json` (items with every tag that is a fair answer) and
+`test-pairs.json` (pairs of texts that are, or are not, the same story).
+After changing the model, `tags.json` or the training items, run:
+
+```sh
+node scripts/evaluate-analysis.js            # scores
+node scripts/evaluate-analysis.js --details  # also lists every mistake
+```
+
+With the current model: 99/117 tags correct (84.6%); 35/39 same-story pairs
+found and 3/29 different stories wrongly joined.
 
 ### Adding a tag
 
@@ -59,8 +81,8 @@ Add an entry to `tags.json`:
 
 - `color` should be a light pastel color: tag text is always dark.
 - `examples` are short phrases describing the topic. More varied examples
-  give better tags. A tag's score is the average similarity to its two closest
-  examples.
+  give better tags. Labeled items in `analysis/training-items.json`
+  (`{"text": "...", "tag": "food"}`) help even more.
 - The page picks up new tags right away. Items get the new tag at the next
   workflow run.
 

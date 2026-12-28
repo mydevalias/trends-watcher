@@ -8,6 +8,7 @@
   --link: #0b57d0;
   --stale: #b3261e;
   --stale-background: #fce8e6;
+  --new: #0b57d0;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -20,6 +21,7 @@
     --link: #8ab4f8;
     --stale: #f2b8b5;
     --stale-background: #3b1d1b;
+    --new: #8ab4f8;
   }
 }
 
@@ -170,6 +172,15 @@ a.meta {
 
 .columns li {
   break-inside: avoid;
+}
+
+.new-badge {
+  margin-left: 6px;
+  color: var(--new);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 
 .tag-chip {
