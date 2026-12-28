@@ -4,9 +4,8 @@
 // Each list is fetched independently. If one fails, its previous data and
 // fetchedAt are kept. The script exits with an error only if every list fails.
 //
-// The file also keeps a short history (last 6 hours) of the titles in each
-// list, so the page can show what has been trending over several updates and
-// which items just appeared. Wikipedia is left out because it changes daily.
+// The file also keeps a short history (last 6 hours) of Google Trends titles,
+// so the page can show what has been trending over several updates.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { XMLParser } from "fast-xml-parser";
@@ -481,8 +480,8 @@ async function main() {
     history: Array.isArray(previous.history) ? previous.history.filter((entry) => entry.titles) : [],
   };
 
-  // Titles fetched in this run, for the history snapshot. Keys look like
-  // "googleTrends:US", "googleNews:WORLD" or "hackerNews". Failed lists are left out.
+  // Google Trends titles fetched in this run, for the history snapshot.
+  // Keys look like "googleTrends:US". Failed countries are left out.
   const snapshot = { time: new Date().toISOString(), titles: {} };
 
   for (const country of GOOGLE_TRENDS_COUNTRIES) {
@@ -502,7 +501,6 @@ async function main() {
     const items = await tryFetch(`Google News ${feedName}`, () => fetchGoogleNews(GOOGLE_NEWS_FEEDS[feedName], `Google News ${feedName}`));
     if (items) {
       result.googleNews[feedName] = list(items);
-      snapshot.titles[`googleNews:${feedName}`] = items.map((item) => item.title);
       successCount++;
     } else {
       failureCount++;
@@ -536,7 +534,6 @@ async function main() {
     const items = await tryFetch(sourceName, fetcher);
     if (items) {
       result[key] = list(items);
-      snapshot.titles[key] = items.map((item) => item.title);
       successCount++;
     } else {
       failureCount++;

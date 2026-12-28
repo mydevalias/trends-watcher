@@ -32,6 +32,11 @@ const LANGUAGE_NAMES = {
 
 let trends = null;
 
+// From tags.json: { fallback, tags }. Stays null if tags.json could not be loaded.
+let tagConfig = null;
+// The topic chosen in the topic filter, or "" for all topics.
+let selectedTopic = "";
+
 // ---------- Helpers ----------
 
 function safeUrl(value) {
@@ -63,15 +68,60 @@ function createLinkOrText(text, url, className) {
   return element;
 }
 
-// Fills an <ol> with rows. Each row is { title, url, details },
+function findTag(tagId) {
+  if (!tagConfig) {
+    return null;
+  }
+  for (const tag of tagConfig.tags) {
+    if (tag.id === tagId) {
+      return tag;
+    }
+  }
+  if (tagConfig.fallback.id === tagId) {
+    return tagConfig.fallback;
+  }
+  return null;
+}
+
+function createTagChip(tagId) {
+  const tag = findTag(tagId);
+  if (!tag) {
+    return null;
+  }
+  const chip = document.createElement("span");
+  chip.className = "tag-chip";
+  chip.textContent = tag.label;
+  // Setting a style property (not HTML) is safe: an invalid color is ignored.
+  chip.style.backgroundColor = tag.color;
+  return chip;
+}
+
+// Fills an <ol> with rows. Each row is { title, url, tag, details },
 // where details is a list of { text, url } shown under the title (url is optional).
+// When a topic is selected, only rows with that tag are shown.
 function renderRows(listId, rows) {
   const list = document.getElementById(listId);
   list.replaceChildren();
 
-  for (const row of rows) {
+  let shownRows = rows;
+  if (selectedTopic !== "") {
+    shownRows = rows.filter((row) => row.tag === selectedTopic);
+  }
+  if (shownRows.length === 0 && rows.length > 0) {
+    const emptyItem = document.createElement("li");
+    emptyItem.className = "empty";
+    emptyItem.textContent = "Nothing for this topic.";
+    list.append(emptyItem);
+    return;
+  }
+
+  for (const row of shownRows) {
     const listItem = document.createElement("li");
     listItem.append(createLinkOrText(row.title, row.url, "item-title"));
+    const chip = createTagChip(row.tag);
+    if (chip) {
+      listItem.append(chip);
+    }
     for (const detail of row.details) {
       if (detail.text) {
         listItem.append(createLinkOrText(detail.text, detail.url, "meta"));
@@ -126,7 +176,12 @@ function renderList(listId, updatedId, data, staleAfterMs, toRow, extraText) {
     return;
   }
   showUpdated(updatedId, data.fetchedAt, staleAfterMs, extraText);
-  renderRows(listId, data.items.map(toRow));
+  const rows = data.items.map((item) => {
+    const row = toRow(item);
+    row.tag = item.tag;
+    return row;
+  });
+  renderRows(listId, rows);
 }
 
 // Fills a <select> with the keys that exist in the data.
@@ -164,7 +219,7 @@ function renderMultiCountry() {
     for (const item of items) {
       const key = normalizeTitle(item.title);
       if (!byTitle.has(key)) {
-        byTitle.set(key, { title: item.title, countries: [] });
+        byTitle.set(key, { title: item.title, tag: item.tag, countries: [] });
       }
       const entry = byTitle.get(key);
       if (!entry.countries.includes(country)) {
@@ -183,7 +238,7 @@ function renderMultiCountry() {
 
   renderRows(
     "multi-country-list",
-    shared.map((entry) => ({ title: entry.title, details: [{ text: entry.countries.join(", ") }] }))
+    shared.map((entry) => ({ title: entry.title, tag: entry.tag, details: [{ text: entry.countries.join(", ") }] }))
   );
   document.getElementById("multi-country-empty").hidden = shared.length > 0;
 }
@@ -228,6 +283,14 @@ function renderHistory() {
   const entries = Array.from(byTitle.values());
   entries.sort((a, b) => b.updatesSeen - a.updatesSeen || b.countries.length - a.countries.length);
 
+  // History keeps only titles; take tags from the current Google Trends lists.
+  const tagByTitle = new Map();
+  for (const country of Object.keys(trends.googleTrends || {})) {
+    for (const item of trends.googleTrends[country]?.items || []) {
+      tagByTitle.set(normalizeTitle(item.title), item.tag);
+    }
+  }
+
   const firstTime = new Date(history[0].time).toLocaleString();
   const lastTime = new Date(history[history.length - 1].time).toLocaleString();
   summary.textContent = `${history.length} updates from ${firstTime} to ${lastTime}, most persistent first.`;
@@ -236,6 +299,7 @@ function renderHistory() {
     "history-list",
     entries.slice(0, 20).map((entry) => ({
       title: entry.title,
+      tag: tagByTitle.get(normalizeTitle(entry.title)),
       details: [{ text: `in ${entry.updatesSeen} of ${history.length} updates · ${entry.countries.join(", ")}` }],
     }))
   );
@@ -245,103 +309,47 @@ function normalizeTitle(title) {
   return String(title).trim().toLowerCase();
 }
 
-// The lists checked for new items. Each has the key used in the history
-// snapshots, a label, and the current list from data/trends.json.
-function getListsForNewItems() {
-  const lists = [];
-  for (const country of Object.keys(trends.googleTrends || {})) {
-    lists.push({
-      key: `googleTrends:${country}`,
-      label: `Google Trends ${country}`,
-      data: trends.googleTrends[country],
-      getUrl: (item) => item.newsUrl,
-    });
-  }
-  for (const edition of Object.keys(trends.googleNews || {})) {
-    lists.push({
-      key: `googleNews:${edition}`,
-      label: `Google News ${NEWS_EDITION_NAMES[edition] || edition}`,
-      data: trends.googleNews[edition],
-      getUrl: (item) => item.url,
-    });
-  }
-  lists.push({ key: "hackerNews", label: "Hacker News", data: trends.hackerNews, getUrl: (item) => item.url });
-  lists.push({ key: "github", label: "GitHub", data: trends.github, getUrl: (item) => item.url });
-  lists.push({ key: "bluesky", label: "Bluesky", data: trends.bluesky, getUrl: (item) => item.url });
-  lists.push({ key: "mastodon", label: "Mastodon", data: trends.mastodon, getUrl: (item) => item.url });
-  lists.push({ key: "coingecko", label: "CoinGecko", data: trends.coingecko, getUrl: (item) => item.url });
-  lists.push({ key: "appleApps", label: "App Store", data: trends.appleApps, getUrl: (item) => item.url });
-  lists.push({ key: "aiNews", label: "Google News AI", data: trends.aiNews, getUrl: (item) => item.url });
-  lists.push({ key: "aiHackerNews", label: "Hacker News AI", data: trends.aiHackerNews, getUrl: (item) => item.url });
-  lists.push({
-    key: "huggingFaceModels",
-    label: "Hugging Face models",
-    data: trends.huggingFaceModels,
-    getUrl: (item) => item.url,
-  });
-  lists.push({
-    key: "huggingFacePapers",
-    label: "Hugging Face papers",
-    data: trends.huggingFacePapers,
-    getUrl: (item) => item.url,
-  });
-  return lists;
-}
-
-// Shows items from the latest update that were not in any earlier update
-// in the history (last 6 hours).
-function renderJustAppeared() {
-  const history = Array.isArray(trends.history) ? trends.history : [];
-  const summary = document.getElementById("just-appeared-summary");
-
-  if (history.length < 2) {
-    summary.textContent = "Needs at least two updates to compare.";
-    renderRows("just-appeared-list", []);
+// Stories that the analysis step found in 2 or more different sources.
+function renderStories() {
+  const summary = document.getElementById("stories-summary");
+  const analysis = trends.analysis;
+  if (!analysis || !Array.isArray(analysis.stories)) {
+    summary.textContent = "No analysis yet.";
+    renderRows("stories-list", []);
     return;
   }
 
-  const latest = history[history.length - 1];
-  const earlier = history.slice(0, -1);
-  const rows = [];
+  const analyzedAt = new Date(analysis.analyzedAt);
+  const storyWord = analysis.stories.length === 1 ? "story" : "stories";
+  summary.textContent =
+    `${analysis.stories.length} ${storyWord} found in 2 or more sources · ` +
+    `analyzed ${analyzedAt.toLocaleString()} (${formatAge(Date.now() - analyzedAt.getTime())})`;
 
-  for (const list of getListsForNewItems()) {
-    // Skip lists that failed in the latest update: their data is not new.
-    if (!latest.titles[list.key] || !list.data || !Array.isArray(list.data.items)) {
-      continue;
+  const rows = analysis.stories.map((story) => {
+    const details = [{ text: story.families.join(" · ") }];
+    for (const item of story.items) {
+      details.push({ text: `${item.source}: ${item.title}`, url: item.url });
     }
+    return { title: story.title, tag: story.tag, details: details };
+  });
+  renderRows("stories-list", rows);
+}
 
-    const earlierTitles = new Set();
-    let listWasSeenBefore = false;
-    for (const snapshot of earlier) {
-      const titles = snapshot.titles[list.key];
-      if (!titles) {
-        continue;
-      }
-      listWasSeenBefore = true;
-      for (const title of titles) {
-        earlierTitles.add(normalizeTitle(title));
-      }
-    }
-    // Without an earlier update of this list, everything would look new.
-    if (!listWasSeenBefore) {
-      continue;
-    }
+function fillTopicSelect() {
+  const select = document.getElementById("topic-select");
+  const allOption = document.createElement("option");
+  allOption.value = "";
+  allOption.textContent = "All topics";
+  select.append(allOption);
 
-    for (const item of list.data.items) {
-      if (!earlierTitles.has(normalizeTitle(item.title))) {
-        rows.push({ title: item.title, url: list.getUrl(item), details: [{ text: list.label }] });
-      }
-    }
+  const tags = [...tagConfig.tags, tagConfig.fallback];
+  for (const tag of tags) {
+    const option = document.createElement("option");
+    option.value = tag.id;
+    option.textContent = tag.label;
+    select.append(option);
   }
-
-  const latestTime = new Date(latest.time).toLocaleString();
-  const firstTime = new Date(earlier[0].time).toLocaleString();
-  if (rows.length === 0) {
-    summary.textContent = `Nothing new in the update at ${latestTime}.`;
-  } else {
-    summary.textContent = `${rows.length} items in the update at ${latestTime} that were not seen since ${firstTime}.`;
-  }
-  renderRows("just-appeared-list", rows);
+  document.getElementById("topic-label").hidden = false;
 }
 
 function renderGoogle() {
@@ -517,7 +525,7 @@ function findAiMentions() {
         continue;
       }
       seenTitles.add(key);
-      rows.push({ title: item.title, url: source.getUrl(item), details: [{ text: source.label }] });
+      rows.push({ title: item.title, url: source.getUrl(item), tag: item.tag, details: [{ text: source.label }] });
     }
   }
   return rows;
@@ -584,6 +592,7 @@ function renderAi() {
       }
       for (const item of data.items.slice(0, 5)) {
         const row = AI_SOURCES[key].rowFor(item);
+        row.tag = item.tag;
         row.details.push({ text: AI_SOURCES[key].label });
         rows.push(row);
       }
@@ -615,14 +624,38 @@ async function start() {
     return;
   }
 
+  // The page still works without tags.json: it just shows no tags and no topic filter.
+  try {
+    const response = await fetch("tags.json", { cache: "no-store" });
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+    tagConfig = await response.json();
+    fillTopicSelect();
+  } catch (error) {
+    console.error(`Could not load tags.json, showing no tags: ${error.message}`);
+  }
+
   fillSelect("country-select", "country-label", Object.keys(trends.googleTrends || {}), COUNTRY_NAMES);
   fillSelect("news-select", "news-label", Object.keys(trends.googleNews || {}), NEWS_EDITION_NAMES);
   fillSelect("language-select", "language-label", Object.keys(trends.wikipedia || {}), LANGUAGE_NAMES);
 
   fillAiSelect();
+  renderAll();
 
+  document.getElementById("country-select").addEventListener("change", renderGoogle);
+  document.getElementById("news-select").addEventListener("change", renderNews);
+  document.getElementById("language-select").addEventListener("change", renderWikipedia);
+  document.getElementById("ai-select").addEventListener("change", renderAi);
+  document.getElementById("topic-select").addEventListener("change", (event) => {
+    selectedTopic = event.target.value;
+    renderAll();
+  });
+}
+
+function renderAll() {
   renderMultiCountry();
-  renderJustAppeared();
+  renderStories();
   renderAi();
   renderHistory();
   renderGoogle();
@@ -634,11 +667,6 @@ async function start() {
   renderMastodon();
   renderCoinGecko();
   renderApple();
-
-  document.getElementById("country-select").addEventListener("change", renderGoogle);
-  document.getElementById("news-select").addEventListener("change", renderNews);
-  document.getElementById("language-select").addEventListener("change", renderWikipedia);
-  document.getElementById("ai-select").addEventListener("change", renderAi);
 }
 
 start();

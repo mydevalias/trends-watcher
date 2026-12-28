@@ -1,0 +1,199 @@
+{
+  "fallback": {
+    "id": "other",
+    "label": "Other",
+    "color": "#e4e4e7"
+  },
+  "tags": [
+    {
+      "id": "politics",
+      "label": "Politics",
+      "color": "#c7d2fe",
+      "examples": [
+        "election campaign and voters",
+        "president signs executive order",
+        "congress passes bill",
+        "senator criticizes administration",
+        "government policy and lawmakers",
+        "supreme court ruling on law",
+        "Trump administration announcement",
+        "calls to impeach the president",
+        "Democrats and Republicans",
+        "governor and state legislature",
+        "city council budget vote",
+        "campaign and polls"
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "color": "#bae6fd",
+      "examples": [
+        "war and military strikes",
+        "diplomatic talks between countries",
+        "protesters clash with police abroad",
+        "foreign minister warns",
+        "ceasefire and peace negotiations",
+        "international sanctions",
+        "Russia and Ukraine war",
+        "Israel, Gaza, Lebanon and Hezbollah",
+        "China and Taiwan tensions",
+        "prime minister of another country",
+        "refugees flee conflict",
+        "presidential election in Europe, Asia or Africa"
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & markets",
+      "color": "#bbf7d0",
+      "examples": [
+        "stock market and shares",
+        "company earnings and revenue",
+        "interest rates and inflation",
+        "economy and jobs report",
+        "merger and acquisition deal",
+        "oil prices and trade tariffs",
+        "Wall Street and the S&P 500",
+        "startup raises funding",
+        "company layoffs",
+        "prediction markets and betting",
+        "retail and consumer spending"
+      ]
+    },
+    {
+      "id": "technology",
+      "label": "Technology",
+      "color": "#ddd6fe",
+      "examples": [
+        "software release and programming",
+        "open source project on GitHub",
+        "smartphone and gadgets",
+        "cybersecurity vulnerability and hack",
+        "computer hardware and chips",
+        "web development tools",
+        "Linux kernel and operating systems",
+        "algorithm and data structures",
+        "encryption and security research",
+        "laptop battery and hardware performance",
+        "new app or website",
+        "GPU and semiconductor industry"
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI",
+      "color": "#f5d0fe",
+      "examples": [
+        "artificial intelligence model",
+        "large language model and chatbot",
+        "machine learning research paper",
+        "AI agents and automation",
+        "OpenAI, Anthropic, Google Gemini",
+        "neural network training",
+        "Claude, ChatGPT and AI assistants",
+        "AI coding agent",
+        "generative AI images and video",
+        "AI safety and regulation"
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Science & health",
+      "color": "#99f6e4",
+      "examples": [
+        "scientists discover",
+        "space mission and astronomy",
+        "medical study and treatment",
+        "disease outbreak and vaccine",
+        "climate research",
+        "archaeology find",
+        "NASA and space",
+        "new species discovered",
+        "health risks and nutrition",
+        "physics and chemistry research"
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "color": "#fed7aa",
+      "examples": [
+        "football match score",
+        "basketball game and NBA",
+        "team wins championship",
+        "player transfer and coach",
+        "NFL and college football",
+        "tennis, cricket, soccer league",
+        "hockey team fires coach",
+        "NHL, MLB and Premier League",
+        "Olympics and athletes",
+        "match result and highlights"
+      ]
+    },
+    {
+      "id": "entertainment",
+      "label": "Entertainment",
+      "color": "#fbcfe8",
+      "examples": [
+        "movie release and box office",
+        "TV series and streaming",
+        "celebrity news and actor",
+        "music album and singer",
+        "video game launch",
+        "awards show",
+        "Netflix, HBO and Disney",
+        "film franchise sequel",
+        "video games and consoles",
+        "favorite films and TV shows",
+        "pop star concert tour",
+        "celebrity sightings"
+      ]
+    },
+    {
+      "id": "weather",
+      "label": "Weather & disasters",
+      "color": "#fef08a",
+      "examples": [
+        "storm and snow forecast",
+        "hurricane and flooding",
+        "earthquake and wildfire",
+        "extreme heat and cold weather",
+        "travel disruption from weather",
+        "nor'easter and heavy rain",
+        "blizzard and winter storm warning",
+        "weather forecast for a city"
+      ]
+    },
+    {
+      "id": "crime",
+      "label": "Crime & justice",
+      "color": "#fecaca",
+      "examples": [
+        "police arrest suspect",
+        "shooting and homicide",
+        "court trial and verdict",
+        "investigation and charges",
+        "fraud and scandal",
+        "mass shooting",
+        "police investigation and suspect",
+        "death sentence and prison",
+        "lawsuit filed in court"
+      ]
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto",
+      "color": "#fde68a",
+      "examples": [
+        "bitcoin price",
+        "cryptocurrency token and coin",
+        "ethereum and blockchain",
+        "crypto exchange",
+        "altcoin rally",
+        "crypto token price surges",
+        "NFT and web3"
+      ]
+    }
+  ]
+}

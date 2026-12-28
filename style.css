@@ -171,3 +171,26 @@ a.meta {
 .columns li {
   break-inside: avoid;
 }
+
+.tag-chip {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 7px;
+  border-radius: 999px;
+  /* Tag colors are pastel in both light and dark mode, so the text stays dark. */
+  color: #1c1c1e;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+.topic-filter {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.topic-filter[hidden] {
+  display: none;
+}
