@@ -37,6 +37,11 @@ let tagConfig = null;
 // The topic chosen in the topic filter, or "" for all topics.
 let selectedTopic = "";
 
+// Each list shows this many rows at first; a button under it shows the rest.
+const ROWS_BEFORE_SHOW_MORE = 10;
+// Ids of the lists the visitor expanded. Kept when lists are drawn again (topic or source changes).
+const expandedLists = new Set();
+
 // ---------- Helpers ----------
 
 function safeUrl(value) {
@@ -99,6 +104,7 @@ function createTagChip(tagId) {
 // Fills an <ol> with rows. Each row is { title, url, tag, details },
 // where details is a list of { text, url } shown under the title (url is optional).
 // When a topic is selected, only rows with that tag are shown.
+// Only the first ROWS_BEFORE_SHOW_MORE rows are shown until the list is expanded.
 function renderRows(listId, rows) {
   const list = document.getElementById(listId);
   list.replaceChildren();
@@ -112,10 +118,17 @@ function renderRows(listId, rows) {
     emptyItem.className = "empty";
     emptyItem.textContent = "Nothing for this topic.";
     list.append(emptyItem);
+    updateShowMoreButton(list, listId, rows, 0);
     return;
   }
 
-  for (const row of shownRows) {
+  let visibleRows = shownRows;
+  if (!expandedLists.has(listId)) {
+    visibleRows = shownRows.slice(0, ROWS_BEFORE_SHOW_MORE);
+  }
+  updateShowMoreButton(list, listId, rows, shownRows.length - ROWS_BEFORE_SHOW_MORE);
+
+  for (const row of visibleRows) {
     const listItem = document.createElement("li");
     listItem.append(createLinkOrText(row.title, row.url, "item-title"));
     if (row.newTopic) {
@@ -136,6 +149,35 @@ function renderRows(listId, rows) {
     }
     list.append(listItem);
   }
+}
+
+// The button after a list that shows or hides the rows beyond the first ROWS_BEFORE_SHOW_MORE.
+// hiddenCount is how many rows there are beyond those; with none, the button is hidden.
+function updateShowMoreButton(list, listId, rows, hiddenCount) {
+  const buttonId = `${listId}-more`;
+  let button = document.getElementById(buttonId);
+  if (!button) {
+    button = document.createElement("button");
+    button.type = "button";
+    button.id = buttonId;
+    button.className = "show-more";
+    list.after(button);
+  }
+
+  button.hidden = hiddenCount <= 0;
+  if (expandedLists.has(listId)) {
+    button.textContent = "Show less ▴";
+  } else {
+    button.textContent = `Show ${hiddenCount} more ▾`;
+  }
+  button.onclick = () => {
+    if (expandedLists.has(listId)) {
+      expandedLists.delete(listId);
+    } else {
+      expandedLists.add(listId);
+    }
+    renderRows(listId, rows);
+  };
 }
 
 function formatAge(milliseconds) {
@@ -318,29 +360,39 @@ function normalizeTitle(title) {
 }
 
 // Stories that the analysis step found in 2 or more different sources.
-function renderStories() {
-  const summary = document.getElementById("stories-summary");
-  const analysis = trends.analysis;
-  if (!analysis || !Array.isArray(analysis.stories)) {
-    summary.textContent = "No analysis yet.";
-    renderRows("stories-list", []);
-    return;
-  }
-
-  const analyzedAt = new Date(analysis.analyzedAt);
-  const storyWord = analysis.stories.length === 1 ? "story" : "stories";
-  summary.textContent =
-    `${analysis.stories.length} ${storyWord} found in 2 or more sources · ` +
+// Fills one "In multiple places" section: its summary line and its list.
+function showStories(summaryId, listId, stories, analyzedAt) {
+  const storyWord = stories.length === 1 ? "story" : "stories";
+  document.getElementById(summaryId).textContent =
+    `${stories.length} ${storyWord} found in 2 or more sources, most sources first · ` +
     `analyzed ${analyzedAt.toLocaleString()} (${formatAge(Date.now() - analyzedAt.getTime())})`;
 
-  const rows = analysis.stories.map((story) => {
-    const details = [{ text: story.families.join(" · ") }];
+  const rows = stories.map((story) => {
+    const details = [{ text: `${story.families.length} sources: ${story.families.join(" · ")}` }];
     for (const item of story.items) {
       details.push({ text: `${item.source}: ${item.title}`, url: item.url });
     }
     return { title: story.title, tag: story.tag, newTopic: story.newTopic === true, details: details };
   });
-  renderRows("stories-list", rows);
+  renderRows(listId, rows);
+}
+
+// The analysis marks each story as technology or not; each kind has its own section.
+function renderStories() {
+  const analysis = trends.analysis;
+  if (!analysis || !Array.isArray(analysis.stories)) {
+    document.getElementById("stories-summary").textContent = "No analysis yet.";
+    document.getElementById("tech-stories-summary").textContent = "No analysis yet.";
+    renderRows("stories-list", []);
+    renderRows("tech-stories-list", []);
+    return;
+  }
+
+  const analyzedAt = new Date(analysis.analyzedAt);
+  const generalStories = analysis.stories.filter((story) => story.technology !== true);
+  const techStories = analysis.stories.filter((story) => story.technology === true);
+  showStories("stories-summary", "stories-list", generalStories, analyzedAt);
+  showStories("tech-stories-summary", "tech-stories-list", techStories, analyzedAt);
 }
 
 function fillTopicSelect() {
@@ -426,6 +478,47 @@ function renderGitHub() {
   });
 }
 
+function renderShowHackerNews() {
+  renderList("show-hn-list", "show-hn-updated", trends.showHackerNews, STALE_AFTER_MS, hackerNewsRow);
+}
+
+function renderLobsters() {
+  renderList("lobsters-list", "lobsters-updated", trends.lobsters, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    url: item.url,
+    details: [
+      { text: `${item.points} points · ${item.comments} comments`, url: item.discussionUrl },
+      { text: item.tags.join(", ") },
+    ],
+  }));
+}
+
+function renderTechmeme() {
+  renderList("techmeme-list", "techmeme-updated", trends.techmeme, STALE_AFTER_MS, newsRow);
+}
+
+function renderGitHubTrending() {
+  renderList("github-trending-list", "github-trending-updated", trends.githubTrending, STALE_AFTER_MS, (item) => {
+    let stats = `★ ${formatNumber(item.stars)} · +${formatNumber(item.starsToday)} today`;
+    if (item.language) {
+      stats += ` · ${item.language}`;
+    }
+    return {
+      title: item.title,
+      url: item.url,
+      details: [{ text: item.description }, { text: stats }],
+    };
+  });
+}
+
+function renderCisa() {
+  renderList("cisa-list", "cisa-updated", trends.cisaVulnerabilities, STALE_AFTER_MS, (item) => ({
+    title: item.title,
+    url: item.url,
+    details: [{ text: `${item.cveId} · added to the catalog ${item.dateAdded}` }],
+  }));
+}
+
 function renderBluesky() {
   renderList("bluesky-list", "bluesky-updated", trends.bluesky, STALE_AFTER_MS, (item) => ({
     title: item.title,
@@ -506,6 +599,15 @@ function findAiMentions() {
     });
   }
   sources.push({ label: "Hacker News", data: trends.hackerNews, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "Show HN", data: trends.showHackerNews, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "Techmeme", data: trends.techmeme, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "Lobsters", data: trends.lobsters, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({
+    label: "GitHub Trending",
+    data: trends.githubTrending,
+    getText: (item) => `${item.title} ${item.description}`,
+    getUrl: (item) => item.url,
+  });
   sources.push({
     label: "GitHub",
     data: trends.github,
@@ -677,7 +779,12 @@ function renderAll() {
   renderNews();
   renderWikipedia();
   renderHackerNews();
+  renderShowHackerNews();
+  renderTechmeme();
+  renderLobsters();
+  renderGitHubTrending();
   renderGitHub();
+  renderCisa();
   renderBluesky();
   renderMastodon();
   renderCoinGecko();

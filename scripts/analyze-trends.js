@@ -23,7 +23,11 @@ const DATA_FILE = new URL("../data/trends.json", import.meta.url);
 const TAGS_FILE = new URL("../tags.json", import.meta.url);
 const TRAINING_FILE = new URL("../analysis/training-items.json", import.meta.url);
 
-const MAX_STORIES = 20;
+const MAX_STORIES = 40;
+// A story goes in "In multiple places: technology" when it has one of these tags,
+// or when every source it was found in is one of the tech sources.
+const TECH_TAGS = ["technology", "ai"];
+const TECH_FAMILIES = ["Hacker News", "Techmeme", "Lobsters", "GitHub"];
 // An item is a "new topic" when nothing similar was seen in any run during this time.
 const RECENT_TOPIC_HOURS = 6;
 
@@ -77,6 +81,12 @@ function describeLists(trends) {
     ["bluesky", "Bluesky", "Bluesky", true, titleAndDescription, null],
     ["aiNews", "Google News AI", "Google News", true, title, null],
     ["aiHackerNews", "Hacker News AI", "Hacker News", true, title, null],
+    ["showHackerNews", "Show HN", "Hacker News", true, title, null],
+    ["techmeme", "Techmeme", "Techmeme", true, title, null],
+    ["lobsters", "Lobsters", "Lobsters", true, title, null],
+    // Repo names say little, so the description is part of the text.
+    ["githubTrending", "GitHub Trending", "GitHub", true, titleAndDescription, null],
+    ["cisaVulnerabilities", "CISA", "CISA", false, title, "technology"],
     ["github", "GitHub", "GitHub", false, titleAndDescription, null],
     ["mastodon", "Mastodon", "Mastodon", false, title, null],
     ["coingecko", "CoinGecko", "CoinGecko", false, title, "crypto"],
@@ -136,10 +146,12 @@ function buildStories(groups) {
 
     // Use a news headline as the story title when there is one: it says the most.
     const headline = group.entries.find((entry) => entry.family === "Google News") || group.entries[0];
+    const onlyTechSources = families.every((family) => TECH_FAMILIES.includes(family));
     stories.push({
       title: headline.item.title,
       tag: headline.item.tag,
       newTopic: group.entries.every((entry) => entry.item.newTopic === true),
+      technology: TECH_TAGS.includes(headline.item.tag) || onlyTechSources,
       families: families,
       items: group.entries.map((entry) => ({
         title: entry.item.title,

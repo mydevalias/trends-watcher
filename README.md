@@ -10,12 +10,17 @@ Sources (no API keys):
 | Section | Source |
 | --- | --- |
 | Google Trends | `trends.google.com/trending/rss?geo=US` (10 items per country) |
-| In multiple places | The same story found in 2 or more different sources (see "Tags, story groups and new topics") |
+| In multiple places | The same story found in 2 or more different sources (see "Tags, story groups and new topics"), in two sections: general and technology |
 | Google Trends, last 6 hours | Google Trends titles ranked by how many runs in the last 6 hours included them |
 | Google News | Top stories RSS for the US edition and the World section |
 | Wikipedia | Wikimedia top articles for en.wikipedia, yesterday (UTC) |
 | Hacker News | `hn.algolia.com` front page |
+| Show HN | Hacker News "Show HN" posts from the last 3 days with more than 5 points (Algolia API) |
+| Techmeme | Techmeme RSS feed (about 15 headlines) |
+| Lobsters | `lobste.rs/hottest.json` |
+| GitHub Trending | `github.com/trending` (today). There is no API, so the page's HTML is read; if GitHub changes the layout, this source fails and keeps its previous list |
 | GitHub | Most-starred repos created in the last 7 days (search API) |
+| CISA | The 20 most recently added entries in CISA's Known Exploited Vulnerabilities catalog, linked to NVD |
 | Bluesky | Trending topics (unofficial endpoint, may change) |
 | Mastodon | Trending hashtags on mastodon.social |
 | CoinGecko | Trending coins |
@@ -25,6 +30,7 @@ Sources (no API keys):
 The titles from each run are kept for 6 hours in the `history` field of
 `data/trends.json`. If a source fails, its previous data is kept and the page shows its age.
 A list is marked "Outdated" after 6 hours (48 hours for Wikipedia).
+Each list shows its first 10 items, with a button for the rest.
 
 ## Tags, story groups and new topics
 
@@ -36,12 +42,15 @@ seconds. It:
 - **tags** every item with a topic from `tags.json`, or "Other". A small
   classifier is trained on every run from the `examples` in `tags.json` and the
   hand-labeled items in `analysis/training-items.json`. CoinGecko is always
-  tagged Crypto, and the Hugging Face lists are always tagged AI.
+  tagged Crypto, CISA is always tagged Technology, and the Hugging Face lists
+  are always tagged AI.
 - **groups** items about the same story. Groups that span 2 or more sources
   (for example Google Trends, Google News and Bluesky) are shown in
-  "In multiple places".
+  "In multiple places", most sources first. A story goes in the technology
+  section when it is tagged Technology or AI, or when all of its sources are
+  tech sources (Hacker News, Techmeme, Lobsters, GitHub).
 - **marks new topics**: a news-like item (Google Trends, Google News,
-  Wikipedia, Hacker News, Bluesky) gets a "New" badge when nothing with the
+  Wikipedia, Hacker News, Bluesky, Techmeme, Lobsters, GitHub Trending) gets a "New" badge when nothing with the
   same title or a similar text was seen in any run in the last 6 hours. These
   recent topics are kept in the `recentTopics` field of `data/trends.json`.
   Nothing is marked on the first run, because there is nothing to compare with.

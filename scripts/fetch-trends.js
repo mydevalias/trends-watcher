@@ -285,6 +285,143 @@ async function fetchHuggingFacePapers() {
   return requireItems(items, "Hugging Face papers");
 }
 
+// ---------- Tech ----------
+
+async function fetchShowHackerNews() {
+  // Show HN posts from the last 3 days with more than 5 points, most points first.
+  const since = Math.floor(Date.now() / 1000) - 3 * 24 * 60 * 60;
+  const filters = encodeURIComponent(`created_at_i>${since},points>5`);
+  const url = `https://hn.algolia.com/api/v1/search?tags=show_hn&numericFilters=${filters}&hitsPerPage=50`;
+  const items = await fetchHackerNews(url, "Show HN");
+  for (const item of items) {
+    // Every title starts with "Show HN: "; the section heading already says it.
+    item.title = item.title.replace(/^Show HN:\s*/i, "");
+  }
+  return items.sort((a, b) => b.points - a.points);
+}
+
+async function fetchTechmeme() {
+  const xml = await fetchText("https://www.techmeme.com/feed.xml");
+  const rawItems = parseRssItems(xml, "Techmeme");
+
+  const items = [];
+  for (const rawItem of rawItems) {
+    let title = String(rawItem.title ?? "").trim();
+    if (title === "") {
+      continue;
+    }
+    // Titles end with "(Author/Publication)"; the source is shown separately.
+    let source = "";
+    const sourceMatch = title.match(/\s\(([^()]+)\)$/);
+    if (sourceMatch) {
+      source = sourceMatch[1];
+      title = title.slice(0, sourceMatch.index);
+    }
+    items.push({ title: title, source: source, url: String(rawItem.link ?? "") });
+  }
+  return requireItems(items, "Techmeme");
+}
+
+async function fetchLobsters() {
+  const data = await fetchJson("https://lobste.rs/hottest.json");
+  if (!Array.isArray(data)) {
+    throw new Error("Unexpected Lobsters response");
+  }
+
+  const items = [];
+  for (const story of data) {
+    const title = String(story.title ?? "").trim();
+    if (title === "") {
+      continue;
+    }
+    const discussionUrl = String(story.comments_url ?? "");
+    items.push({
+      title: title,
+      // Text posts have no external URL; link to the discussion instead.
+      url: story.url ? String(story.url) : discussionUrl,
+      points: Number(story.score) || 0,
+      comments: Number(story.comment_count) || 0,
+      discussionUrl: discussionUrl,
+      tags: Array.isArray(story.tags) ? story.tags.map(String) : [],
+    });
+  }
+  return requireItems(items, "Lobsters");
+}
+
+// The full catalog (about 2 MB); only the most recently added entries are kept.
+async function fetchCisaExploitedVulnerabilities() {
+  const data = await fetchJson("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json");
+  if (!Array.isArray(data?.vulnerabilities)) {
+    throw new Error("Unexpected CISA response");
+  }
+
+  const entries = data.vulnerabilities.filter(
+    (entry) => /^CVE-\d{4}-\d+$/.test(String(entry.cveID)) && /^\d{4}-\d{2}-\d{2}$/.test(String(entry.dateAdded))
+  );
+  // Newest first. The dates are YYYY-MM-DD, so comparing them as text works.
+  entries.sort((a, b) => b.dateAdded.localeCompare(a.dateAdded));
+
+  const items = [];
+  for (const entry of entries) {
+    const title = String(entry.vulnerabilityName ?? "").trim();
+    if (title === "") {
+      continue;
+    }
+    items.push({
+      title: title,
+      cveId: entry.cveID,
+      dateAdded: entry.dateAdded,
+      url: `https://nvd.nist.gov/vuln/detail/${entry.cveID}`,
+    });
+  }
+  return requireItems(items, "CISA exploited vulnerabilities");
+}
+
+// GitHub has no API for its trending page, so this reads the page's HTML. If GitHub
+// changes the page layout, this fails (and the previous list is kept).
+function decodeHtmlEntities(text) {
+  return text
+    .replace(/&#(\d+);/g, (match, code) => String.fromCodePoint(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (match, code) => String.fromCodePoint(parseInt(code, 16)))
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&");
+}
+
+function htmlToText(html) {
+  return decodeHtmlEntities(html.replace(/<[^>]*>/g, "")).replace(/\s+/g, " ").trim();
+}
+
+async function fetchGitHubTrending() {
+  const html = await fetchText("https://github.com/trending?since=daily");
+  // Each repository is one <article class="Box-row"> block.
+  const blocks = html.split('<article class="Box-row"').slice(1);
+
+  const items = [];
+  for (const block of blocks) {
+    const nameMatch = block.match(/<h2[^>]*>\s*<a[^>]*href="\/([\w.-]+\/[\w.-]+)"/);
+    if (!nameMatch) {
+      continue;
+    }
+    const descriptionMatch = block.match(/<p class="col-9[^"]*">([\s\S]*?)<\/p>/);
+    const languageMatch = block.match(/itemprop="programmingLanguage">([^<]*)</);
+    const starsMatch = block.match(/\/stargazers"[^>]*>[\s\S]*?<\/svg>\s*([\d,]+)\s*<\/a>/);
+    const starsTodayMatch = block.match(/([\d,]+) stars today/);
+
+    items.push({
+      title: nameMatch[1],
+      description: descriptionMatch ? htmlToText(descriptionMatch[1]) : "",
+      language: languageMatch ? htmlToText(languageMatch[1]) : "",
+      stars: starsMatch ? Number(starsMatch[1].replaceAll(",", "")) : 0,
+      starsToday: starsTodayMatch ? Number(starsTodayMatch[1].replaceAll(",", "")) : 0,
+      url: `https://github.com/${nameMatch[1]}`,
+    });
+  }
+  return requireItems(items, "GitHub Trending");
+}
+
 // ---------- GitHub ----------
 
 async function fetchGitHub() {
@@ -468,6 +605,11 @@ async function main() {
     wikipedia: {},
     hackerNews: previous.hackerNews ?? null,
     github: previous.github ?? null,
+    githubTrending: previous.githubTrending ?? null,
+    showHackerNews: previous.showHackerNews ?? null,
+    techmeme: previous.techmeme ?? null,
+    lobsters: previous.lobsters ?? null,
+    cisaVulnerabilities: previous.cisaVulnerabilities ?? null,
     bluesky: previous.bluesky ?? null,
     mastodon: previous.mastodon ?? null,
     coingecko: previous.coingecko ?? null,
@@ -523,6 +665,11 @@ async function main() {
   const singleSources = [
     ["hackerNews", "Hacker News", () => fetchHackerNews("https://hn.algolia.com/api/v1/search?tags=front_page", "Hacker News")],
     ["github", "GitHub", fetchGitHub],
+    ["githubTrending", "GitHub Trending", fetchGitHubTrending],
+    ["showHackerNews", "Show HN", fetchShowHackerNews],
+    ["techmeme", "Techmeme", fetchTechmeme],
+    ["lobsters", "Lobsters", fetchLobsters],
+    ["cisaVulnerabilities", "CISA exploited vulnerabilities", fetchCisaExploitedVulnerabilities],
     ["bluesky", "Bluesky", fetchBluesky],
     ["mastodon", "Mastodon", fetchMastodon],
     ["coingecko", "CoinGecko", fetchCoinGecko],
