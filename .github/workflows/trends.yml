@@ -30,6 +30,9 @@ jobs:
         env:
           # Used only for the GitHub search API, which has a low anonymous rate limit.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The SEC blocks requests without a contact email. Set this repository secret to
+          # turn on the SEC filings list; without it, that one list fails and the rest works.
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
 
       # The embedding model (about 23 MB) is downloaded once and then reused.
       # The model name is in scripts/text-model.js, so changing it starts a new cache.

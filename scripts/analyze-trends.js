@@ -27,7 +27,7 @@ const MAX_STORIES = 40;
 // A story goes in "In multiple places: technology" when it has one of these tags,
 // or when every source it was found in is one of the tech sources.
 const TECH_TAGS = ["technology", "ai"];
-const TECH_FAMILIES = ["Hacker News", "Techmeme", "Lobsters", "GitHub"];
+const TECH_FAMILIES = ["Hacker News", "Techmeme", "Lobsters", "GitHub", "dev.to"];
 // An item is a "new topic" when nothing similar was seen in any run during this time.
 const RECENT_TOPIC_HOURS = 6;
 
@@ -86,13 +86,23 @@ function describeLists(trends) {
     ["lobsters", "Lobsters", "Lobsters", true, title, null],
     // Repo names say little, so the description is part of the text.
     ["githubTrending", "GitHub Trending", "GitHub", true, titleAndDescription, null],
+    ["devTo", "dev.to", "dev.to", true, title, null],
+    ["polymarket", "Polymarket", "Polymarket", true, title, null],
+    ["cnbc", "CNBC", "CNBC", true, title, null],
+    ["marketWatch", "MarketWatch", "MarketWatch", true, title, null],
     ["cisaVulnerabilities", "CISA", "CISA", false, title, "technology"],
+    // Company names and tickers: too short to group, and always about markets.
+    ["redditStocks", "Reddit stock mentions", "Reddit", false, title, "markets"],
+    ["stockGainers", "Stock gainers", "Yahoo Finance", false, title, "markets"],
+    ["stockLosers", "Stock losers", "Yahoo Finance", false, title, "markets"],
+    ["secFilings", "SEC filings", "SEC", false, title, "markets"],
     ["github", "GitHub", "GitHub", false, titleAndDescription, null],
     ["mastodon", "Mastodon", "Mastodon", false, title, null],
     ["coingecko", "CoinGecko", "CoinGecko", false, title, "crypto"],
     ["appleApps", "App Store", "App Store", false, title, null],
     ["huggingFaceModels", "Hugging Face models", "Hugging Face", false, title, "ai"],
     ["huggingFacePapers", "Hugging Face papers", "Hugging Face", false, title, "ai"],
+    ["huggingFaceSpaces", "Hugging Face Spaces", "Hugging Face", false, title, "ai"],
   ];
   for (const [key, label, family, groupable, getText, fixedTag] of single) {
     lists.push({ data: trends[key], label, family, groupable, getText, fixedTag, getUrl: (item) => item.url });

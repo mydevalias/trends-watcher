@@ -19,6 +19,7 @@ const COUNTRY_NAMES = {
 const NEWS_EDITION_NAMES = {
   US: "United States",
   WORLD: "World",
+  BUSINESS: "Business",
 };
 
 const LANGUAGE_NAMES = {
@@ -250,6 +251,30 @@ function fillSelect(selectId, labelId, keys, names) {
 
 function formatNumber(value) {
   return Number(value).toLocaleString();
+}
+
+// Large amounts in a short form, e.g. 2,637,117,184 -> "2.6B".
+function formatCompact(value) {
+  return Number(value).toLocaleString("en-US", { notation: "compact", maximumFractionDigits: 1 });
+}
+
+// A change in percent with its sign, e.g. "+24.2%" or "-8.0%".
+function formatChange(percent) {
+  const sign = percent > 0 ? "+" : "";
+  return `${sign}${Number(percent).toFixed(1)}%`;
+}
+
+// A probability from 0 to 1 as a whole percentage. Values that would round to
+// 0% or 100% are shown as "<1%" and ">99%", because the market is not certain.
+function formatProbability(probability) {
+  const percent = probability * 100;
+  if (percent < 1) {
+    return "<1%";
+  }
+  if (percent > 99) {
+    return ">99%";
+  }
+  return `${Math.round(percent)}%`;
 }
 
 // ---------- Sections ----------
@@ -519,6 +544,88 @@ function renderCisa() {
   }));
 }
 
+function renderDevTo() {
+  renderList("dev-to-list", "dev-to-updated", trends.devTo, STALE_AFTER_MS, (item) => {
+    let stats = `${formatNumber(item.reactions)} reactions · ${formatNumber(item.comments)} comments`;
+    if (item.author) {
+      stats += ` · by ${item.author}`;
+    }
+    return { title: item.title, url: item.url, details: [{ text: stats }, { text: item.tags.join(", ") }] };
+  });
+}
+
+// ---------- Markets ----------
+
+function renderPolymarket() {
+  renderList("polymarket-list", "polymarket-updated", trends.polymarket, STALE_AFTER_MS, (item) => {
+    const details = [];
+    const market = item.leadingMarket;
+    if (market) {
+      let odds = `${market.outcome} ${formatProbability(market.probability)}`;
+      // Single-question events use the event title as the label; do not repeat it.
+      if (market.label && market.label !== item.title) {
+        odds = `${market.label}: ${odds}`;
+      }
+      details.push({ text: odds });
+    }
+    details.push({ text: `$${formatCompact(item.volume24h)} traded in the last 24 h` });
+    return { title: item.title, url: item.url, details: details };
+  });
+}
+
+function renderRedditStocks() {
+  renderList("reddit-stocks-list", "reddit-stocks-updated", trends.redditStocks, STALE_AFTER_MS, (item) => {
+    let mentions = `${formatNumber(item.mentions)} mentions`;
+    if (item.mentionsDayBefore !== null) {
+      mentions += ` (${formatNumber(item.mentionsDayBefore)} the day before)`;
+    }
+    return {
+      title: item.title,
+      url: item.url,
+      details: [{ text: `${mentions} · ${formatNumber(item.upvotes)} upvotes` }],
+    };
+  });
+}
+
+function stockRow(item) {
+  const parts = [];
+  if (item.changePercent !== null) {
+    parts.push(formatChange(item.changePercent));
+  }
+  if (item.price !== null) {
+    parts.push(`$${Number(item.price).toFixed(2)}`);
+  }
+  if (item.volume !== null) {
+    parts.push(`volume ${formatCompact(item.volume)}`);
+  }
+  if (item.marketCap !== null) {
+    parts.push(`market cap $${formatCompact(item.marketCap)}`);
+  }
+  return { title: item.title, url: item.url, details: [{ text: parts.join(" · ") }] };
+}
+
+function renderStocks() {
+  renderList("stock-gainers-list", "stock-gainers-updated", trends.stockGainers, STALE_AFTER_MS, stockRow);
+  renderList("stock-losers-list", "stock-losers-updated", trends.stockLosers, STALE_AFTER_MS, stockRow);
+}
+
+function renderBusinessNews() {
+  renderList("cnbc-list", "cnbc-updated", trends.cnbc, STALE_AFTER_MS, newsRow);
+  renderList("marketwatch-list", "marketwatch-updated", trends.marketWatch, STALE_AFTER_MS, newsRow);
+}
+
+function renderSecFilings() {
+  renderList("sec-list", "sec-updated", trends.secFilings, STALE_AFTER_MS, (item) => {
+    const filedAt = new Date(item.filedAt);
+    const filedText = Number.isNaN(filedAt.getTime()) ? "" : ` · filed ${filedAt.toLocaleString()}`;
+    return {
+      title: item.title,
+      url: item.url,
+      details: [{ text: `${item.form}${filedText}` }, { text: item.events.join(" · ") }],
+    };
+  });
+}
+
 function renderBluesky() {
   renderList("bluesky-list", "bluesky-updated", trends.bluesky, STALE_AFTER_MS, (item) => ({
     title: item.title,
@@ -602,6 +709,10 @@ function findAiMentions() {
   sources.push({ label: "Show HN", data: trends.showHackerNews, getText: (item) => item.title, getUrl: (item) => item.url });
   sources.push({ label: "Techmeme", data: trends.techmeme, getText: (item) => item.title, getUrl: (item) => item.url });
   sources.push({ label: "Lobsters", data: trends.lobsters, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "dev.to", data: trends.devTo, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "CNBC", data: trends.cnbc, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "MarketWatch", data: trends.marketWatch, getText: (item) => item.title, getUrl: (item) => item.url });
+  sources.push({ label: "Polymarket", data: trends.polymarket, getText: (item) => item.title, getUrl: (item) => item.url });
   sources.push({
     label: "GitHub Trending",
     data: trends.githubTrending,
@@ -657,6 +768,15 @@ function huggingFaceModelRow(item) {
   return { title: item.title, url: item.url, details: [{ text: parts.join(" · ") }] };
 }
 
+function huggingFaceSpaceRow(item) {
+  const parts = [];
+  if (item.sdk) {
+    parts.push(item.sdk);
+  }
+  parts.push(`${formatNumber(item.likes)} likes`);
+  return { title: item.title, url: item.url, details: [{ text: parts.join(" · ") }] };
+}
+
 function huggingFacePaperRow(item) {
   return {
     title: item.title,
@@ -672,6 +792,7 @@ const AI_SOURCES = {
   aiHackerNews: { label: "Hacker News", rowFor: hackerNewsRow },
   huggingFaceModels: { label: "Hugging Face models", rowFor: huggingFaceModelRow },
   huggingFacePapers: { label: "Hugging Face papers", rowFor: huggingFacePaperRow },
+  huggingFaceSpaces: { label: "Hugging Face Spaces", rowFor: huggingFaceSpaceRow },
 };
 
 function fillAiSelect() {
@@ -782,9 +903,15 @@ function renderAll() {
   renderShowHackerNews();
   renderTechmeme();
   renderLobsters();
+  renderDevTo();
   renderGitHubTrending();
   renderGitHub();
   renderCisa();
+  renderPolymarket();
+  renderRedditStocks();
+  renderStocks();
+  renderBusinessNews();
+  renderSecFilings();
   renderBluesky();
   renderMastodon();
   renderCoinGecko();

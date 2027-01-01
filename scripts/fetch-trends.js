@@ -21,6 +21,7 @@ const GOOGLE_TRENDS_COUNTRIES = ["US"];
 const GOOGLE_NEWS_FEEDS = {
   US: "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
   WORLD: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+  BUSINESS: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
 };
 
 // The main page and the special-page namespace have different names in each language.
@@ -43,8 +44,8 @@ async function fetchWithTimeout(url, extraHeaders = {}) {
   return response;
 }
 
-async function fetchText(url) {
-  const response = await fetchWithTimeout(url);
+async function fetchText(url, extraHeaders = {}) {
+  const response = await fetchWithTimeout(url, extraHeaders);
   if (!response.ok) {
     throw new Error(`HTTP ${response.status} for ${url}`);
   }
@@ -57,6 +58,15 @@ async function fetchJson(url, extraHeaders = {}) {
     throw new Error(`HTTP ${response.status} for ${url}`);
   }
   return response.json();
+}
+
+// Number(null) is 0, so missing values are checked before converting.
+function numberOrNull(value) {
+  if (value === null || value === undefined || value === "") {
+    return null;
+  }
+  const number = Number(value);
+  return Number.isFinite(number) ? number : null;
 }
 
 function requireItems(items, sourceName) {
@@ -285,6 +295,28 @@ async function fetchHuggingFacePapers() {
   return requireItems(items, "Hugging Face papers");
 }
 
+async function fetchHuggingFaceSpaces() {
+  const data = await fetchJson("https://huggingface.co/api/spaces?sort=trendingScore&direction=-1&limit=20");
+  if (!Array.isArray(data)) {
+    throw new Error("Unexpected Hugging Face Spaces response");
+  }
+
+  const items = [];
+  for (const space of data) {
+    const id = String(space.id ?? "");
+    if (!/^[\w.-]+\/[\w.-]+$/.test(id)) {
+      continue;
+    }
+    items.push({
+      title: id,
+      sdk: String(space.sdk ?? ""),
+      likes: Number(space.likes) || 0,
+      url: `https://huggingface.co/spaces/${id}`,
+    });
+  }
+  return requireItems(items, "Hugging Face Spaces");
+}
+
 // ---------- Tech ----------
 
 async function fetchShowHackerNews() {
@@ -346,6 +378,32 @@ async function fetchLobsters() {
     });
   }
   return requireItems(items, "Lobsters");
+}
+
+// The most popular articles of the last day.
+async function fetchDevTo() {
+  const data = await fetchJson("https://dev.to/api/articles?top=1&per_page=30");
+  if (!Array.isArray(data)) {
+    throw new Error("Unexpected dev.to response");
+  }
+
+  const items = [];
+  for (const article of data) {
+    const title = String(article.title ?? "").trim();
+    if (title === "") {
+      continue;
+    }
+    items.push({
+      title: title,
+      author: String(article.user?.name ?? ""),
+      reactions: Number(article.public_reactions_count) || 0,
+      comments: Number(article.comments_count) || 0,
+      tags: Array.isArray(article.tag_list) ? article.tag_list.map(String) : [],
+      url: String(article.url ?? ""),
+    });
+  }
+  items.sort((a, b) => b.reactions - a.reactions);
+  return requireItems(items, "dev.to");
 }
 
 // The full catalog (about 2 MB); only the most recently added entries are kept.
@@ -454,6 +512,217 @@ async function fetchGitHub() {
     });
   }
   return requireItems(items, "GitHub");
+}
+
+// ---------- Markets ----------
+
+// RSS feeds of news sites (CNBC, MarketWatch). Their titles can still contain
+// HTML entities such as &#x2019; after XML parsing.
+async function fetchNewsFeed(url, sourceName) {
+  const xml = await fetchText(url);
+  const rawItems = parseRssItems(xml, sourceName);
+
+  const items = [];
+  for (const rawItem of rawItems) {
+    const title = decodeHtmlEntities(String(rawItem.title ?? "")).trim();
+    if (title === "") {
+      continue;
+    }
+    items.push({ title: title, source: "", url: String(rawItem.link ?? "") });
+  }
+  return requireItems(items, sourceName);
+}
+
+const CNBC_TOP_NEWS_URL = "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114";
+const MARKETWATCH_TOP_STORIES_URL = "https://feeds.content.dowjones.io/public/rss/mw_topstories";
+
+// Polymarket prediction markets: the events with the most money traded in the last 24 hours.
+// The response is large (often several MB), because each event includes all its markets.
+async function fetchPolymarket() {
+  const data = await fetchJson(
+    `https://gamma-api.polymarket.com/events?order=volume24hr&ascending=false&closed=false&limit=${MAX_ITEMS}`
+  );
+  if (!Array.isArray(data)) {
+    throw new Error("Unexpected Polymarket response");
+  }
+
+  const items = [];
+  for (const event of data) {
+    const title = String(event.title ?? "").trim();
+    const slug = String(event.slug ?? "");
+    if (title === "" || !/^[\w-]+$/.test(slug)) {
+      continue;
+    }
+    items.push({
+      title: title,
+      volume24h: numberOrNull(event.volume24hr) ?? 0,
+      leadingMarket: findLeadingMarket(event.markets),
+      url: `https://polymarket.com/event/${slug}`,
+    });
+  }
+  return requireItems(items, "Polymarket");
+}
+
+// An event has one or more markets (for example one per date: "... through January 31?").
+// Returns the open market with the most trading in the last 24 hours as
+// { label, outcome, probability }, or null if no market can be read.
+// For Yes/No markets the outcome is "Yes"; otherwise it is the most likely outcome.
+function findLeadingMarket(markets) {
+  if (!Array.isArray(markets)) {
+    return null;
+  }
+
+  let leading = null;
+  for (const market of markets) {
+    if (market.closed === true) {
+      continue;
+    }
+    if (leading === null || (Number(market.volume24hr) || 0) > (Number(leading.volume24hr) || 0)) {
+      leading = market;
+    }
+  }
+  if (leading === null) {
+    return null;
+  }
+
+  // outcomes and outcomePrices are JSON text inside the JSON, e.g. "[\"Yes\", \"No\"]".
+  let outcomes;
+  let prices;
+  try {
+    outcomes = JSON.parse(leading.outcomes);
+    prices = JSON.parse(leading.outcomePrices).map(Number);
+  } catch (error) {
+    console.error(`Polymarket market "${leading.question}" has unreadable outcomes, showing no odds: ${error.message}`);
+    return null;
+  }
+  if (!Array.isArray(outcomes) || !Array.isArray(prices) || outcomes.length !== prices.length || outcomes.length === 0) {
+    return null;
+  }
+
+  let index = outcomes.indexOf("Yes");
+  if (index === -1) {
+    index = 0;
+    for (let i = 1; i < prices.length; i++) {
+      if (prices[i] > prices[index]) {
+        index = i;
+      }
+    }
+  }
+  if (!Number.isFinite(prices[index])) {
+    return null;
+  }
+  return {
+    label: String(leading.groupItemTitle || leading.question || ""),
+    outcome: String(outcomes[index]),
+    probability: prices[index],
+  };
+}
+
+// ApeWisdom counts how often each ticker is mentioned on stock forums on Reddit
+// (r/wallstreetbets and others). "mentions" covers the last 24 hours.
+async function fetchRedditStockMentions() {
+  const data = await fetchJson("https://apewisdom.io/api/v1.0/filter/all-stocks/page/1");
+  if (!Array.isArray(data?.results)) {
+    throw new Error("Unexpected ApeWisdom response");
+  }
+
+  const items = [];
+  for (const entry of data.results) {
+    const ticker = String(entry.ticker ?? "").trim();
+    if (!/^[A-Z0-9.-]{1,10}$/.test(ticker)) {
+      continue;
+    }
+    const name = decodeHtmlEntities(String(entry.name ?? "")).trim();
+    items.push({
+      title: name === "" ? ticker : `${name} (${ticker})`,
+      mentions: Number(entry.mentions) || 0,
+      mentionsDayBefore: numberOrNull(entry.mentions_24h_ago),
+      upvotes: Number(entry.upvotes) || 0,
+      url: `https://apewisdom.io/stocks/${encodeURIComponent(ticker)}/`,
+    });
+  }
+  return requireItems(items, "Reddit stock mentions");
+}
+
+// Yahoo Finance's predefined screeners, "day_gainers" and "day_losers" (US stocks).
+// Unofficial and undocumented, so it may stop working.
+async function fetchYahooScreener(screenerId, sourceName) {
+  const data = await fetchJson(
+    `https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=${screenerId}&count=${MAX_ITEMS}`
+  );
+  const quotes = data?.finance?.result?.[0]?.quotes;
+  if (!Array.isArray(quotes)) {
+    throw new Error(`Unexpected ${sourceName} response`);
+  }
+
+  const items = [];
+  for (const quote of quotes) {
+    const symbol = String(quote.symbol ?? "");
+    if (!/^[A-Z0-9.^=-]{1,12}$/.test(symbol)) {
+      continue;
+    }
+    const name = String(quote.displayName || quote.shortName || quote.longName || "").trim();
+    items.push({
+      title: name === "" ? symbol : `${name} (${symbol})`,
+      price: numberOrNull(quote.regularMarketPrice),
+      changePercent: numberOrNull(quote.regularMarketChangePercent),
+      volume: numberOrNull(quote.regularMarketVolume),
+      marketCap: numberOrNull(quote.marketCap),
+      url: `https://finance.yahoo.com/quote/${encodeURIComponent(symbol)}`,
+    });
+  }
+  return requireItems(items, sourceName);
+}
+
+// The SEC's feed of the latest 8-K filings (announcements of major company events).
+// The SEC blocks requests whose User-Agent has no contact email, so this needs
+// SEC_CONTACT_EMAIL (a secret in GitHub Actions).
+const atomParser = new XMLParser({
+  ignoreAttributes: false,
+  isArray: (name) => name === "entry",
+});
+
+async function fetchSecFilings() {
+  const contactEmail = String(process.env.SEC_CONTACT_EMAIL ?? "").trim();
+  if (contactEmail === "") {
+    throw new Error("SEC_CONTACT_EMAIL is not set; the SEC requires a contact email in the User-Agent");
+  }
+
+  const xml = await fetchText("https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&count=40&output=atom", {
+    "User-Agent": `trends-watcher/1.0 ${contactEmail}`,
+  });
+  const entries = atomParser.parse(xml)?.feed?.entry;
+  if (!Array.isArray(entries)) {
+    throw new Error("No <entry> elements in SEC filings");
+  }
+
+  const items = [];
+  const seenIds = new Set();
+  for (const entry of entries) {
+    // Titles look like "8-K - GoPro, Inc. (0001500435) (Filer)".
+    const titleMatch = String(entry.title ?? "").match(/^(\S+) - (.+) \(\d{10}\) \([^()]+\)$/);
+    const id = String(entry.id ?? "");
+    if (!titleMatch || seenIds.has(id)) {
+      continue;
+    }
+    seenIds.add(id);
+
+    // The summary lists the announced events, e.g. "<br>Item 2.01: Completion of Acquisition ...".
+    const summary = String(entry.summary?.["#text"] ?? "");
+    const events = [];
+    for (const match of summary.matchAll(/Item \d+\.\d+: ([^<\n]+)/g)) {
+      events.push(match[1].trim());
+    }
+
+    items.push({
+      title: titleMatch[2],
+      form: titleMatch[1],
+      filedAt: String(entry.updated ?? ""),
+      events: events,
+      url: String(entry.link?.["@_href"] ?? ""),
+    });
+  }
+  return requireItems(items, "SEC filings");
 }
 
 // ---------- Mastodon ----------
@@ -618,6 +887,15 @@ async function main() {
     aiHackerNews: previous.aiHackerNews ?? null,
     huggingFaceModels: previous.huggingFaceModels ?? null,
     huggingFacePapers: previous.huggingFacePapers ?? null,
+    huggingFaceSpaces: previous.huggingFaceSpaces ?? null,
+    devTo: previous.devTo ?? null,
+    polymarket: previous.polymarket ?? null,
+    redditStocks: previous.redditStocks ?? null,
+    stockGainers: previous.stockGainers ?? null,
+    stockLosers: previous.stockLosers ?? null,
+    cnbc: previous.cnbc ?? null,
+    marketWatch: previous.marketWatch ?? null,
+    secFilings: previous.secFilings ?? null,
     // Snapshots in an older format (without "titles") are dropped.
     history: Array.isArray(previous.history) ? previous.history.filter((entry) => entry.titles) : [],
     // Written by analyze-trends.js (topics seen in recent runs); kept as it is here.
@@ -678,6 +956,15 @@ async function main() {
     ["aiHackerNews", "Hacker News AI", fetchAiHackerNews],
     ["huggingFaceModels", "Hugging Face models", fetchHuggingFaceModels],
     ["huggingFacePapers", "Hugging Face papers", fetchHuggingFacePapers],
+    ["huggingFaceSpaces", "Hugging Face Spaces", fetchHuggingFaceSpaces],
+    ["devTo", "dev.to", fetchDevTo],
+    ["polymarket", "Polymarket", fetchPolymarket],
+    ["redditStocks", "Reddit stock mentions", fetchRedditStockMentions],
+    ["stockGainers", "Stock gainers", () => fetchYahooScreener("day_gainers", "Stock gainers")],
+    ["stockLosers", "Stock losers", () => fetchYahooScreener("day_losers", "Stock losers")],
+    ["cnbc", "CNBC", () => fetchNewsFeed(CNBC_TOP_NEWS_URL, "CNBC")],
+    ["marketWatch", "MarketWatch", () => fetchNewsFeed(MARKETWATCH_TOP_STORIES_URL, "MarketWatch")],
+    ["secFilings", "SEC filings", fetchSecFilings],
   ];
   for (const [key, sourceName, fetcher] of singleSources) {
     const items = await tryFetch(sourceName, fetcher);
